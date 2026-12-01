@@ -8,7 +8,7 @@ Tudo que o aluno vê sai de JSON. Campos de texto aceitam `<b>`, `<code>`, `<a>`
 |---|---|
 | `id` | = nome da pasta/repo; prefixo das chaves do navegador (progresso, notas) |
 | `lang` | `pt-BR` |
-| `url` | `https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/ (com barra no fim) |
+| `url` | `https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/arckhe-formato-curso-arckhe/ (com barra no fim) |
 | `nome`, `sub`, `icone` | nome no topo e na barra lateral; `icone` = chave de `ICONES` em `gerar.py` |
 | `volta` | `{t, href}` — link "voltar" no alto da barra lateral (área do eventos, curso-mêe…) |
 | `lado_card` | `{rot, t, texto, link, href}` — cartêo no pé da barra lateral |

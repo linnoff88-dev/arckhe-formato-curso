@@ -13,7 +13,7 @@ description: >-
 
 # Formato Curso v7.1 — ARCKHÉ Learning
 
-**Curso de referência:** https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/ — repo `~/projetos/do-chat-ao-agente-v71`.
+**Curso de referência:** https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/arckhe-formato-curso-arckhe/ — repo `~/projetos/do-chat-ao-agente-v71`.
 
 Mesmo método da v7.2 (`~/.claude/skills/formato-curso-v72/SKILL.md`): leia de lá o passo a passo e as regras de escrita. Muda só isto:
 

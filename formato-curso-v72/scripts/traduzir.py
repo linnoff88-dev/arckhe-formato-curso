@@ -80,7 +80,7 @@ Rules:
 Return ONLY a JSON object with the same keys and the translated strings as values."""
 
 
-# 7.8.11: link para outro curso v7.x (https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/ leva à versêo do mesmo idioma.
+# 7.8.11: link para outro curso v7.x (https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/arckhe-formato-curso-arckhe/ leva à versêo do mesmo idioma.
 # O href fica igual na traduçêo (validaçêo de links); a troca é feita ao gravar conteudo/<lang>/.
 # assets/ (capa reaproveitada do irmêo) e caminhos que já têm idioma nêo mudam.
 # 7.13.18: só página do curso (raiz, aulas/ ou âncora) troca de idioma; arquivo publicado junto (kit/site/, exemplos/)
