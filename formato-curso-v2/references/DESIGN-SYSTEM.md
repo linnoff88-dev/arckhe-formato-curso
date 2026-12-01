@@ -324,7 +324,7 @@ Nível 3 — SEMÂNTICOS        nomes que a PÁGINA consome (só estes!)
 | `--border` | bordas finas (1px) | `#374151` |
 | `--primary` | marca, CTA, logo (âmbar) | `amber-400` / `#FACC15` |
 | `--accent` | acento da trilha ativa (varia por trilha) | cor da trilha |
-| `--accent-2` | acento secundário / links / foco (ciano) | `sky-400` / `#38bdf8` |
+| `--accent-2` | acento secundário / links / foco (ciano) | `sky-400` / `#697B93` |
 
 ### 11.4 Onde os tokens valem — e onde NêO valem (promessa honesta)
 
@@ -458,10 +458,10 @@ Contraste nêo é polish — é **portêo**. Um tema só publica depois de passa
 
 | Tema | `--text` / `--bg` | Contraste | Acentos |
 |---|---|---|---|
-| **ARCKHÉ-dark** | `#e6e6e6` / `#111827` | AAA | âmbar `#FACC15`, ciano `#38bdf8` sobre escuro |
+| **ARCKHÉ-dark** | `#e6e6e6` / `#111827` | AAA | âmbar `#FACC15`, ciano `#697B93` sobre escuro |
 | **claro** | `#1a1a1a` / `#ffffff` | ~16:1 (AAA) | muted piso `#6e6e6e`; **âmbar-texto → amber-700/-800** |
 | **sépia** | `#5F4B32` / `#FBF0D9` | 7.31:1 (AAA) | muted `#7A6650`; acento-texto = marrom escuro/amber-800 |
-| **alto-contraste** | `#F5F7FA` / `#0A0E14` | 18.02:1 | âmbar `#FACC15` (12.63:1), ciano `#38bdf8` (9.03:1) — todos AAA |
+| **alto-contraste** | `#F5F7FA` / `#0A0E14` | 18.02:1 | âmbar `#FACC15` (12.63:1), ciano `#697B93` (9.03:1) — todos AAA |
 
 ### 15.3 A regra que mais pega: âmbar como texto em superfície clara
 

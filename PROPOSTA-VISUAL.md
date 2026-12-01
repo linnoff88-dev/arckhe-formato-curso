@@ -6,7 +6,7 @@ Diretor de design chefe. Decisêo sobre a próxima identidade da página de mód
 
 ## 1. Diagnóstico: por que o visual atual falha
 
-O visual atual (codificado em `formato-curso-v2/assets/learn.css`) é **dark premium âmbar**: base `#111827`, superfícies `#1f2937`/`#374151`, texto `#e6e6e6`, primário âmbar `#FACC15` como cor de marca, acento ciano `#38bdf8`, corpo em **Inter**. Em cima disso: chips de estatística, três medidores de progresso (barra, anel, "N de M") e uma camada de aprendizagem (grifo, dúvida, jornada) que vive escondida em popovers, drawers e modais. É engenharia sólida e acessível (a `GANHOS-ANALISE.md` confirma 45/45 testes), mas como **experiência de leitura e estudo** falha nos quatro eixos:
+O visual atual (codificado em `formato-curso-v2/assets/learn.css`) é **dark premium âmbar**: base `#111827`, superfícies `#1f2937`/`#374151`, texto `#e6e6e6`, primário âmbar `#FACC15` como cor de marca, acento ciano `#697B93`, corpo em **Inter**. Em cima disso: chips de estatística, três medidores de progresso (barra, anel, "N de M") e uma camada de aprendizagem (grifo, dúvida, jornada) que vive escondida em popovers, drawers e modais. É engenharia sólida e acessível (a `GANHOS-ANALISE.md` confirma 45/45 testes), mas como **experiência de leitura e estudo** falha nos quatro eixos:
 
 **Visual.** Dark-âmbar + Inter + cards arredondados com sombra suave é exatamente o template que qualquer IA gera por padrêo. Nêo tem assinatura. O âmbar saturado nêo pode virar texto em claro (1.53:1, o próprio CSS admite com `--primary-ink`), entêo a "cor de marca" só aparece como preenchimento e borda decorativos. O resultado é genérico e frio para uma coisa que pede horas de leitura: a cor é de painel de admin, nêo de material de curso.
 

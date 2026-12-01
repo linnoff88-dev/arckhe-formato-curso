@@ -117,11 +117,11 @@ Para as outras trilhas, substituir emerald pela cor correspondente e usar os val
 html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
 
 /* Light mode - cores especiais */
-html:not(.dark) .text-primary { color: #a16207; }
+html:not(.dark) .text-primary { color: #AA85B1; }
 html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
 html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-html:not(.dark) .text-sky-400 { color: #0369a1; }
-html:not(.dark) .text-yellow-400 { color: #a16207; }
+html:not(.dark) .text-sky-400 { color: #697B93; }
+html:not(.dark) .text-yellow-400 { color: #AA85B1; }
 html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
 html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
 ```
@@ -209,7 +209,7 @@ NUNCA gerar 6 secoes identicas com o mesmo padrao "O que é / Por que / Conceito
 Cada **pagina de modulo de conteudo** (`modulo-X-Y.html`, exceto exercicios e prompts) DEVE conter **pelo menos 1 diagrama SVG inline** que ilustre um conceito do modulo. Cada **index de trilha** DEVE conter **1 hero SVG** no header.
 
 - **Estilo:** limpo, futurista — cantos arredondados, glow neon, grid de pontos. NAO usar estilo "hand-drawn" (fonte cursiva, filtro de rabisco).
-- **Cores:** cor PRIMARIA = a cor da trilha; cor SECUNDARIA (agentes, ramo paralelo, fluxo de volta) = ciano `#38bdf8`.
+- **Cores:** cor PRIMARIA = a cor da trilha; cor SECUNDARIA (agentes, ramo paralelo, fluxo de volta) = ciano `#697B93`.
 - **Tecnica:** SVG **inline** (nunca `<img>` externo), `viewBox` + `class="w-full h-auto"`, `role="img"` + `aria-label`, `font-family="Inter,sans-serif"`, `id`s de defs prefixados por modulo. Envolver em painel `rounded-2xl border border-<cor>-500/30 bg-dark-900/40`.
 - **Animacao:** opcional, e SOMENTE dentro de `@media (prefers-reduced-motion: no-preference)`.
 - **Intensidade contida (PADRAO):** glow leve `feGaussianBlur stdDeviation="1.8"` e SO na caixa-foco; titulos do SVG `font-weight="600"` (nao 700 em massa); caixas `stroke-width="2"`; e adaptar ao tema claro com `html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }`. Ver Principio 8 em `references/SVG-FUTURISTA.md`.
@@ -278,7 +278,7 @@ projeto/
 | Cor | Codigo | Classe | Uso |
 |-----|--------|--------|-----|
 | Primary (Yellow) | `#FACC15` | `text-primary`, `bg-primary` | Logo, CTAs, destaques, dicas |
-| Sky | `#38bdf8` | `text-sky-400` | Link ARCKHÉ AI |
+| Sky | `#697B93` | `text-sky-400` | Link ARCKHÉ AI |
 | PRO (prateado/dourado) | dark `#cbd5e1` (slate-300) / light `#b45309` (amber-700) | `text-amber-700 dark:text-slate-300` | Link PRO |
 | Red | `#f87171` | `text-red-400` | "Nao fazer", erros, alertas |
 | Neutral 300 | `#d4d4d4` | `text-neutral-300` | Texto principal |
@@ -317,10 +317,10 @@ projeto/
 ### Cores especiais (versoes escuras para light mode)
 | Cor | Dark mode | Light mode |
 |-----|-----------|------------|
-| Primary (Yellow) | `#FACC15` | `#a16207` (amber-700) |
-| Sky (ARCKHÉ AI) | `#38bdf8` | `#0369a1` (sky-700) |
+| Primary (Yellow) | `#FACC15` | `#AA85B1` (amber-700) |
+| Sky (ARCKHÉ AI) | `#697B93` | `#697B93` (sky-700) |
 | PRO (link) | `#cbd5e1` (slate-300, prateado) | `#b45309` (amber-700, dourado) |
-| Yellow (logo) | `#facc15` | `#a16207` (amber-700) |
+| Yellow (logo) | `#facc15` | `#AA85B1` (amber-700) |
 
 ### Gradientes
 Gradientes sao REMOVIDOS no light mode com: `html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }`
@@ -926,11 +926,11 @@ MODULO COMPLETO
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
 
     /* Light mode - cores especiais */
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #AA85B1; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #AA85B1; }
     html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
     html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
 
@@ -1112,11 +1112,11 @@ html:not(.dark) .hover\:bg-COR-500\/30:hover { background-color: rgba(R, G, B, 0
 
 /* Parte 3 - Remove gradientes e cores especiais */
 html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-html:not(.dark) .text-primary { color: #a16207; }
+html:not(.dark) .text-primary { color: #AA85B1; }
 html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
 html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-html:not(.dark) .text-sky-400 { color: #0369a1; }
-html:not(.dark) .text-yellow-400 { color: #a16207; }
+html:not(.dark) .text-sky-400 { color: #697B93; }
+html:not(.dark) .text-yellow-400 { color: #AA85B1; }
 html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
 html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
 

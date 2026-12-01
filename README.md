@@ -1,50 +1,39 @@
-# formato-curso-v2 ê¢â¬â curso ARCKHê AI com camada de aprendizagem
+[![arckhe-formato-curso-inema — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formato-curso-inema/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# formato-curso-v2 — curso ARCKHÉ AI com camada de aprendizagem
 
+Evolução da skill `formato-curso` (páginas HTML de curso ARCKHÉ AI) com uma **camada de aprendizagem** e **temas trocáveis**, mantendo a regra de ouro: **self-contained** (Tailwind via CDN + JS inline), sem build, sem backend, estado em `localStorage`.
 
-EvoluêÂ§êÂ£o da skill `formato-curso` (pêÂ¡ginas HTML de curso ARCKHê AI) com uma **camada de aprendizagem** e **temas trocêÂ¡veis**, mantendo a regra de ouro: **self-contained** (Tailwind via CDN + JS inline), sem build, sem backend, estado em `localStorage`.
+## 🔗 Demo ao vivo
 
-## ê°Å¸ââ Demo ao vivo
-
-ê¢Å¾Â¡ê¯Â¸Â **https://linnoff88-dev.github.io/ (redireciona para o curso-demo)
+➡️ **https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/formato-curso-v2/** (redireciona para o curso-demo)
 
 ## O que tem de novo
 
-- **Progresso** marcêÂ¡vel por têÂ³pico, agregando têÂ³pico ê¢â â mêÂ³dulo ê¢â â trilha ê¢â â curso (via manifesto do curso).
-- **Marcar dêÂºvida** e **anotaêÂ§êÂµes / highlight** no prêÂ³prio texto.
-- Painel **"minha jornada"** consolidando progresso, dêÂºvidas e notas.
-- **Export / Import** das anotaêÂ§êÂµes em `.json` (backup/portabilidade; base do sync v2).
-- **5 temas trocêÂ¡veis** que transformam a pêÂ¡gina inteira: ARCKHê Dark (padrêÂ£o), Claro, SêÂ©pia, Foco, Alto-contraste ê¢â¬â + preferêÂªncias de leitura (largura de linha, entrelinha, fonte, acento).
+- **Progresso** marcável por tópico, agregando tópico → módulo → trilha → curso (via manifesto do curso).
+- **Marcar dúvida** e **anotações / highlight** no próprio texto.
+- Painel **"minha jornada"** consolidando progresso, dúvidas e notas.
+- **Export / Import** das anotações em `.json` (backup/portabilidade; base do sync v2).
+- **5 temas trocáveis** que transformam a página inteira: ARCKHÉ AI Dark (padrão), Claro, Sépia, Foco, Alto-contraste — + preferências de leitura (largura de linha, entrelinha, fonte, acento).
 - Acessibilidade: skip link, foco preso na jornada, `prefers-reduced-motion`, ARIA.
 
 ## Estrutura
 
 ```
 formato-curso-v2/      # a skill (SKILL.md + references/ + assets/learn.js,learn.css)
-demo/                  # curso-demo (1 trilha, 2 mêÂ³dulos) ê¢â¬â êÂ© o que o Pages serve
+demo/                  # curso-demo (1 trilha, 2 módulos) — é o que o Pages serve
 verify/                # harness Playwright (smoke / temas / contrato)
 DESIGN-SPEC.md         # design da camada de aprendizagem
-VERIFICACAO.md         # relatêÂ³rio de verificaêÂ§êÂ£o (45/45 em navegador real)
+VERIFICACAO.md         # relatório de verificação (45/45 em navegador real)
 ```
 
-Verificado em navegador real: **smoke 23/23 êÂ· temas 10/10 êÂ· contrato 12/12**.
+Verificado em navegador real: **smoke 23/23 · temas 10/10 · contrato 12/12**.
 
-## Formatos v7.x ê¢â¬â ARCKHê Learning (19/10/2026)
+## Formatos v7.x — ARCKHÉ AI Learning (19/10/2026)
 
-| Skill | O que êÂ© | Curso de referêÂªncia |
+| Skill | O que é | Curso de referência |
 |---|---|---|
-| `formato-curso-v72/` | Plataforma (barra lateral, progresso, gaveta "seu estudo") + didêÂ¡tica v7: diagrama clicêÂ¡vel primeiro, texto curto, simulaêÂ§êÂ£o, copiar, prêÂ¡tica com "pronto quando", teste comentado. ConteêÂºdo em JSON ê¢â â `gerar.py`; portêÂ£o `validar.py` + `conferir-tela.cjs`. | [do-chat-ao-agente-v72](https://linnoff88-dev.github.io/ |
-| `formato-curso-v71/` | A mesma base sem a camada de estudo nem as fotos por aula. | [do-chat-ao-agente-v71](https://linnoff88-dev.github.io/ |
+| `formato-curso-v72/` | Plataforma (barra lateral, progresso, gaveta "seu estudo") + didática v7: diagrama clicável primeiro, texto curto, simulação, copiar, prática com "pronto quando", teste comentado. Conteúdo em JSON → `gerar.py`; portão `validar.py` + `conferir-tela.cjs`. | [do-chat-ao-agente-v72](https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/do-chat-ao-agente-v72/) |
+| `formato-curso-v71/` | A mesma base sem a camada de estudo nem as fotos por aula. | [do-chat-ao-agente-v71](https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/do-chat-ao-agente-v71/) |
 
 Curso novo: `formato-curso-v72/scripts/novo-curso.sh ~/projetos/<repo> "<Nome>"`.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>

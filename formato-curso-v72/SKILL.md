@@ -15,7 +15,7 @@ description: >-
 
 **Uma frase:** cada aula começa por um diagrama que o aluno clica para entender, lê pouco, copia o modelo pronto, faz a prática até o "pronto quando" ser verdade e confere no teste comentado — tudo num layout de plataforma que guarda o progresso no navegador.
 
-**Curso de referência (publicado):** https://linnoff88-dev.github.io/arckhe-/ — repo `~/projetos/do-chat-ao-agente-v72`. Na dúvida sobre como algo fica, abra lá.
+**Curso de referência (publicado):** https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/arckhe-/ — repo `~/projetos/do-chat-ao-agente-v72`. Na dúvida sobre como algo fica, abra lá.
 
 ## Antes de escrever
 1. `references/ESQUEMA.md` — campos de `curso.json`, de cada aula e de cada tipo de seçêo.
@@ -37,7 +37,7 @@ description: >-
    ```
    `validar.py` cobra: objetivo ≤ 160 caracteres, diagrama com ≥ 3 blocos, botêo copiar, quiz com resposta oculta, `data-competencias`, lead ≤ 70 palavras, parágrafo ≤ 75, nenhum `TODO`/`[Nome`/`undefined`, arquivos locais e imagens presentes, links externos 200. `conferir-tela.cjs` serve por HTTP local e abre início + cada aula em 1366 e 390 px: sem transbordo horizontal, diagrama e quiz respondem, sem erro de JS; capturas em `.telas/` (olhe pelo menos a página inicial e uma aula no celular).
 6b. **Revisor independente (21/10/2026; regra em `~/.claude/runbooks/revisor-independente.md`):** depois do portêo, um `Agent` `general-purpose` NOVO (nunca `fork`, nunca quem escreveu) recebe só o modelo do runbook: persona do público do curso, a especificaçêo (público + promessa do curso, 1–5 linhas), os caminhos `.telas/` (início + todas as aulas em 390 px) e `conteudo/*.json`, e esta lista fixa: (1) em 5 s, figura + título dizem a ideia da aula? (2) onde travou (palavra, frase, passo); (3) consegue fazer a prática sem ajuda?; (4) quiz tem uma resposta certa defensável e só uma?; (5) termo técnico sem explicaçêo; (6) promessa da aula cumprida? Sem notas do autor no pedido. Defeito → corrige e um revisor novo revisa de novo. Registre: `python3 ~/projetos/wifi/scripts/revisor-nota.py registra --fluxo curso-v72 --item <repo> --quem revisor --veredito … --nota …`; quando o Nei aprovar/reprovar, a mesma linha com `--quem dono`. EN/ES: um revisor por idioma, mesma lista, persona do mercado (ES = América Latina).
-7. **Publicar:** autor local do repo `linnoff88-dev <linnoff88-dev@gmail.com>`; `gh repo create linnoff88-dev/<repo> --public --source . --push`; Pages da raiz da main; conferir `https://linnoff88-dev.github.io/arckhe-<repo>/` → 200. Portal só quando pedido (skill `atualiza-portal`).
+7. **Publicar:** autor local do repo `linnoff88-dev <linnoff88-dev@gmail.com>`; `gh repo create linnoff88-dev/<repo> --public --source . --push`; Pages da raiz da main; conferir `https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/arckhe-<repo>/` → 200. Portal só quando pedido (skill `atualiza-portal`).
 
 ## Regras de escrita (didática v7)
 - **Objetivo** em uma linha, com verbo, que o aluno consiga dizer se atingiu.

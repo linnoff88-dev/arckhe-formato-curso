@@ -242,7 +242,7 @@ Fontes: Critchlow; <https://github.com/anythingcodes/highlight-share>. **Confian
 
 ### F2. Indicador de foco visível (WCAG 2.4.7, AA)
 Nunca `outline:none` sem foco próprio. (Geometria detalhada é 2.4.13, AAA — bônus.)
-**Aplicaçêo:** `:focus-visible { outline:3px solid #38bdf8; outline-offset:2px; }` (anel só no teclado). No dark âmbar, garantir contraste do anel ≥3:1 contra o fundo do card. **Confiança: alta.**
+**Aplicaçêo:** `:focus-visible { outline:3px solid #697B93; outline-offset:2px; }` (anel só no teclado). No dark âmbar, garantir contraste do anel ≥3:1 contra o fundo do card. **Confiança: alta.**
 
 ### F3. Foco nêo obscurecido (WCAG 2.4.11, AA — novo na 2.2)
 **Risco real:** a baseline tem nav **sticky com backdrop-blur**. Ao tabular pelos botões de tópico logo abaixo, o item focado pode ficar atrás do nav. **Aplicar `scroll-margin-top` (= altura do nav)** nos alvos focáveis/âncoras. **Confiança: alta.**
@@ -290,7 +290,7 @@ A baseline **repete o nav completo em todas as páginas** (regra crítica #13) �
 ### G1. Arquitetura de tokens em 3 níveis
 (1) **PRIMITIVOS** = canais HSL crus em vars separadas; (2) tokens de **TEMA/semânticos** construídos dos canais; (3) **SEMÂNTICOS GENÉRICOS** que a página consome (`--bg`, `--surface`, `--text`, `--accent`). A página referencia **só** o nível genérico e nêo sabe qual tema está ativo. (web.dev "Building a color scheme".)
 **CAVEAT ARCKHÉ (crítico):** o ARCKHÉ renderiza via **Tailwind Play CDN** e o markup está saturado de classes `dark:` e utilitários literais (`dark:bg-dark-800`, `text-amber-400`). Um nível de CSS variable **nêo alcança** esses utilitários — "refatorar tudo para consumir só genéricos" seria reescrever quase todas as classes para arbitrary-values (`bg-[var(--surface)]`), **um refactor grande, nêo um swap de token**. **Caminho realista:** definir primitivos + genéricos e aplicá-los ao bloco `<style>` de light-mode escrito à mêo e a componentes novos, mantendo os utilitários `dark:` funcionando pela classe `.dark`. "Tema novo = ~10 linhas" só vale para as partes já dirigidas por CSS vars.
-HSL verificado localmente: `#FACC15 = hsl(48 96% 53%)`, `#38bdf8 = hsl(198 93% 60%)`; dark-900..600 mapeiam num único hue ~215–221.
+HSL verificado localmente: `#FACC15 = hsl(48 96% 53%)`, `#697B93 = hsl(198 93% 60%)`; dark-900..600 mapeiam num único hue ~215–221.
 Fonte: <https://web.dev/articles/building/a-color-scheme>. **Confiança: média.**
 
 ### G2. `color-scheme` por tema + (com cuidado) `[data-theme]`
@@ -322,7 +322,7 @@ Conceito real (Fluent), mas **impraticável no ARCKHÉ como está:** o espaçame
 Fonte: <https://learn.microsoft.com/en-us/windows/apps/design/style/spacing>. **Confiança: baixa.**
 
 ### G8. Tema "alto-contraste" baseado em escuro (verificado)
-WCAG AA (4.5/3:1), idealmente AAA (7:1), com near-black/near-white (nêo `#000`/`#fff`). **Verificado local:** texto `#F5F7FA` sobre `#0A0E14` = **18.02:1**; âmbar `#FACC15` sobre `#0A0E14` = **12.63:1**; ciano `#38bdf8` sobre `#0A0E14` = **9.03:1** — todos passam AAA.
+WCAG AA (4.5/3:1), idealmente AAA (7:1), com near-black/near-white (nêo `#000`/`#fff`). **Verificado local:** texto `#F5F7FA` sobre `#0A0E14` = **18.02:1**; âmbar `#FACC15` sobre `#0A0E14` = **12.63:1**; ciano `#697B93` sobre `#0A0E14` = **9.03:1** — todos passam AAA.
 **Correçêo de escopo:** o "garanta âmbar/ciano ≥4.5:1 em cada superfície" só é alcançável em superfícies **escuras** — âmbar **nêo chega** a 4.5:1 como texto em nenhuma superfície clara (1.5:1 no branco). Entêo: ou manter alto-contraste **baseado em dark** (recomendado, acentos na marca e passam), ou, para variante clara, trocar acentos por amber-700/-800 e ciano mais escuro. Ajustar o canal L do primitivo por tema e re-checar num checker real.
 Fonte: <https://webaim.org/articles/contrast/> + verificações locais. **Confiança: alta.**
 

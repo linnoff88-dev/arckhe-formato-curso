@@ -1,5 +1,5 @@
 ---
-target: "https://linnoff88-dev.github.io/ (curso-demo)"
+target: "https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/ (curso-demo)"
 total_score: 28
 p0_count: 0
 p1_count: 2

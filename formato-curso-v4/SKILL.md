@@ -12,7 +12,7 @@ O v4 é a página de curso que **fisga e é gostosa de estudar**. Costura o que 
 
 **SEMPRE leia `references/V4-DESIGN.md` antes de criar ou editar.** É a fonte-de-verdade do design language: tese e princípios (P1–P6), tokens (ink `#0E0D14` · creme `#ECE6D9` · acento água-menta `#7CE0C6` · âmbar `#F2B45C` só figuras), tipografia (Newsreader serif / Inter sans / Space Mono), a arquitetura do blend (cold-open + corpo de margem viva), a camada nível 3 e o checklist de aceitaçêo. Esta SKILL.md é o **contrato de markup**; o V4-DESIGN.md tem o **porquê**.
 
-Exemplo vivo completo (5 aulas, todas as features): `../demo4/curso.html` (+ `demo4/landing.html`). Publicado em `https://linnoff88-dev.github.io/
+Exemplo vivo completo (5 aulas, todas as features): `../demo4/curso.html` (+ `demo4/landing.html`). Publicado em `https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/
 
 ## Por que PÁGINA ÚNICA (constraint que definiu a arquitetura)
 

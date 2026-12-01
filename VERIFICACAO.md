@@ -44,7 +44,7 @@ Observacao: as suites validam **API + dados + temas (que usam variaveis de token
 | 1 | **parcial (nao-critico)** | Botoes de acao funcionais (topico 7/modulo, card, nav, action-row da trilha) usam `justify-start` corretamente. Unica excecao: 4 CTAs de hero/CTA-final em `index.html` usam `justify-center`, em contexto de hero/secao centralizada deliberada — nao e o caso-falha de fileira de acao. Ajuste cosmetico opcional. |
 | 2 | ok | Zero setas ▶; indicadores de topico sao numeros em circulo (`rounded-full` flex center). |
 | 3 | ok | Modulos na via "estrutura rica" (permitida); index da trilha no template classico 3 secoes. |
-| 4 | ok | Link `https://ARCKHÉ AI` com `text-sky-400` nas 4 paginas (nav+footer) + override light `#0369a1`. |
+| 4 | ok | Link `https://ARCKHÉ AI` com `text-sky-400` nas 4 paginas (nav+footer) + override light `#697B93`. |
 | 5 | ok | Light mode CSS completo nas 4 (~34-39 regras `:not(.dark)`), sem-gradiente forcado. |
 | 6 | ok | h1 `text-3xl sm:text-4xl`; h2 topico `text-2xl font-bold`. Nenhum h1/h2 em `text-lg`. |
 | 8 | ok | Cartoes de modulo na landing sao `<a>` simples clicaveis, sem botoes internos. |

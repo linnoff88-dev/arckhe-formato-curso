@@ -102,12 +102,12 @@ Todo guia sai em **portugues, ingles e espanhol**, e o README tambem. Nao espere
 
 **O guia e UMA pagina em `guia/index.html` DENTRO do repo do PROPRIO projeto — nunca um repo separado.**
 
-- **Padrao de local: pasta `guia/`.** O guia mora em `guia/index.html` (com `guia/assets/` ao lado), **nao na raiz** — a raiz fica pro app/codigo/README do projeto. Isso deixa o guia coexistir com o app e torna a deteccao deterministica: `https://linnoff88-dev.github.io/
+- **Padrao de local: pasta `guia/`.** O guia mora em `guia/index.html` (com `guia/assets/` ao lado), **nao na raiz** — a raiz fica pro app/codigo/README do projeto. Isso deixa o guia coexistir com o app e torna a deteccao deterministica: `https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/
 - **Nao crie um repo so pro guia** (nada de `projeto-guia`, `projeto-landing`). **Nao crie 2 repos.** O guia mora dentro do repo do projeto, ao lado do codigo.
 - **Nome do repo remoto = nome da PASTA LOCAL do projeto**, a menos que o usuario diga explicitamente outro nome. Ex.: pasta `~/projetos/videosavatar` → repo `linnoff88-dev/videosavatar` (NAO `videosavatar-guia`).
 - Se a pasta local ainda nao e um repo git, `git init` **nela mesma** e cria o remoto com o nome dela (`gh repo create linnoff88-dev/<nome-da-pasta> --source=. ...`). Se ja e um repo, so adiciona `guia/index.html` e publica — nao clone/crie outro.
-- GitHub Pages serve da **raiz** do repo (branch `main`, `/`); como o guia esta em `guia/`, a URL do card no portal e `https://linnoff88-dev.github.io/
-- **Compatibilidade (migracao A):** guias antigos publicados na **raiz** (`https://linnoff88-dev.github.io/ continuam validos — nao migre em massa. O padrao `guia/` vale para guias **novos** daqui pra frente.
+- GitHub Pages serve da **raiz** do repo (branch `main`, `/`); como o guia esta em `guia/`, a URL do card no portal e `https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/
+- **Compatibilidade (migracao A):** guias antigos publicados na **raiz** (`https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/ continuam validos — nao migre em massa. O padrao `guia/` vale para guias **novos** daqui pra frente.
 
 ## Fluxo
 
@@ -130,12 +130,12 @@ proprio projeto um link para o guia publicado. Assim quem chega pelo repo acha a
 pagina de uso.
 
 - Se ja existir um `README.md`, insira uma linha/secao proxima ao topo apontando
-  para a URL do Pages: `https://linnoff88-dev.github.io/
+  para a URL do Pages: `https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/
   Nao duplique se ja houver o link; atualize a URL se estiver diferente.
 - Se **nao** existir README, crie um minimo com titulo do projeto + a linha do guia.
 - **Banner no topo do README (padrao):** se `guia/assets/banner.jpg` existe, a primeira
   linha depois do `# titulo` e o banner clicavel apontando pro guia:
-  `[![<titulo>](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+  `[![<titulo>](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/
 - **README trilingue:** `README.md` (PT) + `README.en.md` + `README.es.md`, mesmo conteudo. A linha
   logo abaixo do titulo em cada um e o seletor:
   `**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**`.
@@ -146,14 +146,14 @@ pagina de uso.
   ```markdown
   ## 📖 Guia de uso
 
-  Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
+  Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/
   ```
 
 ## Invariantes de design (nao quebrar)
 
 Estes elementos sao a identidade do padrao — mantenha sempre:
 
-- **Acento ambar** `#E2A23B` (`--amb`) como cor primaria; **sky** `#38bdf8` (`--sky`) so para o link ARCKHÉ AI.
+- **Acento ambar** `#6C67BD` (`--amb`) como cor primaria; **sky** `#697B93` (`--sky`) so para o link ARCKHÉ AI.
 - **Nav ARCKHÉ**, identico em qualquer pagina: `logo ambar (emoji + nome)` + separador `|` + **`ARCKHÉ AI` em sky** (`target="_blank"` → `https://ARCKHÉ AI`) + separador `-` + **`PRO` em dourado/prateado** (`target="_blank"` → `https://ARCKHÉ.pro`) + itens de secao + **theme toggle** (🌙/☀️, preferencia salva no `localStorage`) + botao GitHub. Os links **ARCKHÉ AI e PRO no nav sao obrigatorios** (mesmo padrao do formato-curso v1/v2).
 - **Cor do PRO**: variavel `--pro` — `#cbd5e1` (prateado) no dark (`:root`), `#b45309` (dourado) no light (`body.light`). Classe `.pro` no nav (ja no `template.html`, ao lado de `.ARCKHÉ`).
 - **Light/dark** via `body.light` sobrescrevendo as variaveis CSS — nunca hard-code cores fora das variaveis.
@@ -252,7 +252,7 @@ Para verificar o conteudo publicado quando `curl` estiver bloqueado no ambiente,
 5. So o que existe no projeto e descrito (sem features inventadas).
 6. `guia/index.html` + `guia/assets/`; **deploy via GitHub Actions** (`.github/workflows/pages.yml` + `build_type=workflow`) — NAO legacy. `.nojekyll` na raiz por garantia. Nenhum `{{PLACEHOLDER}}` solto no HTML.
 7. Pages no ar (HTTP 200, run do Actions verde) e repo publico (com consentimento + sem segredos).
-8. **README do projeto tem link para o guia** (`https://linnoff88-dev.github.io/
+8. **README do projeto tem link para o guia** (`https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/
 9. **Tres idiomas:** `guia/en/index.html` e `guia/es/index.html` existem, respondem 200, seletor PT/EN/ES navega entre os tres (com `a.on` certo), imagens carregam, zero texto PT sobrando; `README.en.md` e `README.es.md` existem e os 3 READMEs tem o seletor de idioma.
 10. **Texto breve "o que e":** secao `#resumo` preenchida logo abaixo da hero (3-5 frases simples, sem `{{RESUMO}}` sobrando) nas 3 linguas, e `## O que é` / `## What it is` / `## Qué es` nos 3 READMEs.
 
@@ -293,7 +293,7 @@ A hero do guia e o topo do README usam um **banner promocional 16:9**. Desde 202
 **estilo padrao e `live`**, igual ao banner "Hoje tem live" do portal: sans geometrica limpa
 (tipo Montserrat), contraste de peso extra-bold x thin em branco, a palavra de `--destaque`
 enorme em dourado metalico chanfrado, texto a esquerda com filete dourado e cena
-cARCKHÉtografica escura/dourada a direita (`--sides`), `ARCKHÉ AI · https://linnoff88-dev.github.io/
+cARCKHÉtografica escura/dourada a direita (`--sides`), `ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/
 discreto no canto. **Segundo banner obrigatorio:** `--estilo grade --saida banner-grade` —
 layout classico (titulo no topo centralizado, fileira de 6 cartoes com objetos 3D dourados,
 faixa `ARCKHÉ AI · ...` embaixo) com a tipografia e a imagem do live (dourado fotografico,

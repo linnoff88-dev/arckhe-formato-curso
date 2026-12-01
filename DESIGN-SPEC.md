@@ -204,11 +204,11 @@ Cada `data-theme` declara `color-scheme: dark|light` → conserta scrollbars, in
 
 | `data-theme` | Nome | Valores-chave (verificados na PESQUISA) | `color-scheme` |
 |---|---|---|---|
-| *(none)* + `.dark` | **ARCKHÉ-dark** *(DEFAULT, = baseline intacta)* | `--bg #111827` · `--surface #1f2937` · `--surface-2 #374151` · `--text #e6e6e6` · `--text-muted #a8a8b3` · `--primary #FACC15` (âmbar) · `--accent-2 #38bdf8` (ciano) · `--border #374151`. Nunca `#000`/`#fff` puros. | dark |
+| *(none)* + `.dark` | **ARCKHÉ-dark** *(DEFAULT, = baseline intacta)* | `--bg #111827` · `--surface #1f2937` · `--surface-2 #374151` · `--text #e6e6e6` · `--text-muted #a8a8b3` · `--primary #FACC15` (âmbar) · `--accent-2 #697B93` (ciano) · `--border #374151`. Nunca `#000`/`#fff` puros. | dark |
 | *(none, `.dark` off)* | **claro** | `--bg #ffffff` · `--text #1a1a1a` (~16:1 AAA) · `--text-muted #6e6e6e` (piso seguro) · surfaces `#f8fafc`/`#f3f4f6` **sólidas** (nunca gradiente — regra de light-mode do baseline). **Âmbar de TEXTO → amber-700/-800**; âmbar só decorativo. | light |
 | `sepia` | **sépia / leitura** | `--bg #FBF0D9` · `--surface #F4E8CE` · `--text #5F4B32` (7.31:1 AAA) · `--text-muted #7A6650` · `--border #E0D2B0`. Acento de texto = marrom escurecido ou amber-800; âmbar saturado **só** fill/borda. | light |
 | `foco` | **foco** | Parte de dark/claro mas **reduz `--measure`** (coluna estreita), **aumenta `--leading`**, esconde cromo lateral (nav minimal, esconde stats decorativos), centraliza a prosa. **Nêo mexe na cor** — só densidade/medida/visibilidade. | herda |
-| `contraste` | **alto-contraste** (dark) | `--text #F5F7FA` sobre `--bg #0A0E14` (18.02:1) · âmbar `#FACC15` (12.63:1) · ciano `#38bdf8` (9.03:1) — todos AAA. Bordas visíveis em todos os cards/toggles; anel de foco reforçado. **Caminho a11y principal** (mais confiável que `forced-colors`). | dark |
+| `contraste` | **alto-contraste** (dark) | `--text #F5F7FA` sobre `--bg #0A0E14` (18.02:1) · âmbar `#FACC15` (12.63:1) · ciano `#697B93` (9.03:1) — todos AAA. Bordas visíveis em todos os cards/toggles; anel de foco reforçado. **Caminho a11y principal** (mais confiável que `forced-colors`). | dark |
 
 *Extra quase-de-graça (backlog):* **dim** — variar só L/S do hue ~215–221 da escada dark do ARCKHÉ; publicar só após re-checar contraste (fórmulas do web.dev sêo ilustrativas).
 

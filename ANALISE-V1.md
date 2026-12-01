@@ -127,7 +127,7 @@ cetico: **mexer pouco e cirurgicamente** (coerencia + a11y minima), nao reescrev
 8. **(Baixa) Desambiguar referencias-fonte** — DESIGN-SYSTEM cita `2cerebro`/`mastercodex`;
    MASTER/SVG citam `opus48/trilha4`. Indicar qual e a referencia canonica de cada
    dominio (SVG = opus48; design geral = mastercodex). (A1)
-9. **(Baixa) Notas de desambiguacao de tokens** — `#38bdf8` (sky-400) cobre tanto o link
+9. **(Baixa) Notas de desambiguacao de tokens** — `#697B93` (sky-400) cobre tanto o link
    ARCKHÉ AI quanto o ciano dos diagramas (mesmo token, papeis distintos); especificar
    `w-6 h-6` p/ numero de topico no checklist de trilha; mover a "Parte 5 / bordas dark"
    p/ fora da Sec.1.5 (Light Mode) ou renomear a secao. (A1)

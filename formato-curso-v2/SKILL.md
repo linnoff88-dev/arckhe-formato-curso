@@ -199,11 +199,11 @@ Estes 3 erros sao a orientacao de **aprendizagem visual + base de fundamentos** 
 | T6 | Rose | `text-rose-400`, `bg-rose-500/20`, `border-rose-500/30`, `from-rose-900/30` |
 
 Cores especiais:
-- **Primary (Yellow):** `#FACC15` / `text-primary` — Logo, CTAs, dicas (light mode: `#a16207`)
-- **Sky:** `text-sky-400` — Link ARCKHÉ AI (light mode: `#0369a1`)
+- **Primary (Yellow):** `#FACC15` / `text-primary` — Logo, CTAs, dicas (light mode: `#AA85B1`)
+- **Sky:** `text-sky-400` — Link ARCKHÉ AI (light mode: `#697B93`)
 - **PRO:** `text-amber-700 dark:text-slate-300` — Link PRO ao lado do ARCKHÉ AI, linkando `https://ARCKHÉ.pro` (dourado no light, prateado no dark)
 - **Red:** `text-red-400` — "Nao fazer", erros, alertas
-- **Ciano (diagramas):** `#38bdf8` — cor SECUNDARIA dos SVGs futuristas (agentes, ramo paralelo, fluxo de volta). A cor PRIMARIA do diagrama e sempre a cor da trilha. Ver `references/SVG-FUTURISTA.md`.
+- **Ciano (diagramas):** `#697B93` — cor SECUNDARIA dos SVGs futuristas (agentes, ramo paralelo, fluxo de volta). A cor PRIMARIA do diagrama e sempre a cor da trilha. Ver `references/SVG-FUTURISTA.md`.
 
 **Light mode:** Cada cor de acento tem uma versao mais escura para contraste em fundo claro. Amber e Rose usam tons -800 (mais escuros que as demais) porque ficam intensos demais em -600. Ver Sec. 1.5 do MASTER para tabela completa.
 

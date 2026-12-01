@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="ARCKHÉ-course" content="demo">
@@ -18,7 +19,8 @@
   <title>Trilha 1 - Fundamentos | Curso Demo</title>
 
   <!-- ===================================================================
-       1) ANTI-FOUC: script BLOQUEANTE, PRIMEIRO no <head>, ANTES do Tailwind
+       1) ANTI-FOUC: script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES do Tailwind
           e de qualquer <style>/<link>. Le ARCKHÉ.prefs (global) e aplica
           .dark + data-theme + CSS vars de leitura ANTES do primeiro paint.
           try/catch total => default dark no erro (preserva a ARCKHÉÉ).
@@ -104,7 +106,7 @@
       theme: {
         extend: {
           colors: {
-            primary: '#FACC15',
+            primary: '#6C67BD',
             dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' },
             emerald: { 400: '#34d399', 500: '#10b981', 600: '#059669' },
             blue:    { 400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb' },
@@ -155,15 +157,15 @@
 
     /* Parte 3 - Remove gradientes + cores especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
 
     /* Parte 4 - Navbar */
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
@@ -405,14 +407,14 @@
                 <path d="M0 0 L7 3 L0 6 Z" fill="#34d399"/>
               </marker>
               <marker id="t1hero-arrow2" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
-                <path d="M0 0 L7 3 L0 6 Z" fill="#38bdf8"/>
+                <path d="M0 0 L7 3 L0 6 Z" fill="#697B93"/>
               </marker>
             </defs>
             <rect x="1" y="1" width="358" height="258" rx="16" fill="url(#t1hero-grad)" stroke="#1f2937"/>
             <g font-family="Inter,sans-serif" font-size="13">
               <!-- entrada -->
-              <rect x="28" y="28" width="116" height="38" rx="9" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-              <text x="86" y="52" fill="#38bdf8" text-anchor="middle">Prompt cru</text>
+              <rect x="28" y="28" width="116" height="38" rx="9" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+              <text x="86" y="52" fill="#697B93" text-anchor="middle">Prompt cru</text>
 
               <!-- modulo 1.1 -->
               <rect x="28" y="96" width="150" height="44" rx="10" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
@@ -437,7 +439,7 @@
               <path d="M103 140 C 103 172, 150 184, 162 196" stroke="#34d399" stroke-width="1.8" fill="none" marker-end="url(#t1hero-arrow)"/>
 
               <!-- ciclo de iteracao (ramo ciano de volta) -->
-              <path d="M110 216 C 40 210, 40 130, 28 118" stroke="#38bdf8" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#t1hero-arrow2)"/>
+              <path d="M110 216 C 40 210, 40 130, 28 118" stroke="#697B93" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#t1hero-arrow2)"/>
               <text x="40" y="172" fill="#7a8aa0" font-size="10" transform="rotate(-90 40 172)">iterar</text>
             </g>
           </svg>

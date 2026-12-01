@@ -40,7 +40,7 @@
 | T5 Teal | `#2dd4bf` | `#14b8a6` | `#0c1f1c` |
 | T6 Rose | `#fb7185` | `#f43f5e` | `#2a0f16` |
 
-- **Secundária (ciano):** stroke `#38bdf8`, fill `#0e1b26`, texto `#9ad6ff`/`#bfe6ff`.
+- **Secundária (ciano):** stroke `#697B93`, fill `#0e1b26`, texto `#9ad6ff`/`#bfe6ff`.
 - **Neutro:** stroke `#9ca3af`, fill `#26201a`, texto `#e5e7eb`.
 - **Texto sobre primária:** use a própria cor primária (títulos) + um tom claro dela para legendas.
 
@@ -64,7 +64,7 @@ Coloque os `defs` dentro do primeiro `<svg>` da página (ou repita por SVG com `
     <circle cx="1.3" cy="1.3" r="1.3" fill="#f59e0b" opacity="0.12"/>
   </pattern>
   <marker id="ID-ah"  markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#fbbf24"/></marker>
-  <marker id="ID-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"/></marker>
+  <marker id="ID-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"/></marker>
 </defs>
 ```
 
@@ -101,7 +101,7 @@ Um nó de origem → vários nós paralelos (ciano, pulsando) → um nó de resu
     <path d="M196,120 C300,120 320,161 452,161" marker-end="url(#ID-ah)"/>
     <path d="M196,120 C300,120 320,202 452,202" marker-end="url(#ID-ah)"/>
   </g>
-  <g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.55">
+  <g fill="none" stroke="#697B93" stroke-width="2" opacity="0.55">
     <path d="M588,38  C700,38 720,120 800,120" marker-end="url(#ID-ahc)"/>
     <path d="M588,79  C700,79 720,120 800,120" marker-end="url(#ID-ahc)"/>
     <path d="M588,120 L800,120" marker-end="url(#ID-ahc)"/>
@@ -112,11 +112,11 @@ Um nó de origem → vários nós paralelos (ciano, pulsando) → um nó de resu
   <text x="118" y="114" text-anchor="middle" fill="#fbbf24" font-family="Inter,sans-serif" font-weight="700" font-size="20">Origem</text>
   <text x="118" y="134" text-anchor="middle" fill="#fcd9a0" font-family="Inter,sans-serif" font-size="12.5">orquestrador</text>
   <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
-    <g class="wf-a"><rect x="452" y="22"  width="136" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="520" y="43"  text-anchor="middle" fill="#bfe6ff">agente</text></g>
-    <g class="wf-a"><rect x="452" y="63"  width="136" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="520" y="84"  text-anchor="middle" fill="#bfe6ff">agente</text></g>
-    <g class="wf-a"><rect x="452" y="104" width="136" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="520" y="125" text-anchor="middle" fill="#bfe6ff">agente</text></g>
-    <g class="wf-a"><rect x="452" y="145" width="136" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="520" y="166" text-anchor="middle" fill="#bfe6ff">agente</text></g>
-    <g class="wf-a"><rect x="452" y="186" width="136" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="520" y="207" text-anchor="middle" fill="#bfe6ff">agente …</text></g>
+    <g class="wf-a"><rect x="452" y="22"  width="136" height="32" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="520" y="43"  text-anchor="middle" fill="#bfe6ff">agente</text></g>
+    <g class="wf-a"><rect x="452" y="63"  width="136" height="32" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="520" y="84"  text-anchor="middle" fill="#bfe6ff">agente</text></g>
+    <g class="wf-a"><rect x="452" y="104" width="136" height="32" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="520" y="125" text-anchor="middle" fill="#bfe6ff">agente</text></g>
+    <g class="wf-a"><rect x="452" y="145" width="136" height="32" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="520" y="166" text-anchor="middle" fill="#bfe6ff">agente</text></g>
+    <g class="wf-a"><rect x="452" y="186" width="136" height="32" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="520" y="207" text-anchor="middle" fill="#bfe6ff">agente …</text></g>
   </g>
   <g filter="url(#ID-glow)"><rect x="800" y="88" width="156" height="64" rx="14" fill="#1f1604" stroke="url(#ID-grad)" stroke-width="2.5"/></g>
   <text x="878" y="118" text-anchor="middle" fill="#fbbf24" font-family="Inter,sans-serif" font-weight="700" font-size="16">Resultado</text>

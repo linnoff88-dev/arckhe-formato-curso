@@ -347,7 +347,7 @@ Persistencia em **`localStorage`** (o curso abre `file://`, sem backend). Tudo e
 | Eixo | **v2 (atual)** | **v3** | Por que rompe |
 |---|---|---|---|
 | **Base de cor** | Dark premium `#111827`, body | **Papel quente** `oklch(0.971…)` (~`#f4efe4`), claro/sepia/escuro | Reading-mode como default; rebaixa contraste agressivo (Tufte/Safari). Escuro vira so 1 tema. |
-| **Acento** | Ambar `#FACC15` + ciano `#38bdf8` (glow, banho de cor) | **Um** acento de tinta `oklch(0.385 0.075 255)`, reservado a estado/figura | Cor = 1 proposito funcional, nunca decoracao. Calma vem da ausencia de cor competindo. |
+| **Acento** | Ambar `#FACC15` + ciano `#697B93` (glow, banho de cor) | **Um** acento de tinta `oklch(0.385 0.075 255)`, reservado a estado/figura | Cor = 1 proposito funcional, nunca decoracao. Calma vem da ausencia de cor competindo. |
 | **Trilhas** | 6 cores neon banhando a pagina | Rotulo + filete + `--accent` girado em **hue** (croma baixo) | Identidade por fio, nao por banho. Monocromatico domina. |
 | **Tipografia** | **Inter** unica (sans) | **Spectral + Source Serif 4** (+ IBM Plex Mono, Atkinson a11y) | Leitura e a decisao no.1; serif de corpo para sessao longa; assinatura editorial (Quanta). |
 | **Largura** | coluna variavel / cards largos | **62-70ch** travado | A restricao **cria** a margem onde a profundidade vive. |

@@ -15,7 +15,7 @@ python3 - "$SKILL/modelo/conteudo/pt/curso.json" "$DEST/conteudo/pt/curso.json" 
 import json, sys
 src, dst, slug, nome = sys.argv[1:]
 c = json.load(open(src))
-c["id"], c["nome"], c["url"] = slug, nome, f"https://linnoff88-dev.github.io/arckhe-{slug}/"
+c["id"], c["nome"], c["url"] = slug, nome, f"https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/arckhe-{slug}/"
 c["videos"] = {}  # cada curso declara os seus vídeos
 c["inicio"]["numeros"], c["inicio"]["blocos"] = [], []
 json.dump(c, open(dst, "w"), ensure_ascii=False, indent=2)

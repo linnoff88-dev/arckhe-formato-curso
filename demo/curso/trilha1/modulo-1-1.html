@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="ARCKHÉ-course" content="demo">
@@ -18,7 +19,8 @@
   <title>Modulo 1.1 - Fundamentos de Engenharia de Prompts | Curso Demo</title>
 
   <!-- ===================================================================
-       1) ANTI-FOUC: script BLOQUEANTE, PRIMEIRO no <head>, ANTES do Tailwind
+       1) ANTI-FOUC: script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES do Tailwind
           e de qualquer <style>/<link>. Le ARCKHÉ.prefs (global) e aplica
           .dark + data-theme + CSS vars de leitura ANTES do primeiro paint.
           try/catch total => default dark no erro (preserva a ARCKHÉÉ).
@@ -104,7 +106,7 @@
       theme: {
         extend: {
           colors: {
-            primary: '#FACC15',
+            primary: '#6C67BD',
             dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' },
             emerald: { 400: '#34d399', 500: '#10b981', 600: '#059669' },
             blue:    { 400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb' },
@@ -154,15 +156,15 @@
 
     /* Parte 3 - Remove gradientes + cores especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
 
     /* Parte 4 - Navbar */
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
@@ -496,10 +498,10 @@
                 <text x="99" y="88" fill="#34d399" font-weight="600" text-anchor="middle">Contexto</text>
                 <rect x="24" y="108" width="150" height="34" rx="8" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
                 <text x="99" y="130" fill="#34d399" font-weight="600" text-anchor="middle">Tarefa</text>
-                <rect x="24" y="150" width="150" height="34" rx="8" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-                <text x="99" y="172" fill="#38bdf8" font-weight="600" text-anchor="middle">Formato</text>
-                <rect x="24" y="190" width="150" height="28" rx="8" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-                <text x="99" y="209" fill="#38bdf8" font-weight="600" text-anchor="middle">Exemplos</text>
+                <rect x="24" y="150" width="150" height="34" rx="8" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+                <text x="99" y="172" fill="#697B93" font-weight="600" text-anchor="middle">Formato</text>
+                <rect x="24" y="190" width="150" height="28" rx="8" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+                <text x="99" y="209" fill="#697B93" font-weight="600" text-anchor="middle">Exemplos</text>
               </g>
               <!-- conexoes -->
               <g stroke="#34d399" stroke-width="1.6" fill="none" opacity="0.8">
@@ -507,7 +509,7 @@
                 <path d="M174 83 C 240 83, 250 112, 320 115"/>
                 <path d="M174 125 C 250 125, 270 116, 320 115"/>
               </g>
-              <g stroke="#38bdf8" stroke-width="1.6" fill="none" opacity="0.8">
+              <g stroke="#697B93" stroke-width="1.6" fill="none" opacity="0.8">
                 <path d="M174 167 C 250 167, 270 118, 320 115"/>
                 <path d="M174 204 C 250 204, 270 120, 320 115"/>
               </g>
@@ -517,12 +519,12 @@
                 <text x="395" y="112" fill="#e6e6e6" font-weight="600" text-anchor="middle">Modelo</text>
                 <text x="395" y="130" fill="#a8a8b3" font-size="11" text-anchor="middle">de linguagem</text>
               </g>
-              <path d="M470 115 H 560" stroke="#38bdf8" stroke-width="1.8" fill="none" marker-end="url(#m11t1-arrow)"/>
+              <path d="M470 115 H 560" stroke="#697B93" stroke-width="1.8" fill="none" marker-end="url(#m11t1-arrow)"/>
               <marker id="m11t1-arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
-                <path d="M0 0 L7 3 L0 6 Z" fill="#38bdf8"/>
+                <path d="M0 0 L7 3 L0 6 Z" fill="#697B93"/>
               </marker>
-              <rect x="556" y="92" width="64" height="46" rx="10" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-              <text x="588" y="119" fill="#38bdf8" font-weight="600" font-size="12" text-anchor="middle">Resposta</text>
+              <rect x="556" y="92" width="64" height="46" rx="10" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+              <text x="588" y="119" fill="#697B93" font-weight="600" font-size="12" text-anchor="middle">Resposta</text>
             </g>
           </svg>
           <figcaption class="text-sm text-neutral-400 mt-3">
@@ -578,8 +580,8 @@
             <rect x="1" y="1" width="638" height="198" rx="16" fill="#0b1220" fill-opacity="0.35" stroke="#1f2937"/>
             <g font-family="Inter,sans-serif" font-size="12">
               <text x="150" y="30" fill="#a8a8b3" text-anchor="middle">Sem papel</text>
-              <circle cx="150" cy="55" r="8" fill="#38bdf8"/>
-              <g stroke="#38bdf8" stroke-width="1.4" opacity="0.6" fill="none">
+              <circle cx="150" cy="55" r="8" fill="#697B93"/>
+              <g stroke="#697B93" stroke-width="1.4" opacity="0.6" fill="none">
                 <path d="M150 63 L70 150"/><path d="M150 63 L120 165"/><path d="M150 63 L180 165"/>
                 <path d="M150 63 L230 150"/><path d="M150 63 L40 110"/><path d="M150 63 L260 110"/>
               </g>
@@ -654,10 +656,10 @@
                aria-label="Um pedido vago se ramifica em saidas diferentes; um pedido unico e especifico leva a uma unica saida previsivel.">
             <rect x="1" y="1" width="638" height="168" rx="16" fill="#0b1220" fill-opacity="0.35" stroke="#1f2937"/>
             <g font-family="Inter,sans-serif" font-size="12">
-              <rect x="24" y="60" width="150" height="44" rx="10" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-              <text x="99" y="80" fill="#38bdf8" text-anchor="middle">Pedido vago</text>
+              <rect x="24" y="60" width="150" height="44" rx="10" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+              <text x="99" y="80" fill="#697B93" text-anchor="middle">Pedido vago</text>
               <text x="99" y="96" fill="#7a8aa0" text-anchor="middle" font-size="10">"fale sobre X"</text>
-              <g stroke="#38bdf8" stroke-width="1.5" fill="none" opacity="0.7">
+              <g stroke="#697B93" stroke-width="1.5" fill="none" opacity="0.7">
                 <path d="M174 75 C 220 60, 240 40, 300 36"/>
                 <path d="M174 82 C 220 82, 250 82, 300 82"/>
                 <path d="M174 90 C 220 105, 240 125, 300 128"/>
@@ -735,17 +737,17 @@
             <g font-family="Inter,sans-serif" font-size="12">
               <rect x="24" y="70" width="120" height="40" rx="10" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-width="2"/>
               <text x="84" y="94" fill="#34d399" font-weight="600" text-anchor="middle">Conteudo</text>
-              <g stroke="#38bdf8" stroke-width="1.5" fill="none" opacity="0.8">
+              <g stroke="#697B93" stroke-width="1.5" fill="none" opacity="0.8">
                 <path d="M144 80 C 200 50, 230 40, 290 40"/>
                 <path d="M144 90 C 200 90, 230 90, 290 90"/>
                 <path d="M144 100 C 200 130, 230 140, 290 140"/>
               </g>
-              <rect x="290" y="22" width="150" height="36" rx="8" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-              <text x="365" y="44" fill="#38bdf8" text-anchor="middle">Lista de bullets</text>
-              <rect x="290" y="72" width="150" height="36" rx="8" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-              <text x="365" y="94" fill="#38bdf8" text-anchor="middle">Tabela markdown</text>
-              <rect x="290" y="122" width="150" height="36" rx="8" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-              <text x="365" y="144" fill="#38bdf8" text-anchor="middle">JSON estruturado</text>
+              <rect x="290" y="22" width="150" height="36" rx="8" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+              <text x="365" y="44" fill="#697B93" text-anchor="middle">Lista de bullets</text>
+              <rect x="290" y="72" width="150" height="36" rx="8" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+              <text x="365" y="94" fill="#697B93" text-anchor="middle">Tabela markdown</text>
+              <rect x="290" y="122" width="150" height="36" rx="8" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+              <text x="365" y="144" fill="#697B93" text-anchor="middle">JSON estruturado</text>
               <text x="470" y="78" fill="#a8a8b3" font-size="11">Destino define</text>
               <text x="470" y="96" fill="#a8a8b3" font-size="11">a escolha</text>
             </g>
@@ -824,13 +826,13 @@
 
               <line x1="260" y1="30" x2="260" y2="145" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="4 4"/>
 
-              <rect x="300" y="60" width="80" height="34" rx="8" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-              <text x="340" y="82" fill="#38bdf8" text-anchor="middle">in nova</text>
-              <path d="M380 77 H 430" stroke="#38bdf8" stroke-width="2" marker-end="url(#m11t5-a)"/>
+              <rect x="300" y="60" width="80" height="34" rx="8" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+              <text x="340" y="82" fill="#697B93" text-anchor="middle">in nova</text>
+              <path d="M380 77 H 430" stroke="#697B93" stroke-width="2" marker-end="url(#m11t5-a)"/>
               <rect x="430" y="56" width="160" height="42" rx="10" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-width="2" filter="url(#m11t5-glow)"/>
               <text x="510" y="74" fill="#e6e6e6" text-anchor="middle" font-weight="600">out no mesmo</text>
               <text x="510" y="90" fill="#a8a8b3" text-anchor="middle" font-size="11">padrao</text>
-              <marker id="m11t5-a" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#38bdf8"/></marker>
+              <marker id="m11t5-a" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#697B93"/></marker>
             </g>
           </svg>
           <figcaption class="text-sm text-neutral-400 mt-3">Os pares resolvidos sao o molde; a entrada nova herda o formato deles.</figcaption>
@@ -884,7 +886,7 @@
               <rect x="20" y="60" width="96" height="40" rx="10" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
               <text x="68" y="84" fill="#34d399" text-anchor="middle" font-weight="600">Problema</text>
 
-              <path d="M116 80 C 150 30, 470 30, 524 70" stroke="#38bdf8" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#m11t6-a)"/>
+              <path d="M116 80 C 150 30, 470 30, 524 70" stroke="#697B93" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#m11t6-a)"/>
               <text x="320" y="28" fill="#7a8aa0" text-anchor="middle" font-size="11">atalho direto (erra mais)</text>
 
               <rect x="170" y="60" width="80" height="40" rx="9" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
@@ -959,17 +961,17 @@
               <text x="120" y="67" fill="#34d399" font-weight="600" text-anchor="middle">Escrever</text>
               <rect x="460" y="40" width="120" height="44" rx="10" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
               <text x="520" y="67" fill="#34d399" font-weight="600" text-anchor="middle">Rodar</text>
-              <rect x="460" y="116" width="120" height="44" rx="10" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-              <text x="520" y="143" fill="#38bdf8" font-weight="600" text-anchor="middle">Avaliar</text>
+              <rect x="460" y="116" width="120" height="44" rx="10" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+              <text x="520" y="143" fill="#697B93" font-weight="600" text-anchor="middle">Avaliar</text>
               <rect x="60" y="116" width="120" height="44" rx="10" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-width="2" filter="url(#m11t7-glow)"/>
               <text x="120" y="143" fill="#e6e6e6" font-weight="600" text-anchor="middle">Ajustar 1x</text>
 
               <path d="M180 62 H 456" stroke="#34d399" stroke-width="1.8" fill="none" marker-end="url(#m11t7-a)"/>
-              <path d="M520 84 V 112" stroke="#38bdf8" stroke-width="1.8" fill="none" marker-end="url(#m11t7-a2)"/>
-              <path d="M460 138 H 184" stroke="#38bdf8" stroke-width="1.8" fill="none" marker-end="url(#m11t7-a2)"/>
+              <path d="M520 84 V 112" stroke="#697B93" stroke-width="1.8" fill="none" marker-end="url(#m11t7-a2)"/>
+              <path d="M460 138 H 184" stroke="#697B93" stroke-width="1.8" fill="none" marker-end="url(#m11t7-a2)"/>
               <path d="M120 116 V 88" stroke="#34d399" stroke-width="1.8" fill="none" marker-end="url(#m11t7-a)"/>
               <marker id="m11t7-a" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#34d399"/></marker>
-              <marker id="m11t7-a2" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#38bdf8"/></marker>
+              <marker id="m11t7-a2" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#697B93"/></marker>
               <text x="320" y="185" fill="#7a8aa0" text-anchor="middle" font-size="11">um loop fechado, uma variavel por volta</text>
             </g>
           </svg>

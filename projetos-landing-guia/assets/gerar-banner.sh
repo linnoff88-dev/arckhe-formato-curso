@@ -35,7 +35,7 @@ REPO="$(realpath "$REPO")"  # evita SLUG "." com --repo .
 LINE="${LINE:-}"; TILES="${TILES:-}"; SLUG="${SLUG:-$(basename "$REPO")}"
 ESTILO="${ESTILO:-live}"; DESTAQUE="${DESTAQUE:-${TITLE##* }}"  # default: última palavra do título
 case "$ESTILO" in live|grade|opus) ;; *) echo "--estilo deve ser live, grade ou opus"; exit 2;; esac
-SAIDA="${SAIDA:-banner}"; LANGB="${LANGB:-pt}"; RODAPE="${RODAPE:-ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-$SLUG}"
+SAIDA="${SAIDA:-banner}"; LANGB="${LANGB:-pt}"; RODAPE="${RODAPE:-ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/arckhe-$SLUG}"
 case "$LANGB" in pt) IDIOMA="português";; en) IDIOMA="inglês";; es) IDIOMA="espanhol";; *) echo "--lang deve ser pt, en ou es"; exit 2;; esac
 if [ "$ESTILO" = live ] || [ "$ESTILO" = grade ]; then
   SIDES="${SIDES:-um objeto 3D brilhante que representa o tema, sobre uma mesa ou pedestal num ambiente de estúdio escuro}"

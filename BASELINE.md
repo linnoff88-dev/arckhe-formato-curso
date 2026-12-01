@@ -99,7 +99,7 @@ Inventario completo dos componentes que a skill especifica (com a secao-fonte no
 
 ### 2.6 SVG futurista (biblioteca ilustrativa)
 Biblioteca dedicada (`SVG-FUTURISTA.md`) — diagramas vetoriais inline, cor primaria = cor da trilha,
-secundaria = ciano `#38bdf8`, glow contido, grid de pontos, `role="img"`+`aria-label`, animacao so sob
+secundaria = ciano `#697B93`, glow contido, grid de pontos, `role="img"`+`aria-label`, animacao so sob
 `prefers-reduced-motion: no-preference`. **Defs compartilhados**: gradient, filtro glow (`stdDeviation 1.8`),
 pattern grid, markers de seta (cor + ciano).
 
@@ -221,10 +221,10 @@ aprendizagem, nao em estetica — a estetica ja e forte.)
 ### 5.2 Cores especiais
 | Cor | Dark | Light | Uso |
 |---|---|---|---|
-| **Primary (Yellow)** | `#FACC15` / `text-primary` | `#a16207` (amber-700) | Logo, CTAs, dicas/tip box |
-| **Sky** | `#38bdf8` / `text-sky-400` | `#0369a1` (sky-700) | Link ARCKHÉ AI |
+| **Primary (Yellow)** | `#FACC15` / `text-primary` | `#AA85B1` (amber-700) | Logo, CTAs, dicas/tip box |
+| **Sky** | `#697B93` / `text-sky-400` | `#697B93` (sky-700) | Link ARCKHÉ AI |
 | **Red** | `#f87171` / `text-red-400` | — | Erros, "nao fazer", alertas |
-| **Ciano (diagramas)** | `#38bdf8` | — | Cor SECUNDARIA dos SVGs (agentes, ramo paralelo) |
+| **Ciano (diagramas)** | `#697B93` | — | Cor SECUNDARIA dos SVGs (agentes, ramo paralelo) |
 
 ### 5.3 Paleta neutra (dark scale customizada no Tailwind config)
 `dark-900 #111827` (fundo) · `dark-800 #1f2937` (cards) · `dark-700 #374151` (internos) ·
