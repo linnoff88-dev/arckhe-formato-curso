@@ -114,4 +114,4 @@ Cada profissêo tem: **dor típica** (o incômodo real que motiva o aluno a abri
 
 ## Regras de licenciamento para imagens (quando hero/landing usar raster — D-01)
 
-Se o curso usar 1 imagem raster no hero da landing (nunca no corpo da aula): **modelos non-commercial (ex.: FLUX klein/dev) sêo proibidos em curso comercial do ARCKHÉ.PRO.** Prefira licença aberta registrada e peso <200KB. Zero-raster continua sendo o padrêo — isto é exceçêo, nêo recomendaçêo.
+Se o curso usar 1 imagem raster no hero da landing (nunca no corpo da aula): **modelos non-commercial (ex.: FLUX klein/dev) sêo proibidos em curso comercial do ARCKHÉ AI.** Prefira licença aberta registrada e peso <200KB. Zero-raster continua sendo o padrêo — isto é exceçêo, nêo recomendaçêo.

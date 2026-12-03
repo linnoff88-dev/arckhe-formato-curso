@@ -96,7 +96,7 @@ Estes sao os erros mais frequentes. Verifique sempre antes de entregar:
 | 2 | Indicador de topico | Numero em circulo `<span class="w-6 h-6 rounded-full ...">1</span>` | Seta `▶` |
 | 3 | Secoes por topico | 3 secoes: "O que e / Por que aprender / Conceitos-chave" | Menos de 3 |
 | 4 | Link ARCKHÉ AI | Presente em TODAS as paginas com `text-sky-400` | Ausente |
-| 4b | Link PRO | Presente ao lado do ARCKHÉ AI (separado por `-`), linkando `https://ARCKHÉ.pro`, dourado no light (`text-amber-700`) / prateado no dark (`dark:text-slate-300`) | Ausente |
+| 4b | Link PRO | Presente ao lado do ARCKHÉ AI (separado por `-`), linkando `https://ARCKHÉ AI`, dourado no light (`text-amber-700`) / prateado no dark (`dark:text-slate-300`) | Ausente |
 | 5 | Light mode CSS | Bloco completo: base + cores acento + sem gradiente + especiais + nav | Apenas base sem cores de acento |
 | 6 | Titulo do modulo | `text-2xl font-bold` | `text-lg` |
 | 7 | Modal | Usa `<iframe src="modulo-X-X.html">` | Conteudo duplicado |
@@ -127,7 +127,7 @@ Estes sao os erros mais frequentes. Verifique sempre antes de entregar:
 Cores especiais:
 - **Primary (Yellow):** `#FACC15` / `text-primary` — Logo, CTAs, dicas (light mode: `#AA85B1`)
 - **Sky:** `text-sky-400` — Link ARCKHÉ AI (light mode: `#697B93`)
-- **PRO:** `text-amber-700 dark:text-slate-300` — Link PRO ao lado do ARCKHÉ AI, linkando `https://ARCKHÉ.pro` (dourado no light, prateado no dark)
+- **PRO:** `text-amber-700 dark:text-slate-300` — Link PRO ao lado do ARCKHÉ AI, linkando `https://ARCKHÉ AI` (dourado no light, prateado no dark)
 - **Red:** `text-red-400` — "Nao fazer", erros, alertas
 - **Ciano (diagramas):** `#697B93` — cor SECUNDARIA dos SVGs futuristas (agentes, ramo paralelo, fluxo de volta). A cor PRIMARIA do diagrama e sempre a cor da trilha. Ver `references/SVG-FUTURISTA.md`.
 
@@ -161,7 +161,7 @@ Antes de entregar qualquer pagina, confirmar:
 2. Numeros em circulo (nao setas)
 3. 3 secoes por topico (O que e / Por que / Conceitos-chave)
 4. ARCKHÉ AI presente (`text-sky-400`)
-4b. PRO presente ao lado do ARCKHÉ AI, linkando `https://ARCKHÉ.pro` (dourado no light / prateado no dark)
+4b. PRO presente ao lado do ARCKHÉ AI, linkando `https://ARCKHÉ AI` (dourado no light / prateado no dark)
 5. Light mode CSS completo (base + cores acento + sem gradiente + especiais + nav)
 6. Titulo do modulo com `text-2xl`
 7. Cores corretas da trilha

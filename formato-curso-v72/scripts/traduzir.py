@@ -68,7 +68,7 @@ Rules:
 - Audience: {publico}, reading on a phone.
   Plain, warm, direct, short sentences; address the reader as "you" ({tu}). Keep the same length and tone; no hype.
 - Keep EXACTLY: HTML tags and attributes (<b>, <code>, <a href="...">, <br>, <pre>, <ul>...), URLs, numbers, emoji,
-  product names (ARCKHÉ AI, ARCKHÉ.PRO, OSWork, INTELECTO, Jarvis, ARCKHÉccbot, Claude Code, Codex, OpenRouter, Ollama,
+  product names (ARCKHÉ AI, ARCKHÉ AI, OSWork, INTELECTO, Jarvis, ARCKHÉccbot, Claude Code, Codex, OpenRouter, Ollama,
   Telegram, GitHub, VPS, r7e, r7ex, promoavatar, finviral, advviral, saudeviral), file and folder names
   (README.md, AGENTS.md, .env, meu-jarvis.md, entrada/, rodando/, feito/, falhou/ ...), commands, flags, paths, variables.
 - Text inside <code>...</code> stays as is unless it is plain Portuguese prose. A placeholder in square brackets

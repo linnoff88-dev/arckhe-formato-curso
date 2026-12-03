@@ -57,7 +57,7 @@ HARD RULES
   translate only the human text. Keep HTML entities like &lt; &gt; &amp; as entities.
 - Keep leading/trailing spaces and line breaks exactly. Keep placeholders like {{n}} untouched.
 - Text between &lt; and &gt; is a fill-in hint for the student: translate the words inside, keep the &lt; &gt;.
-- Brand/product names stay: ARCKHÉ AI, ARCKHÉ.PRO, PRO, OSWork, ChatGPT, Word, Google Drive.
+- Brand/product names stay: ARCKHÉ AI, ARCKHÉ AI, PRO, OSWork, ChatGPT, Word, Google Drive.
 - Audience: adult beginners (30+) who never programmed, reading on a phone. Plain, warm, adult, direct language; short sentences;
   address the reader as "you" ({tu}). No hype, never infantilize.
 - Do not introduce platform jargon: terminal, install, script, server, repository, commit, branch, Git, JSON, pipeline,

@@ -154,7 +154,7 @@ pagina de uso.
 Estes elementos sao a identidade do padrao — mantenha sempre:
 
 - **Acento ambar** `#6C67BD` (`--amb`) como cor primaria; **sky** `#697B93` (`--sky`) so para o link ARCKHÉ AI.
-- **Nav ARCKHÉ**, identico em qualquer pagina: `logo ambar (emoji + nome)` + separador `|` + **`ARCKHÉ AI` em sky** (`target="_blank"` → `https://ARCKHÉ AI`) + separador `-` + **`PRO` em dourado/prateado** (`target="_blank"` → `https://ARCKHÉ.pro`) + itens de secao + **theme toggle** (🌙/☀️, preferencia salva no `localStorage`) + botao GitHub. Os links **ARCKHÉ AI e PRO no nav sao obrigatorios** (mesmo padrao do formato-curso v1/v2).
+- **Nav ARCKHÉ**, identico em qualquer pagina: `logo ambar (emoji + nome)` + separador `|` + **`ARCKHÉ AI` em sky** (`target="_blank"` → `https://ARCKHÉ AI`) + separador `-` + **`PRO` em dourado/prateado** (`target="_blank"` → `https://ARCKHÉ AI`) + itens de secao + **theme toggle** (🌙/☀️, preferencia salva no `localStorage`) + botao GitHub. Os links **ARCKHÉ AI e PRO no nav sao obrigatorios** (mesmo padrao do formato-curso v1/v2).
 - **Cor do PRO**: variavel `--pro` — `#cbd5e1` (prateado) no dark (`:root`), `#b45309` (dourado) no light (`body.light`). Classe `.pro` no nav (ja no `template.html`, ao lado de `.ARCKHÉ`).
 - **Light/dark** via `body.light` sobrescrevendo as variaveis CSS — nunca hard-code cores fora das variaveis.
 - **Fontes Google**: Sora (titulos), Inter (corpo), JetBrains Mono (codigo).
@@ -245,7 +245,7 @@ Para verificar o conteudo publicado quando `curl` estiver bloqueado no ambiente,
 
 ## Checklist final
 
-1. Nav tem logo ambar + **ARCKHÉ AI em sky** (`target="_blank"`) + **PRO em dourado(claro)/prateado(dark)** (`target="_blank"` → `https://ARCKHÉ.pro`) + theme toggle + GitHub.
+1. Nav tem logo ambar + **ARCKHÉ AI em sky** (`target="_blank"`) + **PRO em dourado(claro)/prateado(dark)** (`target="_blank"` → `https://ARCKHÉ AI`) + theme toggle + GitHub.
 2. Toggle dark/light funciona e salva preferencia.
 3. Footer tem **ARCKHÉ AI**.
 4. **Guia sem parte tecnica** (nenhum comando/arquivo/config na pagina); tem `#comecar` com o pedido para colar na IA e botao "Copiar"; o README tem `## Instalaçêo técnica` com **comandos reais** do projeto.

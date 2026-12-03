@@ -21,7 +21,7 @@
 - [ ] **Numeros em circulo** - NAO esta usando setas nos topicos
 - [ ] **3 secoes por topico** - Cada topico tem: O que e / Por que aprender / Conceitos-chave
 - [ ] **ARCKHÉ AI presente** - Link com `text-sky-400` ao lado do logo
-- [ ] **PRO presente** - Link ao lado do ARCKHÉ AI (separado por `-`), linkando `https://ARCKHÉ.pro`, dourado no light (`text-amber-700`) / prateado no dark (`dark:text-slate-300`)
+- [ ] **PRO presente** - Link ao lado do ARCKHÉ AI (separado por `-`), linkando `https://ARCKHÉ AI`, dourado no light (`text-amber-700`) / prateado no dark (`dark:text-slate-300`)
 - [ ] **Light mode CSS** - Bloco completo: base + cores acento da trilha + sem gradiente + especiais + nav (ver Sec. 1.5)
 - [ ] **Titulo modulo** - Usando `text-2xl font-bold`
 - [ ] **TODOS modulos completos** - TODOS os modulos (1.1 a 1.8) devem ter topicos expandiveis, NAO apenas header+botao
@@ -45,7 +45,7 @@
 - [ ] Separador `|` entre logo e ARCKHÉ AI
 - [ ] Link ARCKHÉ AI com `text-sky-400 hover:text-sky-300`
 - [ ] Separador `-` entre ARCKHÉ AI e PRO
-- [ ] Link PRO com `text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200`, linkando `https://ARCKHÉ.pro`
+- [ ] Link PRO com `text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200`, linkando `https://ARCKHÉ AI`
 - [ ] Todas as trilhas listadas com nomes completos
 - [ ] Trilha atual com cor ativa (`text-[cor]-400 bg-[cor]-500/10`)
 - [ ] Outras trilhas com hover correto
@@ -104,7 +104,7 @@ Para cada modulo verificar:
 - [ ] **Botoes navegacao** - Verificar alinhamento
 - [ ] **Numeros em circulo GRANDE** - `w-12 h-12` nas secoes
 - [ ] **ARCKHÉ AI presente** - Link com `text-sky-400`
-- [ ] **PRO presente** - Link ao lado do ARCKHÉ AI, linkando `https://ARCKHÉ.pro`, dourado no light / prateado no dark
+- [ ] **PRO presente** - Link ao lado do ARCKHÉ AI, linkando `https://ARCKHÉ AI`, dourado no light / prateado no dark
 - [ ] **Light mode CSS** - Bloco completo: base + cores acento da trilha + sem gradiente + especiais + nav (ver Sec. 1.5)
 
 ## 2. NAVIGATION
@@ -302,7 +302,7 @@ Data: ____/____/____
 - [ ] Numeros em circulo
 - [ ] 3 secoes por topico
 - [ ] ARCKHÉ AI
-- [ ] PRO (ao lado do ARCKHÉ AI, linkando `https://ARCKHÉ.pro`)
+- [ ] PRO (ao lado do ARCKHÉ AI, linkando `https://ARCKHÉ AI`)
 - [ ] Light mode CSS completo (4 partes)
 - [ ] Titulo text-2xl
 - [ ] Modulos completos (index)
@@ -333,7 +333,7 @@ Data: ____/____/____
 | Botoes centralizados | Procurar por `justify-center` nos botoes de modulo |
 | Setas em vez de numeros | Procurar por `▶` ou `→` nos topicos |
 | Faltando ARCKHÉ AI | Verificar navigation |
-| Faltando PRO | Verificar se o link `https://ARCKHÉ.pro` esta ao lado do ARCKHÉ AI no nav |
+| Faltando PRO | Verificar se o link `https://ARCKHÉ AI` esta ao lado do ARCKHÉ AI no nav |
 | Light mode quebrado | Testar alternando o tema |
 | Titulo pequeno | Verificar se h3 do modulo tem `text-2xl` |
 | Cor errada | Comparar com tabela de cores da trilha |
