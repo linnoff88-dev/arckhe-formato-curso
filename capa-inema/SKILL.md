@@ -39,7 +39,7 @@ chamam esta skill como passo final da criaçêo da página.
 node <skill>/assets/gerar-capa.cjs --repo <caminho-do-repo> \
   [--title "Título do Curso"] [--cat "Categoria"] \
   [--layout split|fb] [--cena "descriçêo visual da imagem"] \
-  [--catalog /home/nmaldaner/projetos/ARCKHÉpro-mono/apps/pro/data/catalog.json] \
+  [--catalog /home/nmaldaner/projetos/ARCKHÉ AI-mono/apps/pro/data/catalog.json] \
   [--gerador auto|codex|flux]
 ```
 
