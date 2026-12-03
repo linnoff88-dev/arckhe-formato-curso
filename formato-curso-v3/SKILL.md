@@ -43,7 +43,7 @@ O `learn.css` e o `learn.js` so reconhecem estes atributos/classes. Mudar nomes 
 - `<script type="application/json" data-ARCKHÉ-manifest>{course, tracks[].modules[]{id,title,topics,href}}</script>` — estrutura COMPLETA do curso, no `<head>` de **toda** pagina. O progresso cross-pagina ("N de M" do curso/trilha, "minha jornada") agrega o read-map sobre o `total` do manifesto; `topics` deve bater com os `data-ARCKHÉ-topic` reais de cada modulo. O manifesto e a fonte-de-verdade da **hierarquia** curso -> trilhas -> modulos -> secoes; a landing lista as **trilhas**, o indice da trilha lista os **modulos**, e a aula lista os modulos irmaos (ver "Nesta trilha").
 
 ### Barra de leitura + marca (em TODA pagina)
-- Topo fixo `.reader-bar` com o **wordmark** `ARCKHÉ AI` + os controles de aparencia (`data-ARCKHÉ-appearance`). O wordmark **linka o portal externo** em **todas** as paginas (igual ao v2): `<a class="wordmark" href="https://ARCKHÉ AI" target="_blank" rel="noopener">`.
+- Topo fixo `.reader-bar` com o **wordmark** `ARCKHÉ AI` + os controles de aparencia (`data-ARCKHÉ-appearance`). O wordmark **linka o portal externo** em **todas** as paginas (igual ao v2): `<a class="wordmark" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">`.
 - O **"voltar ao curso"** mora no **breadcrumb** `.wayfind` do `.masthead` (link para o `index.html` do curso), **nao** no wordmark.
 
 ### Layout: coluna de leitura + trilho de margem

@@ -37,7 +37,7 @@ Preview web / `file://` **isolam o `localStorage` por página** — cada arquivo
 ### Barra (chrome global, estática)
 ```
 <div class="bar"><div class="bar-inner">
-  <span class="brand"><a class="mark" href="https://ARCKHÉ AI" ...>ARCKHÉ AI</a><a class="pro" href="https://ARCKHÉ.pro" ...>PRO</a><a class="course" href="landing.html">Nome do curso</a></span>
+  <span class="brand"><a class="mark" href="https://linnoff88-dev.github.io/arckhe-ai/" ...>ARCKHÉ AI</a><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" ...>PRO</a><a class="course" href="landing.html">Nome do curso</a></span>
   <a class="back" href="#trilha" style="display:none">← trilha</a>
   <button id="pill" class="pill" style="display:none">0 lido</button>
   <button id="revbtn">revisar <span id="revn">0</span></button>

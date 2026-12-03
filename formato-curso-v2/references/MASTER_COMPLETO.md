@@ -52,14 +52,14 @@ Cada topico expansivel DEVE ter estas 3 secoes:
 ## 1.4 ARCKHÉ AI E PRO EM TODAS AS PAGINAS
 
 ```html
-<a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+<a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
 <span class="text-neutral-600">-</span>
-<a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+<a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
 ```
 - **COR ARCKHÉ AI:** `text-sky-400` (azul claro)
 - **COR PRO:** dourado no light mode (`text-amber-700 hover:text-amber-600`), prateado no dark mode (`dark:text-slate-300 dark:hover:text-slate-200`)
 - **POSICAO:** ARCKHÉ AI ao lado do logo, separado por `|`; PRO logo em seguida, separado por `-`
-- **LINK PRO:** sempre `https://ARCKHÉ.pro`, `target="_blank"`
+- **LINK PRO:** sempre `https://ARCKHÉ AI`, `target="_blank"`
 - **OBRIGATORIO:** Index, trilhas E modulos
 
 ## 1.5 LIGHT MODE CSS OBRIGATORIO
@@ -377,7 +377,7 @@ body { font-family: 'Inter', sans-serif; }
 
 1. **Logo** (emoji + nome) - `text-yellow-400`
 2. **Link ARCKHÉ AI** - `text-sky-400`
-3. **Link PRO** - dourado no light (`text-amber-700`) / prateado no dark (`dark:text-slate-300`), linkando `https://ARCKHÉ.pro`
+3. **Link PRO** - dourado no light (`text-amber-700`) / prateado no dark (`dark:text-slate-300`), linkando `https://ARCKHÉ AI`
 4. **Trilhas** com nomes completos (mobile: T1, T2, T3...)
 5. **Theme Toggle** - botao dark/light
 
@@ -394,9 +394,9 @@ body { font-family: 'Inter', sans-serif; }
           <span class="font-bold text-lg hidden sm:inline">[NOME DO CURSO]</span>
         </a>
         <span class="text-neutral-600">|</span>
-        <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+        <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
         <span class="text-neutral-600">-</span>
-        <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+        <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
       </div>
 
       <!-- Trilhas + Theme Toggle -->
