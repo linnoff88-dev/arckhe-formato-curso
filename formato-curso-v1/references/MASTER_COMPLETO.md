@@ -52,9 +52,8 @@ Cada topico expansivel DEVE ter estas 3 secoes:
 ## 1.4 ARCKHÉ AI E PRO EM TODAS AS PAGINAS
 
 ```html
-<a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
-<span class="text-neutral-600">-</span>
-<a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+<a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">Arckhé</a>
+
 ```
 - **COR ARCKHÉ AI:** `text-sky-400` (azul claro)
 - **COR PRO:** dourado no light mode (`text-amber-700 hover:text-amber-600`), prateado no dark mode (`dark:text-slate-300 dark:hover:text-slate-200`)
@@ -394,9 +393,8 @@ body { font-family: 'Inter', sans-serif; }
           <span class="font-bold text-lg hidden sm:inline">[NOME DO CURSO]</span>
         </a>
         <span class="text-neutral-600">|</span>
-        <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
-        <span class="text-neutral-600">-</span>
-        <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+        <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">Arckhé</a>
+        
       </div>
 
       <!-- Trilhas + Theme Toggle -->

@@ -309,7 +309,7 @@ mastery do Khan: quadradinhos, nunca barra).
 </main>
 
 <footer class="colophon">
-  <span>ARCKHÉ AI · Caderno do aluno</span>
+  <span>Arckhé · Caderno do aluno</span>
   <span class="pg">Módulo 3 — fólio iii</span>
   <span>Composto em Spectral &amp; Source Serif 4</span>
 </footer>

@@ -293,7 +293,7 @@ A hero do guia e o topo do README usam um **banner promocional 16:9**. Desde 202
 **estilo padrao e `live`**, igual ao banner "Hoje tem live" do portal: sans geometrica limpa
 (tipo Montserrat), contraste de peso extra-bold x thin em branco, a palavra de `--destaque`
 enorme em dourado metalico chanfrado, texto a esquerda com filete dourado e cena
-cARCKHÉtografica escura/dourada a direita (`--sides`), `ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/arckhe-formato-curso-arckhe/
+cinematografica escura/dourada a direita (`--sides`), `ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-formato-curso-arckhe/arckhe-formato-curso-arckhe/
 discreto no canto. **Segundo banner obrigatorio:** `--estilo grade --saida banner-grade` —
 layout classico (titulo no topo centralizado, fileira de 6 cartoes com objetos 3D dourados,
 faixa `ARCKHÉ AI · ...` embaixo) com a tipografia e a imagem do live (dourado fotografico,
