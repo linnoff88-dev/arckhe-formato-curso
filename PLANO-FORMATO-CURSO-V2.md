@@ -1,9 +1,9 @@
-# Plano — Nova skill de curso INEMA "aprendizado agradável" (v2)
+# Plano — Nova skill de curso ARCKHÉ AI "aprendizado agradável" (v2)
 
 - **Data:** 2026-06-14
 - **Autor:** Nei + Claude (sessão de brainstorming/escopo)
 - **Status:** ESCOPO DEFINIDO — agendado p/ disparo às 10:00 de 2026-06-14
-- **Skill de REFERÊNCIA (não editar):** `/home/nmaldaner/.claude/skills/formato-curso/` — usada só como baseline/inspiração.
+- **Skill de REFERÊNCIA (não editar):** `/home/nmaldaner/.claude/skills/arckhe-formato-curso/` — usada só como baseline/inspiração.
 - **Skill NOVA a criar:** uma skill separada (nome provisório `formato-curso-v2`, ajustável), construída como dev-source em `/home/nmaldaner/projetos/formato-curso-inema/` e depois instalável em `~/.claude/skills/` (+ espelho codex).
 
 > ⚠️ **Regra firme:** o workflow **NÃO altera** a skill `formato-curso` atual. Ela permanece intacta. Todo o trabalho vai numa **skill nova**.
@@ -16,9 +16,9 @@ Criar uma **NOVA skill de curso** (sem mexer na `formato-curso` existente) com u
 
 1. **Didática / legibilidade do formato** — melhorar a experiência de *ler e aprender* (tipografia, ritmo, hierarquia, uso de gráficos, navegação) com base nos melhores formatos de curso online do estilo **texto + gráfico**.
 2. **Camada interativa de aprendizado** — adicionar, dentro das páginas, um sistema para o aluno **marcar o que já leu**, **marcar dúvidas** e **fazer anotações**, tudo **gravado localmente** no navegador, com um painel **"minha jornada"** consolidando o progresso.
-3. **Ótimo visual + temas trocáveis** — o curso tem que ser **visualmente excelente** por padrão E oferecer **alternativas de aparência** que o aluno escolhe e ficam salvas (mais que só light/dark): temas de leitura (ex.: dark premium, claro, sépia/foco), opções de tipografia/tamanho/largura de linha, densidade, e variação de paleta de acento — sem fugir da identidade INEMA.
+3. **Ótimo visual + temas trocáveis** — o curso tem que ser **visualmente excelente** por padrão E oferecer **alternativas de aparência** que o aluno escolhe e ficam salvas (mais que só light/dark): temas de leitura (ex.: dark premium, claro, sépia/foco), opções de tipografia/tamanho/largura de linha, densidade, e variação de paleta de acento — sem fugir da identidade ARCKHÉ AI.
 
-Tudo isso **sem quebrar a regra de ouro INEMA**: página HTML **self-contained**, sem build, sem backend (Tailwind via CDN, JS inline).
+Tudo isso **sem quebrar a regra de ouro ARCKHÉ AI**: página HTML **self-contained**, sem build, sem backend (Tailwind via CDN, JS inline).
 
 ---
 
@@ -27,7 +27,7 @@ Tudo isso **sem quebrar a regra de ouro INEMA**: página HTML **self-contained**
 | # | Pergunta | Decisão |
 |---|----------|---------|
 | Q1 | Onde o workflow para? | **B** — pesquisa + diagnóstico + **implementação**, com demo funcionando. |
-| Q2 | Como grava "local"? | **B agora** — `localStorage` + Exportar/Importar `.json`. **C como v2** — sync com o portal (inema.club). Arquitetura nasce preparada para o sync, sem construir backend agora. |
+| Q2 | Como grava "local"? | **B agora** — `localStorage` + Exportar/Importar `.json`. **C como v2** — sync com o portal (arckhe). Arquitetura nasce preparada para o sync, sem construir backend agora. |
 | Q3 | Escopo de recursos? | **C (amplo)** — os 3 pedidos (lido / dúvida / notas) + painel "minha jornada" + os melhores extras que a pesquisa apontar, sem teto rígido. |
 | Q4 | "Melhorar" inclui o quê? | **C** — melhora a **didática/legibilidade** do formato **E** a camada interativa. |
 | Q5 | Onde mora o trabalho? | **Skill NOVA** — não tocar na `formato-curso` atual; criar uma skill separada usando a atual só como referência. |
@@ -42,10 +42,10 @@ Tudo isso **sem quebrar a regra de ouro INEMA**: página HTML **self-contained**
 - Benchmark dos melhores formatos de curso online texto+gráfico (docs interativas, textbooks modernos, plataformas de leitura/aprendizado).
 - Melhorias de **didática/legibilidade** do formato de leitura.
 - **Sistema de temas/aparência trocável pelo aluno** (persistido em `localStorage`):
-  - Visual padrão **excelente** (refinar o dark premium INEMA atual).
+  - Visual padrão **excelente** (refinar o dark premium ARCKHÉ AI atual).
   - **Temas de leitura** alternativos: ex.: dark premium, claro, sépia/foco (a pesquisa confirma o conjunto ideal).
   - Preferências de **tipografia** (família/tamanho), **largura de linha** e **densidade**.
-  - Variações de **paleta de acento** dentro da identidade INEMA.
+  - Variações de **paleta de acento** dentro da identidade ARCKHÉ AI.
   - Seletor de tema discreto + estado salvo entre páginas e sessões.
 - **Camada interativa** persistida em `localStorage`:
   - **Marcar lido** (por tópico e por módulo) + barra de progresso (tópico → módulo → trilha → curso).
@@ -130,7 +130,7 @@ Workflow multi-agente em 5 fases. Padrões de qualidade: leitura paralela, varre
 - **Isolamento por curso:** `courseId` derivado de um `<meta>` ou do nome da pasta do curso, para cada curso ter seu próprio estado.
 - **Âncoras estáveis:** cada módulo/tópico precisa de `id`/`data-*` estável (ex.: `modulo-1-1#topico-3`) para progresso e notas grudarem no lugar certo.
 
-Chaves (namespace `inema.<courseId>.*`):
+Chaves (namespace `arckhe.<courseId>.*`):
 
 | Chave | Conteúdo |
 |-------|----------|
@@ -138,7 +138,7 @@ Chaves (namespace `inema.<courseId>.*`):
 | `…doubts` | `{ "modulo-1-1#topico-3": { ts, nota? }, … }` — dúvidas sinalizadas |
 | `…notes` | `{ "modulo-1-1#topico-3": [ { id, ts, texto, anchor? } ], … }` — anotações (e highlights) |
 | `…meta` | `{ lastVisited, lastScroll, … }` — "continuar de onde parei" |
-| `inema.prefs` | `{ theme, font, fontSize, lineWidth, density, accent }` — preferências visuais (global ao aluno, não por curso) |
+| `arckhe.prefs` | `{ theme, font, fontSize, lineWidth, density, accent }` — preferências visuais (global ao aluno, não por curso) |
 
 **Schema de export/import (`.json`):**
 ```json
@@ -163,13 +163,13 @@ Chaves (namespace `inema.<courseId>.*`):
 - **Sem build / sem backend / sem framework** — Tailwind via CDN, JS inline.
 - Novos recursos respeitam **light/dark**, **acessibilidade** (`prefers-reduced-motion`, teclado, ARIA, contraste).
 - Não quebra os **Erros Críticos #1–#17** já existentes na skill (nav completo, SVG futurista, mapa da trilha, profundidade dos módulos etc.).
-- Link **INEMA.CLUB** preservado em todas as páginas.
+- Link **ARCKHÉ AI** preservado em todas as páginas.
 
 ---
 
 ## 8. Backlog / v2
 
-- **Sync com portal (inema.club)** — usar o mesmo schema de export/import via API (Next.js/Vercel) + auth, para estado entre dispositivos automático.
+- **Sync com portal (arckhe)** — usar o mesmo schema de export/import via API (Next.js/Vercel) + auth, para estado entre dispositivos automático.
 - Extras pesquisados e não implementados na primeira leva (priorizados pela pesquisa).
 - Retrofit de cursos já publicados para a v2 do formato.
 

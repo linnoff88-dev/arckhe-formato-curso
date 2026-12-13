@@ -21,7 +21,7 @@ const ok = (c, m) => (c ? R.pass : R.fail).push((c ? 'OK  ' : 'XX  ') + m);
     'contraste':  { dark: true,  dt: 'contraste' },
   };
   for (const [t, exp] of Object.entries(themes)) {
-    const got = await p.evaluate((th) => { window.INEMA.setPref('theme', th); const h = document.documentElement; return { dark: h.classList.contains('dark'), dt: h.getAttribute('data-theme'), bg: getComputedStyle(document.body).backgroundColor }; }, t);
+    const got = await p.evaluate((th) => { window.ARCKHÉ.setPref('theme', th); const h = document.documentElement; return { dark: h.classList.contains('dark'), dt: h.getAttribute('data-theme'), bg: getComputedStyle(document.body).backgroundColor }; }, t);
     const darkOk = exp.dark === null ? true : got.dark === exp.dark;
     const dtOk = (exp.dt || null) === (got.dt || null);
     ok(darkOk && dtOk, `tema "${t}": .dark=${got.dark} data-theme=${got.dt} bg=${got.bg}`);
@@ -30,7 +30,7 @@ const ok = (c, m) => (c ? R.pass : R.fail).push((c ? 'OK  ' : 'XX  ') + m);
   // contraste muda o fundo de fato (sépia != dark)
   const bgs = {};
   for (const t of ['inema-dark','claro','sepia','contraste']) {
-    await p.evaluate((th)=>window.INEMA.setPref('theme', th), t);
+    await p.evaluate((th)=>window.ARCKHÉ.setPref('theme', th), t);
     await p.waitForTimeout(300); // deixa o recalc/observer do Tailwind CDN assentar
     bgs[t] = await p.evaluate(()=>getComputedStyle(document.body).backgroundColor);
   }

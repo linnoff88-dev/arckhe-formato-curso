@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>formato-curso-v2 — curso ARCKHÉ AI com camada de aprendizagem — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-formato-curso/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>formato-curso-v2 — curso ARCKHÉ AI com camada de aprendizagem</h1><p>Evolução da skill `formato-curso` (páginas HTML de curso ARCKHÉ AI) com uma camada de aprendizagem e temas trocáveis, mantendo a regra de ouro: self-contained (Tailwind via CDN + JS inline), sem build, sem backend, es...</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-formato-curso/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-formato-curso/guia/">Guia</a></div>
+<div class="wrap">
+<h1>formato-curso-v2 — curso ARCKHÉ AI com camada de aprendizagem</h1>
+<p>Evolução da skill <code>formato-curso</code> (páginas HTML de curso ARCKHÉ AI) com uma <strong>camada de aprendizagem</strong> e <strong>temas trocáveis</strong>, mantendo a regra de ouro: <strong>self-contained</strong> (Tailwind via CDN + JS inline), sem build, sem backend, estado em <code>localStorage</code>.</p>
+<h2>🔗 Demo ao vivo</h2>
+<p>➡️ <strong>https://linnoff88-dev.github.io/arckhe-formato-curso/formato-curso-v2/</strong> (redireciona para o curso-demo)</p>
+<h2>O que tem de novo</h2>
+<ul>
+<li><strong>Progresso</strong> marcável por tópico, agregando tópico → módulo → trilha → curso (via manifesto do curso).</li>
+<li><strong>Marcar dúvida</strong> e <strong>anotações / highlight</strong> no próprio texto.</li>
+<li>Painel <strong>"minha jornada"</strong> consolidando progresso, dúvidas e notas.</li>
+<li><strong>Export / Import</strong> das anotações em <code>.json</code> (backup/portabilidade; base do sync v2).</li>
+<li><strong>5 temas trocáveis</strong> que transformam a página inteira: ARCKHÉ AI Dark (padrão), Claro, Sépia, Foco, Alto-contraste — + preferências de leitura (largura de linha, entrelinha, fonte, acento).</li>
+<li>Acessibilidade: skip link, foco preso na jornada, <code>prefers-reduced-motion</code>, ARIA.</li>
+</ul>
+<h2>Estrutura</h2>
+<pre>
+formato-curso-v2/      # a skill (SKILL.md + references/ + assets/learn.js,learn.css)
+demo/                  # curso-demo (1 trilha, 2 módulos) — é o que o Pages serve
+verify/                # harness Playwright (smoke / temas / contrato)
+DESIGN-SPEC.md         # design da camada de aprendizagem
+VERIFICACAO.md         # relatório de verificação (45/45 em navegador real)
+</pre>
+<p>Verificado em navegador real: <strong>smoke 23/23 · temas 10/10 · contrato 12/12</strong>.</p>
+<h2>Formatos v7.x — ARCKHÉ AI Learning (19/10/2026)</h2>
+<table>
+<tr><th>Skill</th><th>O que é</th><th>Curso de referência</th></tr>
+<tr><th>`formato-curso-v72/`</th><th>Plataforma (barra lateral, progresso, gaveta &quot;seu estudo&quot;) + didática v7: diagrama clicável primeiro, texto curto, simulação, copiar, prática com &quot;pronto quando&quot;, teste comentado. Conteúdo em JSON → `gerar.py`; portão `validar.py` + `conferir-tela.cjs`.</th><th>[do-chat-ao-agente-v72](https://linnoff88-dev.github.io/arckhe-formato-curso/do-chat-ao-agente-v72/)</th></tr>
+<tr><th>`formato-curso-v71/`</th><th>A mesma base sem a camada de estudo nem as fotos por aula.</th><th>[do-chat-ao-agente-v71](https://linnoff88-dev.github.io/arckhe-formato-curso/do-chat-ao-agente-v71/)</th></tr>
+</table>
+<p>Curso novo: <code>formato-curso-v72/scripts/novo-curso.sh ~/projetos/<repo> "<Nome>"</code>.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-formato-curso">arckhe-formato-curso</a></div>
+</body>
+</html>

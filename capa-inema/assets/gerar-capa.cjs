@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* gerar-capa.cjs — capa INEMA 1280x720 pra um repo de curso/projeto.
+/* gerar-capa.cjs — capa ARCKHÉ 1280x720 pra um repo de curso/projeto.
  * Dois layouts: split (default) e fb (full-bleed). A ARTE vem do gerador de
  * imagem do Codex CLI (image_gen) por padrão desde 2026-09-21; o inemaimg local
  * (flux2-klein) só entra como FALLBACK se o Codex falhar. Título/marca são
@@ -82,7 +82,7 @@ function resolveMeta(repo, args) {
     try {
       const cj = JSON.parse(fs.readFileSync(args.catalog, 'utf8'));
       const all = [...(cj.courses||[]), ...(cj.projects||[])];
-      const m = /inematds\.github\.io\/([^\/]+)/;
+      const m = /linnoff88-dev\.github\.io\/([^\/]+)/;
       const e = all.find(x => (String(x.url||'').match(m)||[])[1] === slug);
       if (e) { title = title || e.title; cat = cat || e.cat; }
     } catch {}
@@ -112,7 +112,7 @@ async function gerarImagem(cena, seed, w, h) {
   // SEM direção de estilo (decidido em 2026-08-13): nada de "editorial premium", luz,
   // fundo claro, humor ou paleta. A imagem é só o CONTEXTO do projeto — o modelo escolhe
   // o resto. A única restrição que fica é a técnica: sem texto e sem virar screenshot,
-  // porque a camada de texto INEMA entra por cima depois.
+  // porque a camada de texto ARCKHÉ entra por cima depois.
   // A ÚNICA licença artística permitida é ÓPTICA, não de estilo: lente clara e foco raso.
   // Dá profundidade e destaca o sujeito (a capa é vista pequena, num card ao lado do texto)
   // sem ditar luz, cor nem humor. Não acrescente nada além disto aqui.
@@ -189,7 +189,7 @@ function htmlSplit(meta, b64){
   .card img{width:100%;height:100%;object-fit:cover;display:block}
   .card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 60%,rgba(8,8,12,.3))}
   </style></head><body><div class="stage"><div class="grid">
-    <div><div class="eyebrow"><span class="brand">INEMA<b>.CLUB</b></span><span class="chip">${meta.cat}</span></div>
+    <div><div class="eyebrow"><span class="brand">ARCKHÉ<b>.CLUB</b></span><span class="chip">${meta.cat}</span></div>
       <div class="main">${main}</div>${sub?`<div class="sub">${sub}</div>`:''}<div class="bar"></div></div>
     <div class="card"><img src="data:image/png;base64,${b64}"/></div>
   </div></div></body></html>`;
@@ -214,7 +214,7 @@ function htmlFB(meta, b64){
   .sub{margin-top:18px;font-weight:600;font-size:32px;color:#e7e2d8;opacity:.92;max-width:1000px}
   </style></head><body><div class="stage">
     <img class="bg" src="data:image/png;base64,${b64}"/><div class="scrim"></div>
-    <div class="eyebrow"><span class="brand">INEMA<b>.CLUB</b></span><span class="chip">${meta.cat}</span></div>
+    <div class="eyebrow"><span class="brand">ARCKHÉ<b>.CLUB</b></span><span class="chip">${meta.cat}</span></div>
     <div class="titlewrap"><div class="bar"></div><div class="main">${main}</div>${sub?`<div class="sub">${sub}</div>`:''}</div>
   </div></body></html>`;
 }
@@ -232,7 +232,7 @@ async function main(){
   console.log(`[capa] ${meta.slug} | layout=${layout} | cat=${meta.cat} | "${meta.title}"`);
   const [iw, ih] = layout === 'fb' ? [W, H] : [1024, 768];
   // --raw-in: a arte ja existe (gerada por outro modelo/ferramenta) e so falta a
-  // camada de texto INEMA por cima. Sem a flag nada muda: gera no inemaimg.
+  // camada de texto ARCKHÉ por cima. Sem a flag nada muda: gera no inemaimg.
   const rawIn = args['raw-in'] && args['raw-in'] !== true ? path.resolve(String(args['raw-in'])) : null;
   if (rawIn && !fs.existsSync(rawIn)) { console.error('--raw-in nao existe:', rawIn); process.exit(2); }
   // Ordem da arte com --gerador auto: --raw-in > Codex (image_gen) > flux2-klein (fallback).

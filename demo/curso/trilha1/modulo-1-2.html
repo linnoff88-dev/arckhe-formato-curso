@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="inema-course" content="demo">
-  <script type="application/json" data-inema-manifest>
+  <meta name="arckhe-course" content="demo">
+  <script type="application/json" data-arckhe-manifest>
 {
   "course": "demo",
   "tracks": [
@@ -18,21 +19,22 @@
   <title>Modulo 1.2 - Padroes de Prompt para Tarefas Comuns | Curso Demo</title>
 
   <!-- ===================================================================
-       1) ANTI-FOUC: script BLOQUEANTE, PRIMEIRO no <head>, ANTES do Tailwind
-          e de qualquer <style>/<link>. Le inema.prefs (global) e aplica
+       1) ANTI-FOUC: script BLOQUEANTE, PRIMEIRO no <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">, ANTES do Tailwind
+          e de qualquer <style>/<link>. Le arckhe.prefs (global) e aplica
           .dark + data-theme + CSS vars de leitura ANTES do primeiro paint.
-          try/catch total => default dark no erro (preserva a marca INEMA).
+          try/catch total => default dark no erro (preserva a marca ARCKHÉ AI).
           (REL = "../.." — caminho ate a pasta com assets/.)
        =================================================================== -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'arckhe-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('arckhe.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -41,18 +43,18 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'inema-dark';
+          else if (legacy === 'dark') p.theme = 'arckhe-dark';
         }
       } catch (e) { p = clone(DEF); }
 
       var THEMES = {
-        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'arckhe-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var t = THEMES[p.theme] || THEMES['arckhe-dark'];
 
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
@@ -67,7 +69,7 @@
 
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString());
+      s.setProperty('--arckhe-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -104,7 +106,7 @@
       theme: {
         extend: {
           colors: {
-            primary: '#FACC15',
+            primary: '#6C67BD',
             dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' },
             emerald: { 400: '#34d399', 500: '#10b981', 600: '#059669' },
             blue:    { 400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb' },
@@ -154,15 +156,15 @@
 
     /* Parte 3 - Remove gradientes + cores especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\/30 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
 
     /* Parte 4 - Navbar */
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
@@ -175,7 +177,7 @@
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 
     /* altura real do nav -> usada pelo scroll-margin da learn.css */
-    :root { --inema-nav-h: 3.5rem; }
+    :root { --arckhe-nav-h: 3.5rem; }
   </style>
 
   <!-- 4) Folha de estilos da camada de aprendizagem (caminho RELATIVO) -->
@@ -189,21 +191,21 @@
 
   <!-- ===================================================================
        NAVIGATION GLOBAL (v1 completo, IDENTICO ao index) — MASTER §1.6 / §5.2
-       Logo + INEMA.CLUB (sky-400) + botoes de trilha + minha jornada +
+       Logo + ARCKHÉ AI (sky-400) + botoes de trilha + minha jornada +
        aparencia + theme toggle. Trilha 1 (emerald) = ativa.
        =================================================================== -->
   <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-14">
 
-        <!-- Logo + INEMA.CLUB -->
+        <!-- Logo + ARCKHÉ AI -->
         <div class="flex items-center space-x-4">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
             <span class="text-2xl" aria-hidden="true">&#129504;</span>
             <span class="font-bold text-lg hidden sm:inline">Curso Demo</span>
           </a>
           <span class="text-neutral-600" aria-hidden="true">|</span>
-          <a href="https://inema.club" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">INEMA.CLUB</a>
+          <a href="https://arckhe" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
         </div>
 
         <!-- Trilhas + Jornada + Aparencia + Theme Toggle -->
@@ -225,83 +227,83 @@
           </a>
 
           <!-- Minha jornada -->
-          <button type="button" data-inema-journey-open
+          <button type="button" data-arckhe-journey-open
                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1">
             <span aria-hidden="true">&#9719;</span>
             <span class="hidden sm:inline">Minha jornada</span>
-            <span class="inema-journey-badge" data-inema-journey-badge data-count="0">0%</span>
+            <span class="arckhe-journey-badge" data-arckhe-journey-badge data-count="0">0%</span>
           </button>
 
           <!-- Seletor de aparencia (button-based; absorve o sol/lua) -->
           <div class="relative">
             <button type="button"
-                    data-inema-appearance-toggle="[data-inema-appearance]"
+                    data-arckhe-appearance-toggle="[data-arckhe-appearance]"
                     aria-expanded="false"
                     aria-haspopup="true"
-                    class="inema-appearance-trigger"
+                    class="arckhe-appearance-trigger"
                     title="Aparencia e leitura">
               <span aria-hidden="true">&#9681;</span>
               <span class="hidden sm:inline">Aparencia</span>
             </button>
 
-            <div data-inema-appearance class="inema-appearance-pop" role="dialog" aria-label="Preferencias de aparencia e leitura">
-              <div class="inema-pref-group">
-                <span class="inema-pref-group__label" id="pref-tema">Tema</span>
-                <div class="inema-segment" role="group" aria-labelledby="pref-tema">
-                  <button type="button" data-inema-set-theme="inema-dark" aria-pressed="false">Escuro</button>
-                  <button type="button" data-inema-set-theme="claro" aria-pressed="false">Claro</button>
-                  <button type="button" data-inema-set-theme="sepia" aria-pressed="false">Sepia</button>
+            <div data-arckhe-appearance class="arckhe-appearance-pop" role="dialog" aria-label="Preferencias de aparencia e leitura">
+              <div class="arckhe-pref-group">
+                <span class="arckhe-pref-group__label" id="pref-tema">Tema</span>
+                <div class="arckhe-segment" role="group" aria-labelledby="pref-tema">
+                  <button type="button" data-arckhe-set-theme="arckhe-dark" aria-pressed="false">Escuro</button>
+                  <button type="button" data-arckhe-set-theme="claro" aria-pressed="false">Claro</button>
+                  <button type="button" data-arckhe-set-theme="sepia" aria-pressed="false">Sepia</button>
                 </div>
-                <div class="inema-segment" role="group" aria-label="Mais temas">
-                  <button type="button" data-inema-set-theme="foco" aria-pressed="false">Foco</button>
-                  <button type="button" data-inema-set-theme="contraste" aria-pressed="false">Alto contraste</button>
-                </div>
-              </div>
-
-              <div class="inema-pref-group">
-                <span class="inema-pref-group__label" id="pref-fonte">Fonte</span>
-                <div class="inema-segment" role="group" aria-labelledby="pref-fonte">
-                  <button type="button" data-inema-set-font="inter" aria-pressed="false">Inter</button>
-                  <button type="button" data-inema-set-font="system" aria-pressed="false">Sistema</button>
-                  <button type="button" data-inema-set-font="leitura" aria-pressed="false">Leitura</button>
+                <div class="arckhe-segment" role="group" aria-label="Mais temas">
+                  <button type="button" data-arckhe-set-theme="foco" aria-pressed="false">Foco</button>
+                  <button type="button" data-arckhe-set-theme="contraste" aria-pressed="false">Alto contraste</button>
                 </div>
               </div>
 
-              <div class="inema-pref-group">
-                <span class="inema-pref-group__label" id="pref-tamanho">Tamanho</span>
-                <div class="inema-segment" role="group" aria-labelledby="pref-tamanho">
-                  <button type="button" data-inema-set-fontscale="100" aria-pressed="false">A</button>
-                  <button type="button" data-inema-set-fontscale="112" aria-pressed="false">A+</button>
-                  <button type="button" data-inema-set-fontscale="125" aria-pressed="false">A++</button>
+              <div class="arckhe-pref-group">
+                <span class="arckhe-pref-group__label" id="pref-fonte">Fonte</span>
+                <div class="arckhe-segment" role="group" aria-labelledby="pref-fonte">
+                  <button type="button" data-arckhe-set-font="inter" aria-pressed="false">Inter</button>
+                  <button type="button" data-arckhe-set-font="system" aria-pressed="false">Sistema</button>
+                  <button type="button" data-arckhe-set-font="leitura" aria-pressed="false">Leitura</button>
                 </div>
               </div>
 
-              <div class="inema-pref-group">
-                <span class="inema-pref-group__label" id="pref-medida">Largura da linha</span>
-                <div class="inema-segment" role="group" aria-labelledby="pref-medida">
-                  <button type="button" data-inema-set-linewidth="60" aria-pressed="false">Estreito</button>
-                  <button type="button" data-inema-set-linewidth="68" aria-pressed="false">Medio</button>
-                  <button type="button" data-inema-set-linewidth="75" aria-pressed="false">Largo</button>
+              <div class="arckhe-pref-group">
+                <span class="arckhe-pref-group__label" id="pref-tamanho">Tamanho</span>
+                <div class="arckhe-segment" role="group" aria-labelledby="pref-tamanho">
+                  <button type="button" data-arckhe-set-fontscale="100" aria-pressed="false">A</button>
+                  <button type="button" data-arckhe-set-fontscale="112" aria-pressed="false">A+</button>
+                  <button type="button" data-arckhe-set-fontscale="125" aria-pressed="false">A++</button>
                 </div>
               </div>
 
-              <div class="inema-pref-group">
-                <span class="inema-pref-group__label" id="pref-entrelinha">Entrelinha</span>
-                <div class="inema-segment" role="group" aria-labelledby="pref-entrelinha">
-                  <button type="button" data-inema-set-leading="1.45" aria-pressed="false">Compacto</button>
-                  <button type="button" data-inema-set-leading="1.7" aria-pressed="false">Confortavel</button>
+              <div class="arckhe-pref-group">
+                <span class="arckhe-pref-group__label" id="pref-medida">Largura da linha</span>
+                <div class="arckhe-segment" role="group" aria-labelledby="pref-medida">
+                  <button type="button" data-arckhe-set-linewidth="60" aria-pressed="false">Estreito</button>
+                  <button type="button" data-arckhe-set-linewidth="68" aria-pressed="false">Medio</button>
+                  <button type="button" data-arckhe-set-linewidth="75" aria-pressed="false">Largo</button>
                 </div>
               </div>
 
-              <div class="inema-pref-group">
-                <span class="inema-pref-group__label" id="pref-acento">Acento</span>
-                <div class="inema-accent-grid" role="group" aria-labelledby="pref-acento">
-                  <button type="button" data-inema-set-accent="emerald" aria-pressed="false" aria-label="Acento esmeralda"></button>
-                  <button type="button" data-inema-set-accent="blue" aria-pressed="false" aria-label="Acento azul"></button>
-                  <button type="button" data-inema-set-accent="purple" aria-pressed="false" aria-label="Acento roxo"></button>
-                  <button type="button" data-inema-set-accent="amber" aria-pressed="false" aria-label="Acento ambar"></button>
-                  <button type="button" data-inema-set-accent="teal" aria-pressed="false" aria-label="Acento turquesa"></button>
-                  <button type="button" data-inema-set-accent="rose" aria-pressed="false" aria-label="Acento rosa"></button>
+              <div class="arckhe-pref-group">
+                <span class="arckhe-pref-group__label" id="pref-entrelinha">Entrelinha</span>
+                <div class="arckhe-segment" role="group" aria-labelledby="pref-entrelinha">
+                  <button type="button" data-arckhe-set-leading="1.45" aria-pressed="false">Compacto</button>
+                  <button type="button" data-arckhe-set-leading="1.7" aria-pressed="false">Confortavel</button>
+                </div>
+              </div>
+
+              <div class="arckhe-pref-group">
+                <span class="arckhe-pref-group__label" id="pref-acento">Acento</span>
+                <div class="arckhe-accent-grid" role="group" aria-labelledby="pref-acento">
+                  <button type="button" data-arckhe-set-accent="emerald" aria-pressed="false" aria-label="Acento esmeralda"></button>
+                  <button type="button" data-arckhe-set-accent="blue" aria-pressed="false" aria-label="Acento azul"></button>
+                  <button type="button" data-arckhe-set-accent="purple" aria-pressed="false" aria-label="Acento roxo"></button>
+                  <button type="button" data-arckhe-set-accent="amber" aria-pressed="false" aria-label="Acento ambar"></button>
+                  <button type="button" data-arckhe-set-accent="teal" aria-pressed="false" aria-label="Acento turquesa"></button>
+                  <button type="button" data-arckhe-set-accent="rose" aria-pressed="false" aria-label="Acento rosa"></button>
                 </div>
               </div>
             </div>
@@ -332,8 +334,8 @@
     </ol>
   </nav>
 
-  <!-- HEADER DO MODULO (tema do modulo: data-inema-module / data-inema-track) -->
-  <header id="modulo-1-2" data-inema-module="1-2" data-inema-track="1"
+  <!-- HEADER DO MODULO (tema do modulo: data-arckhe-module / data-arckhe-track) -->
+  <header id="modulo-1-2" data-arckhe-module="1-2" data-arckhe-track="1"
           class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">
@@ -372,33 +374,33 @@
         <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600">
           <div class="flex items-center justify-between mb-2">
             <span class="text-xs font-semibold uppercase tracking-wide text-neutral-400">Este modulo</span>
-            <span class="text-sm font-bold text-emerald-400" data-inema-meter-pct>0%</span>
+            <span class="text-sm font-bold text-emerald-400" data-arckhe-meter-pct>0%</span>
           </div>
-          <div data-inema-meter="modulo:1-2" aria-label="Progresso do modulo 1.2">
-            <div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill></div></div>
-            <span class="inema-meter-label mt-2 inline-block" data-inema-meter-frac>0 de 0</span>
+          <div data-arckhe-meter="modulo:1-2" aria-label="Progresso do modulo 1.2">
+            <div class="arckhe-bar"><div class="arckhe-bar__fill" data-arckhe-meter-fill></div></div>
+            <span class="arckhe-meter-label mt-2 inline-block" data-arckhe-meter-frac>0 de 0</span>
           </div>
         </div>
         <!-- Trilha -->
         <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600">
           <div class="flex items-center justify-between mb-2">
             <span class="text-xs font-semibold uppercase tracking-wide text-neutral-400">Trilha 1</span>
-            <span class="text-sm font-bold text-emerald-400" data-inema-meter-pct>0%</span>
+            <span class="text-sm font-bold text-emerald-400" data-arckhe-meter-pct>0%</span>
           </div>
-          <div data-inema-meter="trilha:1" aria-label="Progresso da trilha 1">
-            <div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill></div></div>
-            <span class="inema-meter-label mt-2 inline-block" data-inema-meter-frac>0 de 0</span>
+          <div data-arckhe-meter="trilha:1" aria-label="Progresso da trilha 1">
+            <div class="arckhe-bar"><div class="arckhe-bar__fill" data-arckhe-meter-fill></div></div>
+            <span class="arckhe-meter-label mt-2 inline-block" data-arckhe-meter-frac>0 de 0</span>
           </div>
         </div>
         <!-- Curso -->
         <div class="bg-dark-800/50 rounded-lg p-4 border border-dark-600">
           <div class="flex items-center justify-between mb-2">
             <span class="text-xs font-semibold uppercase tracking-wide text-neutral-400">Curso</span>
-            <span class="text-sm font-bold text-emerald-400" data-inema-meter-pct>0%</span>
+            <span class="text-sm font-bold text-emerald-400" data-arckhe-meter-pct>0%</span>
           </div>
-          <div data-inema-meter="curso" aria-label="Progresso do curso">
-            <div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill></div></div>
-            <span class="inema-meter-label mt-2 inline-block" data-inema-meter-frac>0 de 0</span>
+          <div data-arckhe-meter="curso" aria-label="Progresso do curso">
+            <div class="arckhe-bar"><div class="arckhe-bar__fill" data-arckhe-meter-fill></div></div>
+            <span class="arckhe-meter-label mt-2 inline-block" data-arckhe-meter-frac>0 de 0</span>
           </div>
         </div>
       </div>
@@ -411,8 +413,8 @@
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[16rem_minmax(0,1fr)] lg:gap-10">
 
     <!-- TOC STICKY + SCROLLSPY + "Secao N de M" -->
-    <nav data-inema-toc aria-label="Indice da pagina" data-inema-decor>
-      <p class="inema-toc-progress" data-inema-section-counter>Secao 1 de 7</p>
+    <nav data-arckhe-toc aria-label="Indice da pagina" data-arckhe-decor>
+      <p class="arckhe-toc-progress" data-arckhe-section-counter>Secao 1 de 7</p>
       <ol>
         <li><a href="#topico-1">1. Comece pelo padrao certo</a></li>
         <li><a href="#topico-2">2. Resuma com tamanho e foco</a></li>
@@ -425,21 +427,21 @@
     </nav>
 
     <!-- CONTEUDO -->
-    <main id="conteudo" class="inema-prose">
+    <main id="conteudo" class="arckhe-prose">
 
       <!-- ============================= TOPICO 1 ============================= -->
-      <section id="topico-1" data-inema-topic="modulo-1-2#topico-1" class="mb-16">
+      <section id="topico-1" data-arckhe-topic="modulo-1-2#topico-1" class="mb-16">
         <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
           <div class="flex items-center space-x-4">
             <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">1</span>
             <h2 class="text-2xl font-bold">Comece pelo padrao certo</h2>
           </div>
-          <button type="button" data-inema-doubt-toggle aria-pressed="false" title="Marcar duvida neste topico">
+          <button type="button" data-arckhe-doubt-toggle aria-pressed="false" title="Marcar duvida neste topico">
             <span aria-hidden="true">?</span><span>Tenho duvida</span>
           </button>
         </div>
 
-        <p data-inema-block="m1-2-t1-p1">
+        <p data-arckhe-block="m1-2-t1-p1">
           A maioria das tarefas do dia a dia cai em <strong class="text-emerald-400">poucas familias</strong>:
           resumir, classificar, extrair, reescrever, responder. Reconhecer a familia antes de escrever poupa
           tempo: cada uma tem um molde testado que so precisa ser preenchido com o seu caso.
@@ -473,7 +475,7 @@
                 <path d="M164 108 C 240 90, 320 84, 420 82"/>
                 <path d="M164 115 C 250 126, 320 126, 420 126"/>
               </g>
-              <g stroke="#38bdf8" stroke-width="1.6" fill="none" opacity="0.85">
+              <g stroke="#697B93" stroke-width="1.6" fill="none" opacity="0.85">
                 <path d="M164 122 C 250 160, 320 168, 420 170"/>
                 <path d="M164 130 C 240 200, 320 210, 420 214"/>
               </g>
@@ -484,10 +486,10 @@
               <text x="518" y="87" fill="#34d399" font-weight="600" text-anchor="middle">Classificar</text>
               <rect x="420" y="110" width="196" height="32" rx="8" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
               <text x="518" y="131" fill="#34d399" font-weight="600" text-anchor="middle">Extrair</text>
-              <rect x="420" y="154" width="196" height="32" rx="8" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-              <text x="518" y="175" fill="#38bdf8" font-weight="600" text-anchor="middle">Reescrever</text>
-              <rect x="420" y="198" width="196" height="30" rx="8" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-              <text x="518" y="218" fill="#38bdf8" font-weight="600" text-anchor="middle">Responder</text>
+              <rect x="420" y="154" width="196" height="32" rx="8" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+              <text x="518" y="175" fill="#697B93" font-weight="600" text-anchor="middle">Reescrever</text>
+              <rect x="420" y="198" width="196" height="30" rx="8" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+              <text x="518" y="218" fill="#697B93" font-weight="600" text-anchor="middle">Responder</text>
             </g>
           </svg>
           <figcaption class="text-sm text-neutral-400 mt-3">
@@ -495,36 +497,36 @@
           </figcaption>
         </figure>
 
-        <p data-inema-block="m1-2-t1-p2">
+        <p data-arckhe-block="m1-2-t1-p2">
           Os proximos topicos abrem um padrao de cada vez. Em todos eles o esqueleto e o mesmo do modulo 1.1
           (<strong class="text-emerald-400">papel + tarefa + formato</strong>); o que muda e o verbo e a forma da saida.
         </p>
 
         <div class="flex justify-start mt-6">
-          <button type="button" data-inema-read-toggle aria-pressed="false">
-            <span class="inema-ico-todo" aria-hidden="true">&#9675;</span>
-            <span class="inema-ico-done" aria-hidden="true">
+          <button type="button" data-arckhe-read-toggle aria-pressed="false">
+            <span class="arckhe-ico-todo" aria-hidden="true">&#9675;</span>
+            <span class="arckhe-ico-done" aria-hidden="true">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
             </span>
-            <span class="inema-label-todo">Marcar como lido</span>
-            <span class="inema-label-done">Lido</span>
+            <span class="arckhe-label-todo">Marcar como lido</span>
+            <span class="arckhe-label-done">Lido</span>
           </button>
         </div>
       </section>
 
       <!-- ============================= TOPICO 2 ============================= -->
-      <section id="topico-2" data-inema-topic="modulo-1-2#topico-2" class="mb-16">
+      <section id="topico-2" data-arckhe-topic="modulo-1-2#topico-2" class="mb-16">
         <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
           <div class="flex items-center space-x-4">
             <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">2</span>
             <h2 class="text-2xl font-bold">Resuma com tamanho e foco</h2>
           </div>
-          <button type="button" data-inema-doubt-toggle aria-pressed="false" title="Marcar duvida neste topico">
+          <button type="button" data-arckhe-doubt-toggle aria-pressed="false" title="Marcar duvida neste topico">
             <span aria-hidden="true">?</span><span>Tenho duvida</span>
           </button>
         </div>
 
-        <p data-inema-block="m1-2-t2-p1">
+        <p data-arckhe-block="m1-2-t2-p1">
           Um bom resumo nao e "fale menos": e <strong class="text-emerald-400">dizer o limite</strong> (em frases,
           palavras ou bullets) e <strong class="text-emerald-400">apontar o foco</strong> (resumir para quem, com qual
           objetivo). Sem isso, o modelo escolhe um tamanho aleatorio e pode cortar justo o que importava.
@@ -553,25 +555,25 @@
               <text x="270" y="86" fill="#34d399" text-anchor="middle" font-weight="600">Funil</text>
               <path d="M144 94 H 208" stroke="#34d399" stroke-width="1.8" marker-end="url(#m12t2-a)"/>
               <!-- parametros -->
-              <rect x="200" y="158" width="64" height="24" rx="6" fill="#0b1220" stroke="#38bdf8" stroke-width="1.6"/>
-              <text x="232" y="174" fill="#38bdf8" text-anchor="middle" font-size="10">tamanho</text>
-              <rect x="276" y="158" width="64" height="24" rx="6" fill="#0b1220" stroke="#38bdf8" stroke-width="1.6"/>
-              <text x="308" y="174" fill="#38bdf8" text-anchor="middle" font-size="10">foco</text>
-              <path d="M232 158 V 138" stroke="#38bdf8" stroke-width="1.4" marker-end="url(#m12t2-a2)"/>
-              <path d="M308 158 V 138" stroke="#38bdf8" stroke-width="1.4" marker-end="url(#m12t2-a2)"/>
+              <rect x="200" y="158" width="64" height="24" rx="6" fill="#0b1220" stroke="#697B93" stroke-width="1.6"/>
+              <text x="232" y="174" fill="#697B93" text-anchor="middle" font-size="10">tamanho</text>
+              <rect x="276" y="158" width="64" height="24" rx="6" fill="#0b1220" stroke="#697B93" stroke-width="1.6"/>
+              <text x="308" y="174" fill="#697B93" text-anchor="middle" font-size="10">foco</text>
+              <path d="M232 158 V 138" stroke="#697B93" stroke-width="1.4" marker-end="url(#m12t2-a2)"/>
+              <path d="M308 158 V 138" stroke="#697B93" stroke-width="1.4" marker-end="url(#m12t2-a2)"/>
               <!-- saida -->
               <path d="M330 100 H 410" stroke="#34d399" stroke-width="2" marker-end="url(#m12t2-a)"/>
               <rect x="410" y="74" width="200" height="52" rx="10" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-width="2" filter="url(#m12t2-glow)"/>
               <text x="510" y="96" fill="#e6e6e6" text-anchor="middle" font-weight="600">Resumo curto</text>
               <text x="510" y="113" fill="#a8a8b3" text-anchor="middle" font-size="11">no tamanho e foco pedidos</text>
               <marker id="m12t2-a" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#34d399"/></marker>
-              <marker id="m12t2-a2" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#38bdf8"/></marker>
+              <marker id="m12t2-a2" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#697B93"/></marker>
             </g>
           </svg>
           <figcaption class="text-sm text-neutral-400 mt-3">Tamanho e foco em ciano sao os parametros que afinam o funil — sem eles, o resumo sai imprevisivel.</figcaption>
         </figure>
 
-        <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 my-6 font-mono text-sm" data-inema-fullbleed data-inema-block="m1-2-t2-p2">
+        <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 my-6 font-mono text-sm" data-arckhe-fullbleed data-arckhe-block="m1-2-t2-p2">
           <p class="text-neutral-500 mb-2"># molde: resumo</p>
           <p class="text-neutral-300">Resuma o texto abaixo em <span class="text-emerald-400">3 bullets</span>,</p>
           <p class="text-neutral-300">para um gerente sem tempo, focando em <span class="text-emerald-400">decisoes</span>.</p>
@@ -587,30 +589,30 @@
         </details>
 
         <div class="flex justify-start mt-6">
-          <button type="button" data-inema-read-toggle aria-pressed="false">
-            <span class="inema-ico-todo" aria-hidden="true">&#9675;</span>
-            <span class="inema-ico-done" aria-hidden="true">
+          <button type="button" data-arckhe-read-toggle aria-pressed="false">
+            <span class="arckhe-ico-todo" aria-hidden="true">&#9675;</span>
+            <span class="arckhe-ico-done" aria-hidden="true">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
             </span>
-            <span class="inema-label-todo">Marcar como lido</span>
-            <span class="inema-label-done">Lido</span>
+            <span class="arckhe-label-todo">Marcar como lido</span>
+            <span class="arckhe-label-done">Lido</span>
           </button>
         </div>
       </section>
 
       <!-- ============================= TOPICO 3 ============================= -->
-      <section id="topico-3" data-inema-topic="modulo-1-2#topico-3" class="mb-16">
+      <section id="topico-3" data-arckhe-topic="modulo-1-2#topico-3" class="mb-16">
         <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
           <div class="flex items-center space-x-4">
             <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">3</span>
             <h2 class="text-2xl font-bold">Classifique em rotulos fixos</h2>
           </div>
-          <button type="button" data-inema-doubt-toggle aria-pressed="false" title="Marcar duvida neste topico">
+          <button type="button" data-arckhe-doubt-toggle aria-pressed="false" title="Marcar duvida neste topico">
             <span aria-hidden="true">?</span><span>Tenho duvida</span>
           </button>
         </div>
 
-        <p data-inema-block="m1-2-t3-p1">
+        <p data-arckhe-block="m1-2-t3-p1">
           Classificar e escolher <strong class="text-emerald-400">um entre rotulos que voce define</strong>. O segredo e
           fechar a lista: dar os rotulos validos e incluir um escape ("outro") evita que o modelo invente categorias
           novas e quebre o que vier depois.
@@ -634,8 +636,8 @@
               <text x="405" y="88" fill="#34d399" text-anchor="middle">neutro</text>
               <rect x="320" y="112" width="170" height="34" rx="8" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
               <text x="405" y="134" fill="#34d399" text-anchor="middle">negativo</text>
-              <rect x="510" y="66" width="104" height="34" rx="8" fill="#0b1220" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
-              <text x="562" y="88" fill="#38bdf8" text-anchor="middle" font-size="11">outro</text>
+              <rect x="510" y="66" width="104" height="34" rx="8" fill="#0b1220" stroke="#697B93" stroke-width="2" stroke-dasharray="5 4"/>
+              <text x="562" y="88" fill="#697B93" text-anchor="middle" font-size="11">outro</text>
               <text x="562" y="124" fill="#7a8aa0" text-anchor="middle" font-size="10">escape seguro</text>
             </g>
           </svg>
@@ -643,7 +645,7 @@
         </figure>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
-          <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6" data-inema-block="m1-2-t3-p2">
+          <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6" data-arckhe-block="m1-2-t3-p2">
             <h4 class="font-bold text-emerald-400 mb-4">&#10003; O que FAZER</h4>
             <ul class="space-y-3 text-neutral-300">
               <li class="flex items-start space-x-2"><span class="text-emerald-400">&#10003;</span><span>Listar todos os rotulos validos no prompt</span></li>
@@ -651,7 +653,7 @@
               <li class="flex items-start space-x-2"><span class="text-emerald-400">&#10003;</span><span>Pedir so o rotulo, sem explicacao extra</span></li>
             </ul>
           </div>
-          <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6" data-inema-block="m1-2-t3-p3">
+          <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6" data-arckhe-block="m1-2-t3-p3">
             <h4 class="font-bold text-red-400 mb-4">&#10007; O que EVITAR</h4>
             <ul class="space-y-3 text-neutral-300">
               <li class="flex items-start space-x-2"><span class="text-red-400">&#10007;</span><span>Deixar a lista de rotulos em aberto</span></li>
@@ -662,30 +664,30 @@
         </div>
 
         <div class="flex justify-start mt-6">
-          <button type="button" data-inema-read-toggle aria-pressed="false">
-            <span class="inema-ico-todo" aria-hidden="true">&#9675;</span>
-            <span class="inema-ico-done" aria-hidden="true">
+          <button type="button" data-arckhe-read-toggle aria-pressed="false">
+            <span class="arckhe-ico-todo" aria-hidden="true">&#9675;</span>
+            <span class="arckhe-ico-done" aria-hidden="true">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
             </span>
-            <span class="inema-label-todo">Marcar como lido</span>
-            <span class="inema-label-done">Lido</span>
+            <span class="arckhe-label-todo">Marcar como lido</span>
+            <span class="arckhe-label-done">Lido</span>
           </button>
         </div>
       </section>
 
       <!-- ============================= TOPICO 4 ============================= -->
-      <section id="topico-4" data-inema-topic="modulo-1-2#topico-4" class="mb-16">
+      <section id="topico-4" data-arckhe-topic="modulo-1-2#topico-4" class="mb-16">
         <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
           <div class="flex items-center space-x-4">
             <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">4</span>
             <h2 class="text-2xl font-bold">Extraia dados estruturados</h2>
           </div>
-          <button type="button" data-inema-doubt-toggle aria-pressed="false" title="Marcar duvida neste topico">
+          <button type="button" data-arckhe-doubt-toggle aria-pressed="false" title="Marcar duvida neste topico">
             <span aria-hidden="true">?</span><span>Tenho duvida</span>
           </button>
         </div>
 
-        <p data-inema-block="m1-2-t4-p1">
+        <p data-arckhe-block="m1-2-t4-p1">
           Extracao transforma texto solto em <strong class="text-emerald-400">campos nomeados</strong>: pegar de um
           e-mail o nome, a data e o pedido. Aqui o formato manda: declare as chaves esperadas e diga o que fazer quando
           um campo nao aparece (null), para a saida ser sempre consumivel por um programa.
@@ -713,21 +715,21 @@
               <rect x="250" y="68" width="120" height="48" rx="10" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-width="2" filter="url(#m12t4-glow)"/>
               <text x="310" y="90" fill="#e6e6e6" text-anchor="middle" font-weight="600">Extrator</text>
               <text x="310" y="106" fill="#a8a8b3" text-anchor="middle" font-size="10">chaves fixas</text>
-              <path d="M370 94 H 430" stroke="#38bdf8" stroke-width="2" marker-end="url(#m12t4-a2)"/>
-              <rect x="430" y="44" width="186" height="100" rx="10" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-              <text x="448" y="68" fill="#38bdf8" font-size="11">{</text>
+              <path d="M370 94 H 430" stroke="#697B93" stroke-width="2" marker-end="url(#m12t4-a2)"/>
+              <rect x="430" y="44" width="186" height="100" rx="10" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+              <text x="448" y="68" fill="#697B93" font-size="11">{</text>
               <text x="462" y="86" fill="#a8a8b3" font-size="11">"nome": "Ana",</text>
               <text x="462" y="104" fill="#a8a8b3" font-size="11">"data": "2026-06-14",</text>
               <text x="462" y="122" fill="#a8a8b3" font-size="11">"valor": null</text>
-              <text x="448" y="138" fill="#38bdf8" font-size="11">}</text>
+              <text x="448" y="138" fill="#697B93" font-size="11">}</text>
               <marker id="m12t4-a" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#34d399"/></marker>
-              <marker id="m12t4-a2" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#38bdf8"/></marker>
+              <marker id="m12t4-a2" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#697B93"/></marker>
             </g>
           </svg>
           <figcaption class="text-sm text-neutral-400 mt-3">As chaves fixas (ciano) sao o contrato; o campo ausente vira null em vez de sumir ou virar texto.</figcaption>
         </figure>
 
-        <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 my-6 font-mono text-sm" data-inema-fullbleed data-inema-block="m1-2-t4-p2">
+        <div class="bg-dark-800 rounded-xl border border-dark-600 p-5 my-6 font-mono text-sm" data-arckhe-fullbleed data-arckhe-block="m1-2-t4-p2">
           <p class="text-neutral-500 mb-2"># molde: extracao</p>
           <p class="text-neutral-300">Extraia do texto e responda <span class="text-emerald-400">apenas</span> com JSON:</p>
           <p class="text-neutral-300">{ "nome": string, "data": "AAAA-MM-DD"|null, "valor": number|null }</p>
@@ -735,40 +737,40 @@
         </div>
 
         <!-- CHECAGEM LEVE (nao-bloqueante) -->
-        <div data-inema-check="modulo-1-2#q1">
-          <p class="inema-check__q">No molde de extracao, o e-mail nao traz nenhum valor. O que a saida deve conter no campo "valor"?</p>
-          <div class="inema-check__options">
-            <button type="button" class="inema-check__option" data-inema-check-option="0">Omitir a chave "valor" do JSON</button>
-            <button type="button" class="inema-check__option" data-inema-check-option="1">O valor null, mantendo a chave</button>
-            <button type="button" class="inema-check__option" data-inema-check-option="2">Um texto explicando que nao havia valor</button>
+        <div data-arckhe-check="modulo-1-2#q1">
+          <p class="arckhe-check__q">No molde de extracao, o e-mail nao traz nenhum valor. O que a saida deve conter no campo "valor"?</p>
+          <div class="arckhe-check__options">
+            <button type="button" class="arckhe-check__option" data-arckhe-check-option="0">Omitir a chave "valor" do JSON</button>
+            <button type="button" class="arckhe-check__option" data-arckhe-check-option="1">O valor null, mantendo a chave</button>
+            <button type="button" class="arckhe-check__option" data-arckhe-check-option="2">Um texto explicando que nao havia valor</button>
           </div>
         </div>
 
         <div class="flex justify-start mt-6">
-          <button type="button" data-inema-read-toggle aria-pressed="false">
-            <span class="inema-ico-todo" aria-hidden="true">&#9675;</span>
-            <span class="inema-ico-done" aria-hidden="true">
+          <button type="button" data-arckhe-read-toggle aria-pressed="false">
+            <span class="arckhe-ico-todo" aria-hidden="true">&#9675;</span>
+            <span class="arckhe-ico-done" aria-hidden="true">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
             </span>
-            <span class="inema-label-todo">Marcar como lido</span>
-            <span class="inema-label-done">Lido</span>
+            <span class="arckhe-label-todo">Marcar como lido</span>
+            <span class="arckhe-label-done">Lido</span>
           </button>
         </div>
       </section>
 
       <!-- ============================= TOPICO 5 ============================= -->
-      <section id="topico-5" data-inema-topic="modulo-1-2#topico-5" class="mb-16">
+      <section id="topico-5" data-arckhe-topic="modulo-1-2#topico-5" class="mb-16">
         <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
           <div class="flex items-center space-x-4">
             <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">5</span>
             <h2 class="text-2xl font-bold">Reescreva mudando uma variavel</h2>
           </div>
-          <button type="button" data-inema-doubt-toggle aria-pressed="false" title="Marcar duvida neste topico">
+          <button type="button" data-arckhe-doubt-toggle aria-pressed="false" title="Marcar duvida neste topico">
             <span aria-hidden="true">?</span><span>Tenho duvida</span>
           </button>
         </div>
 
-        <p data-inema-block="m1-2-t5-p1">
+        <p data-arckhe-block="m1-2-t5-p1">
           Reescrever e manter o conteudo e mudar <strong class="text-emerald-400">uma dimensao</strong>: o tom (formal),
           o nivel (para leigos), o tamanho (mais curto) ou o idioma. Nomear qual dimensao muda — e dizer o que deve
           permanecer igual — evita que a reescrita altere o sentido junto com a forma.
@@ -797,8 +799,8 @@
               <text x="375" y="50" fill="#34d399" text-anchor="middle">tom: formal</text>
               <rect x="300" y="73" width="150" height="34" rx="8" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
               <text x="375" y="95" fill="#34d399" text-anchor="middle">nivel: leigo</text>
-              <rect x="300" y="118" width="150" height="34" rx="8" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-              <text x="375" y="140" fill="#38bdf8" text-anchor="middle">tamanho: curto</text>
+              <rect x="300" y="118" width="150" height="34" rx="8" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+              <text x="375" y="140" fill="#697B93" text-anchor="middle">tamanho: curto</text>
               <text x="540" y="86" fill="#7a8aa0" text-anchor="middle" font-size="11">um eixo</text>
               <text x="540" y="102" fill="#7a8aa0" text-anchor="middle" font-size="11">por vez</text>
               <marker id="m12t5-a" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#34d399"/></marker>
@@ -807,7 +809,7 @@
           <figcaption class="text-sm text-neutral-400 mt-3">O nucleo de sentido fica intacto; cada seta muda so um eixo — o de tamanho em ciano e so mais um deles.</figcaption>
         </figure>
 
-        <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 my-6" data-inema-block="m1-2-t5-p2">
+        <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 my-6" data-arckhe-block="m1-2-t5-p2">
           <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center">
             <span class="mr-2" aria-hidden="true">&#128260;</span> Conexao com o modulo 1.1
           </h3>
@@ -818,30 +820,30 @@
         </div>
 
         <div class="flex justify-start mt-6">
-          <button type="button" data-inema-read-toggle aria-pressed="false">
-            <span class="inema-ico-todo" aria-hidden="true">&#9675;</span>
-            <span class="inema-ico-done" aria-hidden="true">
+          <button type="button" data-arckhe-read-toggle aria-pressed="false">
+            <span class="arckhe-ico-todo" aria-hidden="true">&#9675;</span>
+            <span class="arckhe-ico-done" aria-hidden="true">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
             </span>
-            <span class="inema-label-todo">Marcar como lido</span>
-            <span class="inema-label-done">Lido</span>
+            <span class="arckhe-label-todo">Marcar como lido</span>
+            <span class="arckhe-label-done">Lido</span>
           </button>
         </div>
       </section>
 
       <!-- ============================= TOPICO 6 ============================= -->
-      <section id="topico-6" data-inema-topic="modulo-1-2#topico-6" class="mb-16">
+      <section id="topico-6" data-arckhe-topic="modulo-1-2#topico-6" class="mb-16">
         <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
           <div class="flex items-center space-x-4">
             <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">6</span>
             <h2 class="text-2xl font-bold">Use delimitadores para separar dados</h2>
           </div>
-          <button type="button" data-inema-doubt-toggle aria-pressed="false" title="Marcar duvida neste topico">
+          <button type="button" data-arckhe-doubt-toggle aria-pressed="false" title="Marcar duvida neste topico">
             <span aria-hidden="true">?</span><span>Tenho duvida</span>
           </button>
         </div>
 
-        <p data-inema-block="m1-2-t6-p1">
+        <p data-arckhe-block="m1-2-t6-p1">
           Quando o prompt mistura <strong class="text-emerald-400">instrucoes</strong> com o
           <strong class="text-emerald-400">texto a processar</strong>, o modelo pode confundir um com o outro. Cercar os
           dados com delimitadores claros (tres aspas, tags, marcadores) deixa explicito onde a instrucao termina e o
@@ -854,8 +856,8 @@
             <rect x="1" y="1" width="638" height="168" rx="16" fill="#0b1220" fill-opacity="0.35" stroke="#1f2937"/>
             <g font-family="Inter,sans-serif" font-size="12">
               <text x="150" y="28" fill="#a8a8b3" text-anchor="middle" font-size="11">Sem delimitador</text>
-              <rect x="40" y="44" width="220" height="60" rx="10" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/>
-              <text x="150" y="70" fill="#38bdf8" text-anchor="middle" font-size="11">instrucao + dados</text>
+              <rect x="40" y="44" width="220" height="60" rx="10" fill="#0b1220" stroke="#697B93" stroke-width="2"/>
+              <text x="150" y="70" fill="#697B93" text-anchor="middle" font-size="11">instrucao + dados</text>
               <text x="150" y="88" fill="#7a8aa0" text-anchor="middle" font-size="10">tudo junto</text>
               <text x="150" y="128" fill="#7a8aa0" text-anchor="middle" font-size="11">limite ambiguo</text>
 
@@ -872,7 +874,7 @@
           <figcaption class="text-sm text-neutral-400 mt-3">As tres aspas viram uma cerca: a instrucao fica de fora, os dados ficam dentro, sem limite ambiguo.</figcaption>
         </figure>
 
-        <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 my-6" data-inema-block="m1-2-t6-p2">
+        <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 my-6" data-arckhe-block="m1-2-t6-p2">
           <h3 class="text-lg font-semibold text-primary mb-2 flex items-center">
             <span class="mr-2" aria-hidden="true">&#128161;</span> Dica pratica
           </h3>
@@ -883,30 +885,30 @@
         </div>
 
         <div class="flex justify-start mt-6">
-          <button type="button" data-inema-read-toggle aria-pressed="false">
-            <span class="inema-ico-todo" aria-hidden="true">&#9675;</span>
-            <span class="inema-ico-done" aria-hidden="true">
+          <button type="button" data-arckhe-read-toggle aria-pressed="false">
+            <span class="arckhe-ico-todo" aria-hidden="true">&#9675;</span>
+            <span class="arckhe-ico-done" aria-hidden="true">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
             </span>
-            <span class="inema-label-todo">Marcar como lido</span>
-            <span class="inema-label-done">Lido</span>
+            <span class="arckhe-label-todo">Marcar como lido</span>
+            <span class="arckhe-label-done">Lido</span>
           </button>
         </div>
       </section>
 
       <!-- ============================= TOPICO 7 ============================= -->
-      <section id="topico-7" data-inema-topic="modulo-1-2#topico-7" class="mb-16">
+      <section id="topico-7" data-arckhe-topic="modulo-1-2#topico-7" class="mb-16">
         <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
           <div class="flex items-center space-x-4">
             <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">7</span>
             <h2 class="text-2xl font-bold">Deixe a saida "nao sei" ser valida</h2>
           </div>
-          <button type="button" data-inema-doubt-toggle aria-pressed="false" title="Marcar duvida neste topico">
+          <button type="button" data-arckhe-doubt-toggle aria-pressed="false" title="Marcar duvida neste topico">
             <span aria-hidden="true">?</span><span>Tenho duvida</span>
           </button>
         </div>
 
-        <p data-inema-block="m1-2-t7-p1">
+        <p data-arckhe-block="m1-2-t7-p1">
           O padrao mais subestimado: <strong class="text-emerald-400">autorizar o "nao sei"</strong>. Quando a resposta
           nao esta no material, um modelo tende a inventar. Dizer explicitamente "se a informacao nao estiver no texto,
           responda 'nao consta'" troca uma invencao confiante por um sinal honesto que voce pode tratar.
@@ -936,31 +938,31 @@
               <rect x="420" y="68" width="170" height="44" rx="10" fill="#0b1220" stroke="#34d399" stroke-width="2"/>
               <text x="505" y="95" fill="#34d399" text-anchor="middle">responde</text>
               <!-- nao -->
-              <path d="M256 120 V 150 H 505 V 116" stroke="#38bdf8" stroke-width="1.8" fill="none" marker-end="url(#m12t7-a2)"/>
-              <text x="300" y="145" fill="#38bdf8" font-size="10">nao</text>
-              <rect x="420" y="120" width="170" height="36" rx="9" fill="#0b1220" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
-              <text x="505" y="142" fill="#38bdf8" text-anchor="middle" font-size="11">"nao consta"</text>
+              <path d="M256 120 V 150 H 505 V 116" stroke="#697B93" stroke-width="1.8" fill="none" marker-end="url(#m12t7-a2)"/>
+              <text x="300" y="145" fill="#697B93" font-size="10">nao</text>
+              <rect x="420" y="120" width="170" height="36" rx="9" fill="#0b1220" stroke="#697B93" stroke-width="2" stroke-dasharray="5 4"/>
+              <text x="505" y="142" fill="#697B93" text-anchor="middle" font-size="11">"nao consta"</text>
               <marker id="m12t7-a" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#34d399"/></marker>
-              <marker id="m12t7-a2" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#38bdf8"/></marker>
+              <marker id="m12t7-a2" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#697B93"/></marker>
             </g>
           </svg>
           <figcaption class="text-sm text-neutral-400 mt-3">A decisao explicita transforma o caminho "nao" (ciano) numa saida honesta em vez de uma invencao.</figcaption>
         </figure>
 
-        <p data-inema-block="m1-2-t7-p2">
+        <p data-arckhe-block="m1-2-t7-p2">
           Com estes sete padroes voce ja cobre a maioria das tarefas reais — e pode combina-los (extrair, depois
           classificar, depois resumir). Marque os topicos como lidos para ver a barra da trilha avancar somando o
           modulo 1.1 ao 1.2, e abra a sua jornada para retomar exatamente de onde parou.
         </p>
 
         <div class="flex justify-start mt-6">
-          <button type="button" data-inema-read-toggle aria-pressed="false">
-            <span class="inema-ico-todo" aria-hidden="true">&#9675;</span>
-            <span class="inema-ico-done" aria-hidden="true">
+          <button type="button" data-arckhe-read-toggle aria-pressed="false">
+            <span class="arckhe-ico-todo" aria-hidden="true">&#9675;</span>
+            <span class="arckhe-ico-done" aria-hidden="true">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
             </span>
-            <span class="inema-label-todo">Marcar como lido</span>
-            <span class="inema-label-done">Lido</span>
+            <span class="arckhe-label-todo">Marcar como lido</span>
+            <span class="arckhe-label-done">Lido</span>
           </button>
         </div>
       </section>
@@ -997,13 +999,13 @@
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
       <p>Curso Demo - 2026 ·
-        <a href="https://inema.club" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">INEMA.CLUB</a>
+        <a href="https://arckhe" target="_blank" rel="noopener" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a>
       </p>
     </div>
   </footer>
 
   <!-- ===================================================================
-       SCRIPTS — 3 funcoes-nucleo do v1 + learn.js + INEMA.init()
+       SCRIPTS — 3 funcoes-nucleo do v1 + learn.js + ARCKHÉ AI.init()
        =================================================================== -->
 
   <!-- 3 funcoes-nucleo do v1 (theme toggle; toggleTopic/openModal nao usados nesta
@@ -1018,23 +1020,23 @@
           var nowDark = html.classList.toggle('dark');
           html.style.colorScheme = nowDark ? 'dark' : 'light';
           try { localStorage.setItem('theme', nowDark ? 'dark' : 'light'); } catch (e) {}
-          // mantem inema.prefs coerente com o eixo claro/escuro
-          if (window.INEMA && typeof INEMA.setPref === 'function') {
-            INEMA.setPref('theme', nowDark ? 'inema-dark' : 'claro');
+          // mantem arckhe.prefs coerente com o eixo claro/escuro
+          if (window.ARCKHÉ AI && typeof ARCKHÉ AI.setPref === 'function') {
+            ARCKHÉ AI.setPref('theme', nowDark ? 'arckhe-dark' : 'claro');
           }
         });
       }
     })();
   </script>
 
-  <!-- learn.js (caminho RELATIVO) + INEMA.init() -->
+  <!-- learn.js (caminho RELATIVO) + ARCKHÉ AI.init() -->
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') {
-      window.INEMA.init();
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === 'function') {
+      window.ARCKHÉ AI.init();
 
       // Declara a checagem leve (resposta + feedback explicativo por opcao).
-      INEMA.registerCheck('modulo-1-2#q1', {
+      ARCKHÉ AI.registerCheck('modulo-1-2#q1', {
         q: 'No molde de extracao, o e-mail nao traz nenhum valor. O que a saida deve conter no campo "valor"?',
         options: ['Omitir a chave', 'null mantendo a chave', 'Texto explicando'],
         answer: '1',
@@ -1047,7 +1049,7 @@
 
       // GLUE da nav: o listener de clique do learn.js vive no <main>; os controles
       // na <nav> (jornada + aparencia) ficam fora dele. Aqui ligamos esses controles
-      // a API publica do INEMA (sem tocar no learn.js).
+      // a API publica do ARCKHÉ AI (sem tocar no learn.js).
       (function () {
         var nav = document.querySelector('nav');
         if (!nav) return;
@@ -1057,17 +1059,17 @@
           if (!t || !t.closest) return;
 
           // abrir "minha jornada"
-          if (t.closest('[data-inema-journey-open]')) {
+          if (t.closest('[data-arckhe-journey-open]')) {
             e.preventDefault();
-            INEMA.openJourney();
+            ARCKHÉ AI.openJourney();
             return;
           }
 
           // toggle do painel de aparencia
-          var tgl = t.closest('[data-inema-appearance-toggle]');
+          var tgl = t.closest('[data-arckhe-appearance-toggle]');
           if (tgl) {
-            var sel = tgl.getAttribute('data-inema-appearance-toggle');
-            var panel = sel ? document.querySelector(sel) : document.querySelector('[data-inema-appearance]');
+            var sel = tgl.getAttribute('data-arckhe-appearance-toggle');
+            var panel = sel ? document.querySelector(sel) : document.querySelector('[data-arckhe-appearance]');
             if (panel) {
               var open = panel.classList.toggle('is-open');
               panel.setAttribute('data-open', open ? 'true' : 'false');
@@ -1078,12 +1080,12 @@
 
           // botoes de preferencia (tema/fonte/tamanho/medida/entrelinha/acento)
           var prefMap = [
-            ['data-inema-set-theme', 'theme'],
-            ['data-inema-set-font', 'font'],
-            ['data-inema-set-fontscale', 'fontScale'],
-            ['data-inema-set-linewidth', 'lineWidth'],
-            ['data-inema-set-leading', 'leading'],
-            ['data-inema-set-accent', 'accent']
+            ['data-arckhe-set-theme', 'theme'],
+            ['data-arckhe-set-font', 'font'],
+            ['data-arckhe-set-fontscale', 'fontScale'],
+            ['data-arckhe-set-linewidth', 'lineWidth'],
+            ['data-arckhe-set-leading', 'leading'],
+            ['data-arckhe-set-accent', 'accent']
           ];
           for (var i = 0; i < prefMap.length; i++) {
             var btn = t.closest('[' + prefMap[i][0] + ']');
@@ -1092,7 +1094,7 @@
               var key = prefMap[i][1];
               var val = (key === 'fontScale' || key === 'lineWidth') ? parseInt(raw, 10)
                 : (key === 'leading' ? parseFloat(raw) : raw);
-              INEMA.setPref(key, val);
+              ARCKHÉ AI.setPref(key, val);
               return;
             }
           }
@@ -1100,21 +1102,21 @@
 
         // fecha o painel de aparencia ao clicar fora
         document.addEventListener('mousedown', function (e) {
-          var panel = document.querySelector('[data-inema-appearance]');
+          var panel = document.querySelector('[data-arckhe-appearance]');
           if (!panel || !panel.classList.contains('is-open')) return;
-          if (e.target.closest && (e.target.closest('[data-inema-appearance]') || e.target.closest('[data-inema-appearance-toggle]'))) return;
+          if (e.target.closest && (e.target.closest('[data-arckhe-appearance]') || e.target.closest('[data-arckhe-appearance-toggle]'))) return;
           panel.classList.remove('is-open');
           panel.setAttribute('data-open', 'false');
-          var tg = document.querySelector('[data-inema-appearance-toggle]');
+          var tg = document.querySelector('[data-arckhe-appearance-toggle]');
           if (tg) tg.setAttribute('aria-expanded', 'false');
         });
 
         // mantem o badge da jornada atualizado quando o progresso/duvidas mudam
         function refreshBadge() {
           try {
-            var badges = document.querySelectorAll('[data-inema-journey-badge]');
-            var pr = INEMA.progress('curso');
-            var doubts = INEMA.listDoubts().filter(function (d) { return !d.resolved; }).length;
+            var badges = document.querySelectorAll('[data-arckhe-journey-badge]');
+            var pr = ARCKHÉ AI.progress('curso');
+            var doubts = ARCKHÉ AI.listDoubts().filter(function (d) { return !d.resolved; }).length;
             for (var i = 0; i < badges.length; i++) {
               badges[i].textContent = pr.pct + '%';
               badges[i].setAttribute('data-count', String(pr.done));
@@ -1122,9 +1124,9 @@
             }
           } catch (err) {}
         }
-        document.addEventListener('inema:read', refreshBadge);
-        document.addEventListener('inema:doubt', refreshBadge);
-        document.addEventListener('inema:progress', refreshBadge);
+        document.addEventListener('arckhe:read', refreshBadge);
+        document.addEventListener('arckhe:doubt', refreshBadge);
+        document.addEventListener('arckhe:progress', refreshBadge);
         refreshBadge();
       })();
     }

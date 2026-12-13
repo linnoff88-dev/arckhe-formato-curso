@@ -12,9 +12,9 @@ const B = 'http://127.0.0.1:8137';
   async function seed() {
     await p.evaluate(() => {
       const ids = [...document.querySelectorAll('[data-inema-topic]')].map((e) => e.getAttribute('data-inema-topic'));
-      if (window.INEMA && ids.length) { window.INEMA.markRead(ids[0], true); window.INEMA.markRead(ids[1], true); window.INEMA.markRead(ids[2], true); window.INEMA.toggleDoubt(ids[3]); }
+      if (window.ARCKHÉ && ids.length) { window.ARCKHÉ.markRead(ids[0], true); window.ARCKHÉ.markRead(ids[1], true); window.ARCKHÉ.markRead(ids[2], true); window.ARCKHÉ.toggleDoubt(ids[3]); }
       const blk = [...document.querySelectorAll('[data-inema-block]')];
-      function hl(b, c, note) { if (!b) return; const tn = [...b.childNodes].find((n) => n.nodeType === 3 && n.textContent.trim().length > 15) || b.firstChild; const r = document.createRange(); r.setStart(tn, 0); r.setEnd(tn, Math.min(34, tn.textContent.length)); window.INEMA.highlight(r, { color: c, note }); }
+      function hl(b, c, note) { if (!b) return; const tn = [...b.childNodes].find((n) => n.nodeType === 3 && n.textContent.trim().length > 15) || b.firstChild; const r = document.createRange(); r.setStart(tn, 0); r.setEnd(tn, Math.min(34, tn.textContent.length)); window.ARCKHÉ.highlight(r, { color: c, note }); }
       if (blk[0]) hl(blk[0], 'yellow', null); if (blk[1]) hl(blk[1], 'doubt', 'revisar isso depois');
     });
   }
@@ -46,12 +46,12 @@ const B = 'http://127.0.0.1:8137';
   await p.screenshot({ path: G + 'gallery-5-aparencia.png' });
 
   // 6) jornada aberta
-  await p.evaluate(() => { const pop = document.querySelector('.inema-appearance-pop[data-open="true"]'); if (pop) pop.setAttribute('data-open', 'false'); window.INEMA.openJourney(); });
+  await p.evaluate(() => { const pop = document.querySelector('.inema-appearance-pop[data-open="true"]'); if (pop) pop.setAttribute('data-open', 'false'); window.ARCKHÉ.openJourney(); });
   await p.waitForTimeout(600);
   await p.screenshot({ path: G + 'gallery-6-jornada.png' });
 
   // 7) tema sepia (mesma pagina) — mostra a troca
-  await p.evaluate(() => { window.INEMA.closeJourney && window.INEMA.closeJourney(); window.INEMA.setPref('theme', 'sepia'); });
+  await p.evaluate(() => { window.ARCKHÉ.closeJourney && window.ARCKHÉ.closeJourney(); window.ARCKHÉ.setPref('theme', 'sepia'); });
   await p.waitForTimeout(700);
   await p.screenshot({ path: G + 'gallery-7-sepia.png' });
 

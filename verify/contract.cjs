@@ -21,7 +21,7 @@ const transparent = (c) => !c || c === 'rgba(0, 0, 0, 0)' || c === 'transparent'
     function hlIn(blk, color, note) {
       const tn = [...blk.childNodes].find((n) => n.nodeType === 3 && n.textContent.trim().length > 12) || blk.firstChild;
       const r = document.createRange(); r.setStart(tn, 0); r.setEnd(tn, 10);
-      return window.INEMA.highlight(r, { color, note });
+      return window.ARCKHÉ.highlight(r, { color, note });
     }
     hlIn(blocks[0], 'green', null);
     hlIn(blocks[1], 'doubt', 'tenho duvida aqui');
@@ -35,7 +35,7 @@ const transparent = (c) => !c || c === 'rgba(0, 0, 0, 0)' || c === 'transparent'
   ok(hl.doubtHasNote === 'true', 'highlight com nota marca data-has-note=true (' + hl.doubtHasNote + ')');
 
   // 2) JORNADA visivel (na tela, nao translateX off) — espera a transicao terminar
-  await p.evaluate(() => window.INEMA.openJourney());
+  await p.evaluate(() => window.ARCKHÉ.openJourney());
   await p.waitForTimeout(450);
   const jr = await p.evaluate(() => {
     const d = document.querySelector('.inema-journey'); const cs = getComputedStyle(d);
@@ -44,7 +44,7 @@ const transparent = (c) => !c || c === 'rgba(0, 0, 0, 0)' || c === 'transparent'
   ok(jr.open === 'true', 'jornada data-open=true (' + jr.open + ')');
   ok(jr.transform === 'none' || /matrix\(1, 0, 0, 1, 0, 0\)/.test(jr.transform), 'jornada deslizou PARA A TELA (transform=' + jr.transform + ')');
   ok(jr.rightEdge <= jr.vw + 2, 'jornada dentro do viewport (right=' + jr.rightEdge + ' vw=' + jr.vw + ')');
-  await p.evaluate(() => window.INEMA.closeJourney && window.INEMA.closeJourney());
+  await p.evaluate(() => window.ARCKHÉ.closeJourney && window.ARCKHÉ.closeJourney());
   await p.waitForTimeout(400);
 
   // 3) POPOVER DE APARENCIA visivel apos toggle — espera a transicao
@@ -75,7 +75,7 @@ const transparent = (c) => !c || c === 'rgba(0, 0, 0, 0)' || c === 'transparent'
 
   // 5) PREF largura de linha muda a prosa
   const lw = await p.evaluate(() => {
-    function measure(v) { window.INEMA.setPref('lineWidth', v); const pr = document.querySelector('.inema-prose'); return { attr: document.documentElement.getAttribute('data-line-width'), maxw: getComputedStyle(pr).maxWidth }; }
+    function measure(v) { window.ARCKHÉ.setPref('lineWidth', v); const pr = document.querySelector('.inema-prose'); return { attr: document.documentElement.getAttribute('data-line-width'), maxw: getComputedStyle(pr).maxWidth }; }
     const a = measure(60); const c = measure(75);
     return { narrow: a, wide: c };
   });
@@ -83,7 +83,7 @@ const transparent = (c) => !c || c === 'rgba(0, 0, 0, 0)' || c === 'transparent'
   ok(lw.narrow.maxw !== lw.wide.maxw, 'largura da prosa MUDA entre 60ch e 75ch (' + lw.narrow.maxw + ' vs ' + lw.wide.maxw + ')');
 
   // 6) reduced-motion override do aluno
-  const rm = await p.evaluate(() => { window.INEMA.setPref('reducedMotion', true); window.INEMA.setPref('reducedMotionOverride', true); return document.documentElement.getAttribute('data-reduced-motion'); });
+  const rm = await p.evaluate(() => { window.ARCKHÉ.setPref('reducedMotion', true); window.ARCKHÉ.setPref('reducedMotionOverride', true); return document.documentElement.getAttribute('data-reduced-motion'); });
   ok(rm === 'reduce', 'reduced-motion override aplica data-reduced-motion=reduce (' + rm + ')');
 
   ok(errs.length === 0, 'sem pageerror (' + errs.length + ': ' + errs.slice(0, 2).join(' | ') + ')');

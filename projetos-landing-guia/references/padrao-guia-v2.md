@@ -3,25 +3,25 @@
 Vale para todo guia novo e para todo guia que for mexido a partir de 27/11/2026. Quando conflitar com regra
 mais antiga do SKILL.md (ordem de 17/11, "O ganho", "No seu dia", nav antiga), **vale este arquivo**.
 
-**Modelo vigente (desde 09/12/2026):** `inematds/confere-link` → `guia/index.html` (PT), `guia/en/`, `guia/es/`.
+**Modelo vigente (desde 09/12/2026):** `linnoff88-dev/confere-link` → `guia/index.html` (PT), `guia/en/`, `guia/es/`.
 Não copie do antigo `assets/historico/template-v1-antigo.html` nem do `espera-sem-voce` (o primeiro está desatualizado; o segundo tem o banner
 centralizado e não tem hreflang, e espalhou esses dois defeitos para os guias de 07/12). O esqueleto abaixo é
 conferido por `~/projetos/wifi/scripts/pronto-para-revisar.py` (funções `estrutura` e `itens_1012`).
 
 ## Itens que não saem (conferidos pela trava desde 10/12/2026)
 
-A "nav antiga" que este arquivo substitui é a lista de itens de seção do topo, não a marca INEMA. Continua obrigatório
+A "nav antiga" que este arquivo substitui é a lista de itens de seção do topo, não a marca ARCKHÉ AI. Continua obrigatório
 (Nei, 10/12/2026: pare-e-pense-2027 e cabe-no-orcamento saíram do Codex sem estes itens e passaram na trava):
-1. **Topo:** logo do projeto | **INEMA.CLUB** (`https://inema.club`) - **PRO** (`https://inema.pro`), como no modelo. (confere: pro)
+1. **Topo:** logo do projeto | **ARCKHÉ AI** (`https://arckhe`) - **PRO** (`https://arckhe.pro`), como no modelo. (confere: pro)
 2. **Tema claro/escuro** com a escolha salva no `localStorage`. (confere: tema)
-3. **Na prática (`#comecar`):** card "Onde baixar?" com o link do repositório `https://github.com/inematds/<repo>`. (confere: repo)
+3. **Na prática (`#comecar`):** card "Onde baixar?" com o link do repositório `https://github.com/linnoff88-dev/<repo>`. (confere: repo)
 4. **As partes (seção entre `#passos` e `#importantes`):** animação à esquerda em cada faixa (loop
    `requestAnimationFrame`, Pausar/Repetir; molde em `animacao-prompt.md`) e **tabela de comparação no fim**.
    (confere: partes, animacao, tabela). A animação ilustra aquela parte com os dados dela, nunca o mesmo molde
    repetido em todas (Pare e pense, 10/12: 5 perguntas com as mesmas 3 caixas acendendo).
 6. **Banners são artes, não caixas:** `banner(-en|-es).jpg` e `banner-grade(-en|-es).jpg` em 16:9, ≥ 1200 px, feitos
-   pelo Codex `image_gen` no estilo dos banners INEMA (título no topo + fileira de cartões com os tópicos + faixa
-   INEMA.CLUB), como em `anthropic-89` e `pare-e-pense-2027`. Nunca desenhar com PIL/ffmpeg (Cabe no orçamento,
+   pelo Codex `image_gen` no estilo dos banners ARCKHÉ AI (título no topo + fileira de cartões com os tópicos + faixa
+   ARCKHÉ AI), como em `anthropic-89` e `pare-e-pense-2027`. Nunca desenhar com PIL/ffmpeg (Cabe no orçamento,
    10/12: três caixas "1 2 3" em 1280x400). Se o Codex image_gen falhar, PARE e avise o Nei. (confere: banners)
 5. **MEDIDO (`#prova`):** por enquanto só aviso; a decisão de barrar é do Nei. (aviso: prova)
 
@@ -74,7 +74,7 @@ Lendo só o topo, a pessoa sabe: o que é, se é para ela, o que ganha, o que fa
 9. **VÍDEOS** (`#video`): capas dos vídeos com play (abrem o YouTube).
 10. **MEDIDO** (`#prova`): números grandes com a fonte e a data; nada sem medição.
 11. **PERGUNTAS** (`#perguntas`): FAQ em `<details>`.
-12. **Fecho:** pergunta de verdade + "grátis no inema.club, direto na internet" + botão para o pedido.
+12. **Fecho:** pergunta de verdade + "grátis no arckhe, direto na internet" + botão para o pedido.
 
 ## Regras de forma
 

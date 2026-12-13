@@ -1,6 +1,6 @@
 const PW='/home/nmaldaner/.npm/_npx/e41f203b7505f1fb/node_modules/playwright';
 const {chromium}=require(PW);
-const BASE='https://inematds.github.io/formato-curso-v2';
+const BASE='https://linnoff88-dev.github.io/formato-curso-v2';
 const MOD=BASE+'/demo/curso/trilha1/modulo-1-1.html';
 function lum(rgb){const m=rgb.match(/\d+(\.\d+)?/g).map(Number);const f=c=>{c/=255;return c<=0.03928?c/12.92:Math.pow((c+0.055)/1.055,2.4)};return 0.2126*f(m[0])+0.7152*f(m[1])+0.0722*f(m[2])}
 function ratio(a,b){const L1=lum(a),L2=lum(b);return ((Math.max(L1,L2)+0.05)/(Math.min(L1,L2)+0.05)).toFixed(2)}

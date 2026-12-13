@@ -31,8 +31,8 @@ humano/revisor pelo print lado a lado com o modelo (runbook do revisor, item 4a)
 | 2 | `#comecar`: pedido pronto + botão "Copiar" (SKILL, 17/11; v2 item 8) | — | **script**: `<pre>`/bloco do pedido + botão de copiar |
 | 3 | `#comecar`: cartões "Quer só entender…?", "Onde baixar?", "É técnico?" → README (v2 item 8) | só o repo | **script**: link para o README |
 | 4 | FAQ em `<details>` (v2 item 11) | — | **script** |
-| 5 | Footer com INEMA.CLUB (checklist 3) | — | **script** |
-| 6 | Fecho: pergunta de verdade + "grátis no inema.club, direto na internet" (v2 item 12, D20) | — | **aviso** |
+| 5 | Footer com ARCKHÉ AI (checklist 3) | — | **script** |
+| 6 | Fecho: pergunta de verdade + "grátis no arckhe, direto na internet" (v2 item 12, D20) | — | **aviso** |
 | 7 | Nada técnico no guia: sem comando/`<pre>` de terminal fora do pedido (SKILL, 17/11) | — | **aviso** (procura `$ `, `npm `, `git clone`, `pip `) |
 | 8 | Rótulo grande por seção (kicker em caixa alta) (v2, forma) | — | **aviso** |
 | 9 | Tabela com pista "arraste para os lados" no celular (v2 item 5) | — | **aviso** |
@@ -41,7 +41,7 @@ humano/revisor pelo print lado a lado com o modelo (runbook do revisor, item 4a)
 | 12 | Fontes Sora/Inter (invariantes) | — | **aviso** |
 | 13 | Deploy por Actions (`.github/workflows/pages.yml`), não legacy | — | **aviso** |
 | 14 | Animação própria por parte, com os dados dela (não o mesmo molde repetido) | — | **revisor** (não dá para medir por script) |
-| 15 | Banner é arte INEMA (título + cartões), não foto com texto colado | tamanho só | **revisor** |
+| 15 | Banner é arte ARCKHÉ AI (título + cartões), não foto com texto colado | tamanho só | **revisor** |
 | 16 | Sem rolagem horizontal em 360/390 px | — | **revisor** (precisa navegador) |
 | 17 | Fonte oficial com logo; seção `#base` quando há fonte de peso | — | **revisor** (depende do projeto) |
 | 18 | Link "Construir do zero (playbook)" quando há `PLAYBOOK.md` | — | **script** só se o repo tiver `PLAYBOOK.md` |

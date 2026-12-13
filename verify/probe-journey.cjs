@@ -9,8 +9,8 @@ const { chromium } = require(PW);
   const out = await p.evaluate(() => {
     Object.keys(localStorage).filter(k=>k.startsWith('inema.')).forEach(k=>localStorage.removeItem(k));
     const ids = [...document.querySelectorAll('[data-inema-topic]')].map(e=>e.getAttribute('data-inema-topic'));
-    window.INEMA.markRead(ids[0], true);
-    window.INEMA.openJourney();
+    window.ARCKHÉ.markRead(ids[0], true);
+    window.ARCKHÉ.openJourney();
     const dialogs = [...document.querySelectorAll('[role="dialog"]')].map(d => ({ cls: d.className, role: d.getAttribute('role'), len: d.textContent.length }));
     const j = document.querySelector('.inema-journey');
     const txt = j ? j.textContent.replace(/\s+/g,' ').trim() : '(sem .inema-journey)';

@@ -22,11 +22,11 @@
 - `sec_video`: pôster também usa a versão por idioma quando existir (`seq1-oswork-en.jpg`).
 
 ## 7.4.2 — 19/10/2026
-- `traduzir.py`: usa o **tradutor central** (`~/projetos/wifi/scripts/inema-traduz`); motor e modelo vêm de `INEMA_TRADUCAO_MOTOR`/`INEMA_TRADUCAO_MODELO` (ambiente → `~/.config/inema/modelos.env`, hoje Sonnet 5.5). `--motor`/`--modelo` só sobrescrevem quando passados. Fora da máquina do Nei, cai no `claude -p`/`codex exec` da assinatura com o mesmo padrão.
+- `traduzir.py`: usa o **tradutor central** (`~/projetos/wifi/scripts/arckhe-traduz`); motor e modelo vêm de `INEMA_TRADUCAO_MOTOR`/`INEMA_TRADUCAO_MODELO` (ambiente → `~/.config/arckhe/modelos.env`, hoje Sonnet 5.5). `--motor`/`--modelo` só sobrescrevem quando passados. Fora da máquina do Nei, cai no `claude -p`/`codex exec` da assinatura com o mesmo padrão.
 
 ## 7.5.1 — 19/10/2026
 - Tipo novo **`simconversa`** (conversa com cliente simulado, piloto no curso `formacao-vendas-ia-consultoria-v72`, aula 2): `sec_simconversa` no `gerar.py` + `assets/v72-conversa.js` e `v72-conversa.css` (só nas aulas que usam o tipo; tema escuro e papel pelas variáveis; botões de verdade e foco visível; placar sobre o melhor caminho; recomeçar; conclusão gravada em `<curso>:conv:<slug>-s<N>`).
-- `gerar.py`: constante `VERSAO` e `<meta name="generator" content="INEMA Learning 7.5.1">`; `cabeca()` aceita CSS extra; textos da conversa em `ui.conv_*` com padrão em `CONV_UI`.
+- `gerar.py`: constante `VERSAO` e `<meta name="generator" content="ARCKHÉ AI Learning 7.5.1">`; `cabeca()` aceita CSS extra; textos da conversa em `ui.conv_*` com padrão em `CONV_UI`.
 - `validar.py`: confere cada simconversa (início, destinos, 2–4 opções, nota inteira, alcançabilidade, sem laço, fim com texto).
 - `conferir-tela.cjs`: percorre a simconversa até o placar, testa recomeçar e a gravação, e captura `<aula>-conversa-<W>.png`.
 - `traduzir.py`: pula `vai` e `nota`, pula `inicio` quando é id; ids com `_` contam como slug; `UI_PADRAO` ganha as chaves `conv_*`; tradução que perde marcador `{p}`/`{m}`/`{n}` é recusada.
@@ -75,7 +75,7 @@
 - `scripts/traduzir.py` (`problema`): a regra "igual ao original" (7.6.9) ignora o que está dentro de `<pre>` e `<code>` em texto HTML. Aba de saída que é só `<pre>` com a saída real em PT (ex.: "mudança não commitada preservada", que tem de ficar igual para bater com o terminal) era recusada 3 vezes e ficava "sem tradução válida" em EN e ES. Prosa em PT devolvida igual fora do `<pre>` continua recusada. Achado no `loop-r-eng-seguranca-v72` (Formação LOOP-R Engenharia, curso 4, aula 5). Motor (`gerar.py`, `validar.py`, assets) sem mudança.
 
 ## 7.8.11 — 19/10/2026
-- `scripts/traduzir.py`: link para outro curso v7.x (`https://inematds.github.io/<repo>-v7N/…`) passa a levar à versão do mesmo idioma ao gravar `conteudo/<lang>/` (`…/<repo>-v72/en/`, `…/es/aulas/headless/`). O href continua igual dentro da tradução (a validação de links não muda); `assets/` e caminhos que já têm idioma ficam como estão. Antes, o aluno do EN/ES caía na raiz PT do curso irmão. O pedido de tradução também diz que placeholder `[…]` dentro de `<code>` é prosa e se traduz (`"[pedido]"` ficava em PT no EN/ES). Achado pela revisão da Formação LOOP-R Engenharia (cursos 1, 2 e 4). Motor (`gerar.py`, `validar.py`, assets) sem mudança.
+- `scripts/traduzir.py`: link para outro curso v7.x (`https://linnoff88-dev.github.io/arckhe-formato-curso/<repo>-v7N/…`) passa a levar à versão do mesmo idioma ao gravar `conteudo/<lang>/` (`…/<repo>-v72/en/`, `…/es/aulas/headless/`). O href continua igual dentro da tradução (a validação de links não muda); `assets/` e caminhos que já têm idioma ficam como estão. Antes, o aluno do EN/ES caía na raiz PT do curso irmão. O pedido de tradução também diz que placeholder `[…]` dentro de `<code>` é prosa e se traduz (`"[pedido]"` ficava em PT no EN/ES). Achado pela revisão da Formação LOOP-R Engenharia (cursos 1, 2 e 4). Motor (`gerar.py`, `validar.py`, assets) sem mudança.
 
 ## 7.8.12 — 19/10/2026
 - `motor/gerar.py`: cartão de `inicio.cursos` com `href_idioma: true` não acrescenta `<lang>/` quando o href já termina em `/<lang>/` (o `traduzir.py` 7.8.11 já reescreve o link do curso irmão em `conteudo/<lang>/`; antes saía `…-v72/en/en/` → 404). Achado no loop-r-eng-aprende-v72.
@@ -133,7 +133,7 @@
 
 ## 7.14.19 — 20/10/2026
 - Tipos novos no motor, vindos da formação "Do chat ao agente": **`simterm`** (terminal simulado com missões; `sec_simterm` + `assets/v72-simterm.js|css`; textos `st_*` no `ui`, padrões em `ST_UI`; comandos e saídas lidos sempre do PT via `PT_AULAS`) e **`simportao`** (fluxo que para no portão humano; `sec_simportao` + `assets/v72-simportao.js|css`; campo `arquivo` substitui o rótulo fixo `textos/A#9/jovens.md`). Os dois só entram nas aulas que usam o tipo, como `v72-conversa`. Antes viviam no `gerar.py` de cada curso (`terminal.js`, `filas.js`).
-- `gerar.py`: `href_lang()` — `volta` e `lado_card` aceitam `href_en`/`href_es`. O `traduzir.py` só localiza link de curso v7.x; a volta para `eventos.inema.pro/<area>/` e o cartão para `exercicios/<n>.md` no GitHub continuavam em PT nas versões EN/ES.
+- `gerar.py`: `href_lang()` — `volta` e `lado_card` aceitam `href_en`/`href_es`. O `traduzir.py` só localiza link de curso v7.x; a volta para `eventos.arckhe.pro/<area>/` e o cartão para `exercicios/<n>.md` no GitHub continuavam em PT nas versões EN/ES.
 - `v71.js` (gerador de plano): data mm/dd quando `<html lang="en">` (dd/mm nas outras); `txt.ex1` = singular ("1 exercise" em vez de "1 exercises").
 - `traduzir.py`: `PULA` ganha `aceita`, `mostra`, `sufixo`, `sistema`, `arquivo`, `href_en`, `href_es` e `pagina` (URL da página do vídeo em `videos.*.idiomas`).
 - Regressão: os 5 cursos `do-chat-ao-agente*-v72` passaram para este motor; o HTML PT só muda no meta generator, nos arquivos do simterm/simportao e nas abas da rolagem (7.5.5). Achados das pendências de 19/10 da formação.

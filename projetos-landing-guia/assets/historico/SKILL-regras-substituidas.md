@@ -22,7 +22,7 @@ Guardadas para consulta. **Não use em guia novo**: vale `references/padrao-guia
 
 ---
 
-- Referencia: `inematds/ia-sem-estrago` (guia/index.html + README, 17/11/2026). Guia antigo: so muda quando o Nei pedir ou quando for mexido por outro motivo.
+- Referencia: `linnoff88-dev/ia-sem-estrago` (guia/index.html + README, 17/11/2026). Guia antigo: so muda quando o Nei pedir ou quando for mexido por outro motivo.
 
 ---
 
@@ -32,7 +32,7 @@ Guardadas para consulta. **Não use em guia novo**: vale `references/padrao-guia
 
 | Secao | O que vai |
 |-------|-----------|
-| **nav** | logo, INEMA.CLUB, PRO, itens de secao (ancoras), toggle, GitHub. So troca nome/emoji e URL do repo. |
+| **nav** | logo, ARCKHÉ AI, PRO, itens de secao (ancoras), toggle, GitHub. So troca nome/emoji e URL do repo. |
 | **hero** | `chip` (subtitulo curto), `h1` (pitch com 1 palavra em `.amb`), `lead` (1-2 frases), 2 CTAs (ex.: "Comecar o guia" → `#guia`; "Ver no GitHub"), e uma `<figure>` com imagem (ou remova). |
 | **Em resumo** (`#resumo`, obrigatoria) | Paragrafo breve que explica o que e o projeto: o que e, para quem, que problema resolve, o que precisa pra usar. 3-5 frases simples. Nunca remover. |
 | **O que e** | 3 `.card` com os pontos fortes (emoji + titulo + 1 frase). |
@@ -41,7 +41,7 @@ Guardadas para consulta. **Não use em guia novo**: vale `references/padrao-guia
 | **Guia de uso** | `.step` numerados (b = numero) com titulo, 1 frase e um `<pre>` de comando/codigo **real**. Este e o coracao — passos concretos e copiaveis. |
 | **Exemplos** | `.ex` com figuras + legenda do que foi feito com o projeto. |
 | **Roadmap** | `.phase` (tag da fase + titulo + descricao). |
-| **footer** | `.pill`s de stack + linha com link do repo e **INEMA.CLUB**. |
+| **footer** | `.pill`s de stack + linha com link do repo e **ARCKHÉ AI**. |
 
 Realce sintaxe nos `<pre>` com `<span class="c">` (comentario), `<span class="k">` (comando/keyword), `<span class="s">` (string/URL).
 

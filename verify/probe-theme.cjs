@@ -10,11 +10,11 @@ const probe=await p.evaluate(()=>{
   const out=[];
   function snap(label){ out.push({label, htmlClass:h.className, dt:h.getAttribute('data-theme'), bodyBg:getComputedStyle(body).backgroundColor, bodyColor:getComputedStyle(body).color, varBg:getComputedStyle(h).getPropertyValue('--bg').trim()}); }
   snap('inicial');
-  window.INEMA.setPref('theme','claro'); snap('claro(setPref)');
+  window.ARCKHÉ.setPref('theme','claro'); snap('claro(setPref)');
   h.classList.remove('dark'); snap('claro(remove .dark manual)');
-  window.INEMA.setPref('theme','sepia'); snap('sepia');
-  window.INEMA.setPref('theme','contraste'); snap('contraste');
-  window.INEMA.setPref('theme','inema-dark'); snap('inema-dark');
+  window.ARCKHÉ.setPref('theme','sepia'); snap('sepia');
+  window.ARCKHÉ.setPref('theme','contraste'); snap('contraste');
+  window.ARCKHÉ.setPref('theme','inema-dark'); snap('inema-dark');
   return out;
 });
 console.log(JSON.stringify(probe,null,2));

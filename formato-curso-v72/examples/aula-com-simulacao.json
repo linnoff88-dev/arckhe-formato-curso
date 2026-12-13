@@ -215,7 +215,7 @@
           "pronto": "você recusou ou corrigiu pelo menos um texto antes de aprovar."
         }
       ],
-      "fonte": "Exercícios completos e o desafio extra (uma regra nova para a tarefa que mais falhou): <a href=\"https://github.com/inematds/jornada-agentes/blob/main/exercicios/03-filas.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/03-filas.md</a>."
+      "fonte": "Exercícios completos e o desafio extra (uma regra nova para a tarefa que mais falhou): <a href=\"https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/03-filas.md\" target=\"_blank\" rel=\"noopener\">jornada-agentes/exercicios/03-filas.md</a>."
     },
     {
       "tipo": "video",
@@ -273,17 +273,17 @@
       "links": [
         {
           "t": "inemaccbot: guia de instalação e arquitetura",
-          "href": "https://inematds.github.io/inemaccbot/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formato-curso/guia/",
           "icone": "fila"
         },
         {
           "t": "Curso INEMACCBOT com Promoavatar",
-          "href": "https://eventos.inema.pro/inemaccbot.html",
+          "href": "https://eventos.arckhe.pro/inemaccbot.html",
           "icone": "lista"
         },
         {
           "t": "Repositório jornada-agentes (fila caseira)",
-          "href": "https://github.com/inematds/jornada-agentes",
+          "href": "https://github.com/linnoff88-dev/jornada-agentes",
           "icone": "git"
         }
       ]

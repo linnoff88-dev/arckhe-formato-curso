@@ -3,7 +3,7 @@ name: playbook-implementacao
 description: >-
   Gera o PLAYBOOK.md de um projeto: o manual que vai da pasta vazia ao sistema funcionando, com arvore de pastas,
   conteudo de cada arquivo, comandos, prompts para Claude Code/Codex, testes, diagrama e agendamento. E a visao
-  "Playbook" das tres visoes INEMA (Roadmap, Playbook, Kit). Gatilho: "playbook", "manual de implementacao",
+  "Playbook" das tres visoes ARCKHÉ AI (Roadmap, Playbook, Kit). Gatilho: "playbook", "manual de implementacao",
   "da pasta vazia", "passo a passo para construir", ou ao criar projeto/guia quando o projeto tem construcao a ensinar.
 ---
 
@@ -26,7 +26,7 @@ linha se o playbook entrou ou por que ficou de fora.
 - `PLAYBOOK.md` na raiz do repo do projeto, em PT. Nunca em repo separado e nunca dentro do guia, porque o guia
   nao leva comando (regra de 17/11).
 - Link no topo do README (nos 3 READMEs, quando houver EN/ES) e um botao ou link no guia: "Construir do zero (playbook)".
-- EN/ES (`PLAYBOOK.en.md`, `PLAYBOOK.es.md`) so quando o projeto ja for trilingue. Tradutor: `inema-traduz`.
+- EN/ES (`PLAYBOOK.en.md`, `PLAYBOOK.es.md`) so quando o projeto ja for trilingue. Tradutor: `arckhe-traduz`.
 - PDF so quando o Nei pedir.
 
 ## Estrutura do PLAYBOOK.md
@@ -57,8 +57,8 @@ linha se o playbook entrou ou por que ficou de fora.
   sem autorizacao.
 - Coerente com o README: a secao `## O processo, do início ao fim` continua como resumo de operacao, e o PLAYBOOK e a
   construcao completa. Mudou o fluxo → atualizar os dois no mesmo commit.
-- Texto: `~/projetos/inema-design/regras/texto.md` (frases curtas, termo explicado no primeiro uso).
+- Texto: `~/projetos/arckhe-design/regras/texto.md` (frases curtas, termo explicado no primeiro uso).
 - Revisor independente (`~/.claude/runbooks/revisor-independente.md`) com a persona "quer construir isso hoje a
   partir de uma pasta vazia", com a lista: (1) da para seguir sem pular nada?; (2) algum comando ou arquivo nao existe
   no repo?; (3) algum termo sem explicacao?; (4) cada passo tem conferencia?
-- Commit + push com o autor da conta de destino (padrao inematds).
+- Commit + push com o autor da conta de destino (padrao linnoff88-dev).

@@ -11,14 +11,14 @@ await p.screenshot({path:'verify/v3demo-landing.png'});
 // modulo papel, semeado (2 lidos, 1 grifo+nota, 1 duvida)
 await p.goto(B+'/curso/trilha1/modulo-1-1.html',{waitUntil:'networkidle'});await p.waitForTimeout(900);
 await p.evaluate(()=>{const ids=[...document.querySelectorAll('[data-inema-topic]')].map(e=>e.getAttribute('data-inema-topic'));
- window.INEMA.markRead(ids[0],true);window.INEMA.markRead(ids[1],true);
+ window.ARCKHÉ.markRead(ids[0],true);window.ARCKHÉ.markRead(ids[1],true);
  const r=document.querySelector('[data-inema-rail="'+ids[2]+'"] [data-inema-doubt-toggle]');if(r)r.click();
  const blk=document.querySelector('[data-inema-block]');const tn=[...blk.childNodes].find(n=>n.nodeType===3&&n.textContent.trim().length>15)||blk.firstChild;
- const rg=document.createRange();rg.setStart(tn,0);rg.setEnd(tn,Math.min(28,tn.textContent.length));window.INEMA.highlight(rg,{color:'yellow',note:'revisar isso depois'});});
+ const rg=document.createRange();rg.setStart(tn,0);rg.setEnd(tn,Math.min(28,tn.textContent.length));window.ARCKHÉ.highlight(rg,{color:'yellow',note:'revisar isso depois'});});
 await p.waitForTimeout(500);
 await p.screenshot({path:'verify/v3demo-modulo-papel.png'});
 // escuro
-await p.evaluate(()=>window.INEMA.setPref('theme','escuro'));await p.waitForTimeout(700);
+await p.evaluate(()=>window.ARCKHÉ.setPref('theme','escuro'));await p.waitForTimeout(700);
 await p.screenshot({path:'verify/v3demo-modulo-escuro.png'});
 // mobile (papel)
 const m=await(await br.newContext({viewport:{width:390,height:880},isMobile:true,deviceScaleFactor:2})).newPage();

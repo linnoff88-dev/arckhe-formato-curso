@@ -1,7 +1,7 @@
 # ANALISE-V1 — Consolidacao das 4 auditorias da skill `formato-curso` (v1)
 
 > **AVISO (read-only):** NADA foi alterado na skill v1. Os arquivos em
-> `/home/nmaldaner/.claude/skills/formato-curso/` (`SKILL.md`,
+> `/home/nmaldaner/.claude/skills/arckhe-formato-curso/` (`SKILL.md`,
 > `references/MASTER_COMPLETO.md`, `references/DESIGN-SYSTEM.md`,
 > `references/SVG-FUTURISTA.md`, `references/CHECKLIST_REVISAO.md`) foram **apenas
 > lidos**. Este relatorio so escreve este `.md` dentro do projeto. As correcoes
@@ -62,7 +62,7 @@ cetico: **mexer pouco e cirurgicamente** (coerencia + a11y minima), nao reescrev
 | B12 | Media | Cor / Purple dark | Hex do Purple em dark mode diverge: `#a78bfa` (violet-400) no DESIGN-SYSTEM vs `#c084fc` (purple-400) no MASTER e SVG. | `DESIGN-SYSTEM` L171 `#a78bfa`; `MASTER` L307 e `SVG-FUTURISTA` L38 `#c084fc`. | Corrigir DESIGN-SYSTEM p/ `#c084fc` (purple-400 real). |
 | B13 | Media | CSS / `border-primary/30` | Componente Dica/Conceito usa `border-primary/30`, mas o light-mode so cobre `border-primary/40`. A borda fica amarelo-neon translucido no claro. | `MASTER` 7.10 L764 `border border-primary/30`; light-mode cobre so `/40` (L922/L1108). | Trocar componente p/ `/40` OU adicionar override `border-primary/30`. Auditar todos os sufixos de opacidade usados vs declarados. |
 | B14 | Media | a11y / skip link + `aria-current` | Sem skip link (nav denso identico em toda pagina + breadcrumb → ~8-10 tabs ate o conteudo). Trilha ativa e item do breadcrumb marcados so por cor, sem `aria-current`. | `MASTER` §1.6 (nav identico), §8.1 sem skip link; §5.2 L396 ativo so por cor; §7.6 breadcrumb sem `aria-label`/`aria-current`. Grep skip/sr-only/aria-current = 0. | Skip link como 1o elemento do `<body>` + `id` no `<main>`; `aria-current="page"` na trilha ativa e no breadcrumb final; `<nav aria-label>` no breadcrumb. |
-| B15 | Media | Responsivo / nav no mobile | Logo + INEMA.CLUB + 4-6 botoes de trilha + toggle numa unica linha `h-14` com `space-x-1`, sem wrap nem hamburguer. Alvos de toque apertados (~30px) em ~360px. | `MASTER` §5.2 nav `h-14`; §1.6 proibe nav simplificado nas internas. | Em `<=sm`, colapsar trilhas em dropdown/sheet ou `overflow-x-auto`; alvos >=44px. |
+| B15 | Media | Responsivo / nav no mobile | Logo + ARCKHÉ AI + 4-6 botoes de trilha + toggle numa unica linha `h-14` com `space-x-1`, sem wrap nem hamburguer. Alvos de toque apertados (~30px) em ~360px. | `MASTER` §5.2 nav `h-14`; §1.6 proibe nav simplificado nas internas. | Em `<=sm`, colapsar trilhas em dropdown/sheet ou `overflow-x-auto`; alvos >=44px. |
 | B16 | Media | JS / theme toggle sem null-guard | Se a pagina nao tiver os 3 elementos do toggle, `getElementById` + `.classList`/`addEventListener` dispara TypeError e **derruba todo o `<script>` seguinte**. Nav e copiado a mao → facil faltar um icone. | `MASTER` §9.2 L987-1006 usa os elementos sem checar null. | `if (toggle && darkIcon && lightIcon) {...}` ou optional chaining; mover init de tema p/ `<head>` (resolve tambem FOUC, ver S2). |
 
 **Bugs de baixa severidade confirmados (reais, mas cosmeticos / risco baixo):**
@@ -128,7 +128,7 @@ cetico: **mexer pouco e cirurgicamente** (coerencia + a11y minima), nao reescrev
    MASTER/SVG citam `opus48/trilha4`. Indicar qual e a referencia canonica de cada
    dominio (SVG = opus48; design geral = mastercodex). (A1)
 9. **(Baixa) Notas de desambiguacao de tokens** — `#38bdf8` (sky-400) cobre tanto o link
-   INEMA.CLUB quanto o ciano dos diagramas (mesmo token, papeis distintos); especificar
+   ARCKHÉ AI quanto o ciano dos diagramas (mesmo token, papeis distintos); especificar
    `w-6 h-6` p/ numero de topico no checklist de trilha; mover a "Parte 5 / bordas dark"
    p/ fora da Sec.1.5 (Light Mode) ou renomear a secao. (A1)
 10. **(Baixa) Texto dos gradientes vs uso real** — DESIGN-SYSTEM diz "gradiente so no
