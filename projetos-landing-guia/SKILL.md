@@ -93,7 +93,7 @@ texto numa secao `## O que é` logo depois do banner e do seletor de idioma.
   problema resolve / o que entrega** e **o que precisa para usar** (ou "e so ler", se for conteudo).
 - Nao repete o `lead` da hero (que e o pitch): o resumo explica, o lead vende.
 - So o que o projeto faz de verdade; nada inventado. Sigla ou nome tecnico, explique na primeira vez.
-- Vai traduzido nas versoes `en/`/`es/` ("In short"/"En resumen") e nos `README.en.md`/`README.es.md`
+- Vai traduzido nas versoes `en/`/`es/` ("In short"/"En resumen") e nos `https://linnoff88-dev.github.io/arckhe-formato-curso/`/`https://linnoff88-dev.github.io/arckhe-formato-curso/`
   ("## What it is"/"## Qué es").
 - Guia antigo sem o bloco: ao mexer nele por qualquer motivo, acrescente o resumo.
 
@@ -121,7 +121,7 @@ Todo guia sai em **portugues, ingles e espanhol**, e o README tambem. Nao espere
 | Superficie | PT (fonte) | EN | ES |
 |---|---|---|---|
 | Guia | `guia/index.html` | `guia/en/index.html` | `guia/es/index.html` |
-| README | `README.md` | `README.en.md` | `README.es.md` |
+| README | `https://linnoff88-dev.github.io/arckhe-formato-curso/` | `https://linnoff88-dev.github.io/arckhe-formato-curso/` | `https://linnoff88-dev.github.io/arckhe-formato-curso/` |
 
 - **PT e a fonte.** Escreva e revise o PT primeiro; so entao traduza. Mudou o PT, retraduza o trecho nos dois.
 - **Traducao = copia do HTML com o texto traduzido.** Mesma estrutura, CSS, JS, ids/ancoras, URLs,
@@ -141,7 +141,7 @@ Todo guia sai em **portugues, ingles e espanhol**, e o README tambem. Nao espere
   do texto em PT nas paginas EN/ES). Gere com `--lang en|es` e `--saida <nome>-<lang>`, passando
   os textos ja traduzidos: `banner-en.jpg`, `banner-es.jpg`, `banner-grade-en.jpg`,
   `banner-grade-es.jpg`. Em `guia/en/` e `guia/es/` aponte `../assets/banner-<lang>.jpg` e
-  `../assets/banner-grade-<lang>.jpg`; `README.en.md`/`README.es.md` usam `banner-<lang>.jpg`.
+  `../assets/banner-grade-<lang>.jpg`; `https://linnoff88-dev.github.io/arckhe-formato-curso/`/`https://linnoff88-dev.github.io/arckhe-formato-curso/` usam `banner-<lang>.jpg`.
   Sao 6 geracoes por guia (2 estilos x 3 idiomas); rode em paralelo e confira o texto de cada uma.
 - **Portal:** o card PT entra pelo `atualiza-portal` normal; as versoes EN/ES entram em
   `portal/src/data/translated-courses.ts` (secao "Versao traduzida" daquela skill).
@@ -154,7 +154,7 @@ Todo guia sai em **portugues, ingles e espanhol**, e o README tambem. Nao espere
 - **Nao crie um repo so pro guia** (nada de `projeto-guia`, `projeto-landing`). **Nao crie 2 repos.** O guia mora dentro do repo do projeto, ao lado do codigo.
 - **Nome do repo remoto = nome da PASTA LOCAL do projeto**, a menos que o usuario diga explicitamente outro nome. Ex.: pasta `~/projetos/videosavatar` → repo `linnoff88-dev/videosavatar` (NAO `videosavatar-guia`).
 - Se a pasta local ainda nao e um repo git, `git init` **nela mesma** e cria o remoto com o nome dela (`gh repo create linnoff88-dev/<nome-da-pasta> --source=. ...`). Se ja e um repo, so adiciona `guia/index.html` e publica — nao clone/crie outro.
-- GitHub Pages serve da **raiz** do repo (branch `main`, `/`); como o guia esta em `guia/`, a URL do card no portal e `https://linnoff88-dev.github.io/arckhe-formato-curso/<nome-da-pasta>/guia/`.
+- GitHub Pages serve da **raiz** do repo (branch `main`, `/`); como o guia esta em `guia/`, a URL do card no portal e `https://linnoff88-dev.github.io/arckhe-formato-curso/`.
 - **Compatibilidade (migracao A):** guias antigos publicados na **raiz** (`https://linnoff88-dev.github.io/arckhe-formato-curso/<repo>/`) continuam validos — nao migre em massa. O padrao `guia/` vale para guias **novos** daqui pra frente.
 
 ## Fluxo
@@ -188,20 +188,20 @@ Todo guia sai em **portugues, ingles e espanhol**, e o README tambem. Nao espere
 
 ## Referencia no README (obrigatorio)
 
-Sempre que gerar `guia/index.html`, adicione (ou atualize) no **`README.md`** do
+Sempre que gerar `guia/index.html`, adicione (ou atualize) no **`https://linnoff88-dev.github.io/arckhe-formato-curso/`** do
 proprio projeto um link para o guia publicado. Assim quem chega pelo repo acha a
 pagina de uso.
 
-- Se ja existir um `README.md`, insira uma linha/secao proxima ao topo apontando
-  para a URL do Pages: `https://linnoff88-dev.github.io/arckhe-formato-curso/<nome-da-pasta>/guia/`.
+- Se ja existir um `https://linnoff88-dev.github.io/arckhe-formato-curso/`, insira uma linha/secao proxima ao topo apontando
+  para a URL do Pages: `https://linnoff88-dev.github.io/arckhe-formato-curso/`.
   Nao duplique se ja houver o link; atualize a URL se estiver diferente.
 - Se **nao** existir README, crie um minimo com titulo do projeto + a linha do guia.
-- **Banner no topo do README (padrao):** se `guia/assets/banner.jpg` existe, a primeira
+- **Banner no topo do README (padrao):** se `https://linnoff88-dev.github.io/arckhe-formato-curso/` existe, a primeira
   linha depois do `# titulo` e o banner clicavel apontando pro guia:
-  `[![<titulo>](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-formato-curso/<nome-da-pasta>/guia/)`.
-- **README trilingue:** `README.md` (PT) + `README.en.md` + `README.es.md`, mesmo conteudo. A linha
+  `[![<titulo>](https://linnoff88-dev.github.io/arckhe-formato-curso/)](https://linnoff88-dev.github.io/arckhe-formato-curso/)`.
+- **README trilingue:** `https://linnoff88-dev.github.io/arckhe-formato-curso/` (PT) + `https://linnoff88-dev.github.io/arckhe-formato-curso/` + `https://linnoff88-dev.github.io/arckhe-formato-curso/`, mesmo conteudo. A linha
   logo abaixo do titulo em cada um e o seletor:
-  `**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**`.
+  `**🇧🇷 [Português](https://linnoff88-dev.github.io/arckhe-formato-curso/) · 🇺🇸 [English](https://linnoff88-dev.github.io/arckhe-formato-curso/) · 🇪🇸 [Español](https://linnoff88-dev.github.io/arckhe-formato-curso/)**`.
   No EN/ES o link do guia aponta pra `.../guia/en/` e `.../guia/es/`.
 - **Texto "o que e" (obrigatorio):** logo apos o banner e o seletor de idioma, a secao `## O que é` com o mesmo paragrafo do `#resumo` do guia.
 - Formato sugerido:
@@ -209,7 +209,7 @@ pagina de uso.
   ```markdown
   ## 📖 Guia de uso
 
-  Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-formato-curso/<nome-da-pasta>/guia/**
+  Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-formato-curso/**
   ```
 
 ## Invariantes de design (nao quebrar)
@@ -302,8 +302,8 @@ Para verificar o conteudo publicado quando `curl` estiver bloqueado no ambiente,
 5. So o que existe no projeto e descrito (sem features inventadas).
 6. `guia/index.html` + `guia/assets/`; **deploy via GitHub Actions** (`.github/workflows/pages.yml` + `build_type=workflow`) — NAO legacy. `.nojekyll` na raiz por garantia. Nenhum `{{PLACEHOLDER}}` solto no HTML.
 7. Pages no ar (HTTP 200, run do Actions verde) e repo publico (com consentimento + sem segredos).
-8. **README do projeto tem link para o guia** (`https://linnoff88-dev.github.io/arckhe-formato-curso/<nome-da-pasta>/guia/`).
-9. **Tres idiomas:** `guia/en/index.html` e `guia/es/index.html` existem, respondem 200, seletor PT/EN/ES navega entre os tres (com `a.on` certo), imagens carregam, zero texto PT sobrando; `README.en.md` e `README.es.md` existem e os 3 READMEs tem o seletor de idioma.
+8. **README do projeto tem link para o guia** (`https://linnoff88-dev.github.io/arckhe-formato-curso/`).
+9. **Tres idiomas:** `guia/en/index.html` e `guia/es/index.html` existem, respondem 200, seletor PT/EN/ES navega entre os tres (com `a.on` certo), imagens carregam, zero texto PT sobrando; `https://linnoff88-dev.github.io/arckhe-formato-curso/` e `https://linnoff88-dev.github.io/arckhe-formato-curso/` existem e os 3 READMEs tem o seletor de idioma.
 10. **Texto breve "o que e":** secao `#resumo` preenchida logo abaixo da hero (3-5 frases simples, sem `{{RESUMO}}` sobrando) nas 3 linguas, e `## O que é` / `## What it is` / `## Qué es` nos 3 READMEs.
 
 ## Capa oficial + imagem hero — SEMPRE gerar (via skill `capa-arckhe`)
@@ -391,7 +391,7 @@ bash ~/.claude/skills/projetos-landing-guia/assets/gerar-banner.sh \
   **Cena (V18 do kit, 30/11/2026):** publicidade de impacto, nao retro: heroi nitido, luz de estudio com
   contraluz, cor viva que varia com o tema; nunca a cena inteira lavada de ambar/laranja/sepia.
   Exemplo dos dois: `linnoff88-dev/dot`.
-- **README:** logo abaixo do `# titulo`, insira `[![<titulo>](guia/assets/banner.jpg)](<url do guia>)`.
+- **README:** logo abaixo do `# titulo`, insira `[![<titulo>](https://linnoff88-dev.github.io/arckhe-formato-curso/)](<url do guia>)`.
 - **Confira a imagem** (Read no arquivo) antes de publicar: o Codex acerta o texto principal,
   mas pode inventar frases decorativas pequenas nas bordas. Se algum texto principal saiu
   errado, rode de novo ajustando `--title/--sub/--tiles`.
