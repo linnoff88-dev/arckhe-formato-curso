@@ -54,7 +54,7 @@ html[data-tema="papel"]{
   --txt:#221E18;--txt2:#3A342B;--mut:#5E5546;--mut2:#7A705F;
   --amb-t:#6C67BD;--amb-t-h:#713f12;--amb2:#6C67BD;--amb-a:rgba(250,204,21,.18);--amb-b:rgba(161,98,7,.45);
   --ok:#0E6B55;--ok-a:rgba(14,107,85,.08);--bad:#A83426;--bad-a:rgba(168,52,38,.07);
-  --sky:#697B93;--sky-h:#075985;--pro:#b45309;--pro-h:#6C67BD;
+  --sky:#697B93;--sky-h:#075985;--pro:#6C67BD;--pro-h:#6C67BD;
   --sf1:#FBF8F2;--sf2:#F1EADD;--pn1:#FFFFFF;--pn2:#FBF8F2;--topo-bg:rgba(247,243,234,.94);--sombra:rgba(60,45,20,.35);
   color-scheme:light}
 html[data-tema="papel"] a{text-decoration-color:#6C67BD;text-decoration-thickness:2px}
