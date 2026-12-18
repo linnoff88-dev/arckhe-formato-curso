@@ -1,5 +1,5 @@
 # formato-curso-v2 — curso ARCKHÉ AI com camada de aprendizagem
-[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formato-curso/)
+[![ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formato-curso/guia/)
 
 
 Evolução da skill `formato-curso` (páginas HTML de curso ARCKHÉ AI) com uma **camada de aprendizagem** e **temas trocáveis**, mantendo a regra de ouro: **self-contained** (Tailwind via CDN + JS inline), sem build, sem backend, estado em `localStorage`.
@@ -33,7 +33,7 @@ Verificado em navegador real: **smoke 23/23 · temas 10/10 · contrato 12/12**.
 
 | Skill | O que é | Curso de referência |
 |---|---|---|
-| `formato-curso-v72/` | Plataforma (barra lateral, progresso, gaveta "seu estudo") + didática v7: diagrama clicável primeiro, texto curto, simulação, copiar, prática com "pronto quando", teste comentado. Conteúdo em JSON → `gerar.py`; portão `validar.py` + `conferir-tela.cjs`. | [do-chat-ao-agente-v72](https://linnoff88-dev.github.io/arckhe-formato-curso/) |
-| `formato-curso-v71/` | A mesma base sem a camada de estudo nem as fotos por aula. | [do-chat-ao-agente-v71](https://linnoff88-dev.github.io/arckhe-formato-curso/) |
+| `formato-curso-v72/` | Plataforma (barra lateral, progresso, gaveta "seu estudo") + didática v7: diagrama clicável primeiro, texto curto, simulação, copiar, prática com "pronto quando", teste comentado. Conteúdo em JSON → `gerar.py`; portão `validar.py` + `conferir-tela.cjs`. | [do-chat-ao-agente-v72](https://linnoff88-dev.github.io/arckhe-formato-curso/guia/) |
+| `formato-curso-v71/` | A mesma base sem a camada de estudo nem as fotos por aula. | [do-chat-ao-agente-v71](https://linnoff88-dev.github.io/arckhe-formato-curso/guia/) |
 
 Curso novo: `formato-curso-v72/scripts/novo-curso.sh ~/projetos/<repo> "<Nome>"`.
